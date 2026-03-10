@@ -1,0 +1,1145 @@
+{
+  "created_at_utc": "2026-03-10T05:37:59.127498+00:00",
+  "total_elapsed_s": 1692.571,
+  "config_file": "/mnt/e/dev/asr-experiment/streaming-pipeline/benchmark/cfgs/ns1_vad0_minchunksizeVary.json",
+  "feature_matrix": {
+    "server": [],
+    "audio": [],
+    "wlk": [
+      "min_chunk_size"
+    ]
+  },
+  "reference_file": "/mnt/e/dev/asr-experiment/streaming-pipeline/benchmark/expected.json",
+  "samples_dir": "/mnt/e/dev/asr-experiment/streaming-pipeline/samples",
+  "samples": [
+    "car70.wav",
+    "catscan.wav",
+    "dieselengine.wav"
+  ],
+  "results": [
+    {
+      "id": "min_chunk_005",
+      "description": "APM enabled, ns=1, vad=0, simulstreaming, min_chunk_size=0.05",
+      "features": {
+        "id": "min_chunk_005",
+        "description": "APM enabled, ns=1, vad=0, simulstreaming, min_chunk_size=0.05",
+        "server": {
+          "host": "127.0.0.1",
+          "port": 8080,
+          "enable_apm": true,
+          "ns_level": 1,
+          "vad_level": 0,
+          "log_level": "warning"
+        },
+        "audio": {
+          "chunk_ms": 10,
+          "realtime": true,
+          "drain_seconds": 15.0
+        },
+        "wlk": {
+          "host": "127.0.0.1",
+          "port": 8675,
+          "model": "large-v3",
+          "lan": "en",
+          "backend": "auto",
+          "backend_policy": "simulstreaming",
+          "vac": true,
+          "vad": true,
+          "vac_chunk_size": 0.04,
+          "min_chunk_size": 0.05,
+          "beams": 1,
+          "buffer_trimming": "segment",
+          "buffer_trimming_sec": 15.0,
+          "extra_args": []
+        }
+      },
+      "status": "ok",
+      "commands": {
+        "wlk": {
+          "launcher": "wlk-up.sh",
+          "argv": [
+            "/usr/bin/bash",
+            "/mnt/e/dev/asr-experiment/streaming-pipeline/wlk-up.sh",
+            "run",
+            "--container-name",
+            "wlk-bench-large-v3_simulstreaming_auto_vac1_vad1_minchunksize0.05-74bdd2f0",
+            "--pcm-input",
+            "--host",
+            "0.0.0.0",
+            "--port",
+            "8675",
+            "--model",
+            "large-v3",
+            "--lan",
+            "en",
+            "--backend",
+            "auto",
+            "--backend-policy",
+            "simulstreaming",
+            "--vac-chunk-size",
+            "0.04",
+            "--min-chunk-size",
+            "0.05",
+            "--beams",
+            "1",
+            "--buffer_trimming",
+            "segment",
+            "--buffer_trimming_sec",
+            "15.0"
+          ],
+          "attempts": [
+            {
+              "launcher": "wlk-up.sh",
+              "argv": [
+                "/usr/bin/bash",
+                "/mnt/e/dev/asr-experiment/streaming-pipeline/wlk-up.sh",
+                "run",
+                "--container-name",
+                "wlk-bench-large-v3_simulstreaming_auto_vac1_vad1_minchunksize0.05-74bdd2f0",
+                "--pcm-input",
+                "--host",
+                "0.0.0.0",
+                "--port",
+                "8675",
+                "--model",
+                "large-v3",
+                "--lan",
+                "en",
+                "--backend",
+                "auto",
+                "--backend-policy",
+                "simulstreaming",
+                "--vac-chunk-size",
+                "0.04",
+                "--min-chunk-size",
+                "0.05",
+                "--beams",
+                "1",
+                "--buffer_trimming",
+                "segment",
+                "--buffer_trimming_sec",
+                "15.0"
+              ]
+            },
+            {
+              "launcher": "direct-fallback",
+              "argv": [
+                "wlk",
+                "--pcm-input",
+                "--host",
+                "127.0.0.1",
+                "--port",
+                "8675",
+                "--model",
+                "large-v3",
+                "--lan",
+                "en",
+                "--backend",
+                "auto",
+                "--backend-policy",
+                "simulstreaming",
+                "--vac-chunk-size",
+                "0.04",
+                "--min-chunk-size",
+                "0.05",
+                "--beams",
+                "1",
+                "--buffer_trimming",
+                "segment",
+                "--buffer_trimming_sec",
+                "15.0"
+              ]
+            }
+          ],
+          "variant_name": "wlk-bench-large-v3_simulstreaming_auto_vac1_vad1_minchunksize0.05-74bdd2f0",
+          "container_name": "wlk-bench-large-v3_simulstreaming_auto_vac1_vad1_minchunksize0.05-74bdd2f0"
+        },
+        "server": [
+          "/mnt/e/dev/asr-experiment/.venv/bin/python",
+          "/mnt/e/dev/asr-experiment/streaming-pipeline/server.py",
+          "--host",
+          "127.0.0.1",
+          "--port",
+          "8080",
+          "--wlk-url",
+          "ws://127.0.0.1:8675/asr",
+          "--log-level",
+          "warning",
+          "--ns-level",
+          "1",
+          "--vad-level",
+          "0"
+        ]
+      },
+      "logs": {
+        "wlk": "/mnt/e/dev/asr-experiment/streaming-pipeline/benchmark/results/logs/wlk-bench-large-v3_simulstreaming_auto_vac1_vad1_minchunksize0.05-74bdd2f0.wlk.log",
+        "server": "/mnt/e/dev/asr-experiment/streaming-pipeline/benchmark/results/logs/min_chunk_005.server.log"
+      },
+      "samples": [
+        {
+          "sample": "car70.wav",
+          "chunks_sent": 1143,
+          "bytes_sent": 2193408,
+          "sample_rate": 48000,
+          "channels": 2,
+          "sample_width": 2,
+          "chunk_ms": 10,
+          "realtime": true,
+          "drain_seconds": 15.0,
+          "transcript_updates": 9,
+          "hypothesis": "One, two, three, four, five, six, seven, eight, nine, ten. One, two, three, four, five, six, seven, eight. Ten.",
+          "errors": [],
+          "elapsed_s": 47.788,
+          "reference": "one two three four five six seven eight nine ten one two three four five six seven eight nine ten",
+          "score": {
+            "sample": "car70.wav",
+            "wer": 0.05,
+            "ref_word_count": 20,
+            "insertions": 0,
+            "deletions": 1,
+            "substitutions": 0,
+            "missed_positions": [
+              19
+            ],
+            "alignment_diff": [
+              "∅ \"9\""
+            ],
+            "ref_text": "1 2 3 4 5 6 7 8 9 10 1 2 3 4 5 6 7 8 9 10",
+            "hyp_text": "1 2 3 4 5 6 7 8 9 10 1 2 3 4 5 6 7 8 10"
+          }
+        },
+        {
+          "sample": "catscan.wav",
+          "chunks_sent": 625,
+          "bytes_sent": 1101312,
+          "sample_rate": 44100,
+          "channels": 2,
+          "sample_width": 2,
+          "chunk_ms": 10,
+          "realtime": true,
+          "drain_seconds": 15.0,
+          "transcript_updates": 5,
+          "hypothesis": "1, 2, 3, 4, 5, 6, 7, 8, 9, 10. 1, 2, 3, 4, 5, 6, 7, 8, 9, 10.",
+          "errors": [],
+          "elapsed_s": 25.422,
+          "reference": "one two three four five six seven eight nine ten one two three four five six seven eight nine ten",
+          "score": {
+            "sample": "catscan.wav",
+            "wer": 0.0,
+            "ref_word_count": 20,
+            "insertions": 0,
+            "deletions": 0,
+            "substitutions": 0,
+            "missed_positions": [],
+            "alignment_diff": [],
+            "ref_text": "1 2 3 4 5 6 7 8 9 10 1 2 3 4 5 6 7 8 9 10",
+            "hyp_text": "1 2 3 4 5 6 7 8 9 10 1 2 3 4 5 6 7 8 9 10"
+          }
+        },
+        {
+          "sample": "dieselengine.wav",
+          "chunks_sent": 2001,
+          "bytes_sent": 3529728,
+          "sample_rate": 44100,
+          "channels": 2,
+          "sample_width": 2,
+          "chunk_ms": 10,
+          "realtime": true,
+          "drain_seconds": 15.0,
+          "transcript_updates": 15,
+          "hypothesis": "One, two, three. Four. Five. Six. Seven. Eight. Nine. Four",
+          "errors": [],
+          "elapsed_s": 75.108,
+          "reference": "one two three four five six seven eight nine ten one two three four five six seven eight nine ten",
+          "score": {
+            "sample": "dieselengine.wav",
+            "wer": 0.5,
+            "ref_word_count": 20,
+            "insertions": 0,
+            "deletions": 10,
+            "substitutions": 0,
+            "missed_positions": [
+              10,
+              11,
+              12,
+              13,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20
+            ],
+            "alignment_diff": [
+              "∅ \"10\"",
+              "∅ \"1\"",
+              "∅ \"2\"",
+              "∅ \"3\"",
+              "∅ \"5\"",
+              "∅ \"6\"",
+              "∅ \"7\"",
+              "∅ \"8\"",
+              "∅ \"9\"",
+              "∅ \"10\""
+            ],
+            "ref_text": "1 2 3 4 5 6 7 8 9 10 1 2 3 4 5 6 7 8 9 10",
+            "hyp_text": "1 2 3 4 5 6 7 8 9 4"
+          }
+        }
+      ],
+      "aggregate": {
+        "scored_samples": 3,
+        "avg_wer": 0.18333333333333335,
+        "median_wer": 0.05,
+        "total_insertions": 0,
+        "total_deletions": 11,
+        "total_substitutions": 0
+      },
+      "elapsed_s": 151.105
+    },
+    {
+      "id": "min_chunk_010",
+      "description": "APM enabled, ns=1, vad=0, simulstreaming, min_chunk_size=0.10",
+      "features": {
+        "id": "min_chunk_010",
+        "description": "APM enabled, ns=1, vad=0, simulstreaming, min_chunk_size=0.10",
+        "server": {
+          "host": "127.0.0.1",
+          "port": 8080,
+          "enable_apm": true,
+          "ns_level": 1,
+          "vad_level": 0,
+          "log_level": "warning"
+        },
+        "audio": {
+          "chunk_ms": 10,
+          "realtime": true,
+          "drain_seconds": 15.0
+        },
+        "wlk": {
+          "host": "127.0.0.1",
+          "port": 8675,
+          "model": "large-v3",
+          "lan": "en",
+          "backend": "auto",
+          "backend_policy": "simulstreaming",
+          "vac": true,
+          "vad": true,
+          "vac_chunk_size": 0.04,
+          "min_chunk_size": 0.1,
+          "beams": 1,
+          "buffer_trimming": "segment",
+          "buffer_trimming_sec": 15.0,
+          "extra_args": []
+        }
+      },
+      "status": "ok",
+      "commands": {
+        "wlk": {
+          "launcher": "wlk-up.sh",
+          "argv": [
+            "/usr/bin/bash",
+            "/mnt/e/dev/asr-experiment/streaming-pipeline/wlk-up.sh",
+            "run",
+            "--container-name",
+            "wlk-bench-large-v3_simulstreaming_auto_vac1_vad1_minchunksize0.1-a265de58",
+            "--pcm-input",
+            "--host",
+            "0.0.0.0",
+            "--port",
+            "8675",
+            "--model",
+            "large-v3",
+            "--lan",
+            "en",
+            "--backend",
+            "auto",
+            "--backend-policy",
+            "simulstreaming",
+            "--vac-chunk-size",
+            "0.04",
+            "--min-chunk-size",
+            "0.1",
+            "--beams",
+            "1",
+            "--buffer_trimming",
+            "segment",
+            "--buffer_trimming_sec",
+            "15.0"
+          ],
+          "attempts": [
+            {
+              "launcher": "wlk-up.sh",
+              "argv": [
+                "/usr/bin/bash",
+                "/mnt/e/dev/asr-experiment/streaming-pipeline/wlk-up.sh",
+                "run",
+                "--container-name",
+                "wlk-bench-large-v3_simulstreaming_auto_vac1_vad1_minchunksize0.1-a265de58",
+                "--pcm-input",
+                "--host",
+                "0.0.0.0",
+                "--port",
+                "8675",
+                "--model",
+                "large-v3",
+                "--lan",
+                "en",
+                "--backend",
+                "auto",
+                "--backend-policy",
+                "simulstreaming",
+                "--vac-chunk-size",
+                "0.04",
+                "--min-chunk-size",
+                "0.1",
+                "--beams",
+                "1",
+                "--buffer_trimming",
+                "segment",
+                "--buffer_trimming_sec",
+                "15.0"
+              ]
+            },
+            {
+              "launcher": "direct-fallback",
+              "argv": [
+                "wlk",
+                "--pcm-input",
+                "--host",
+                "127.0.0.1",
+                "--port",
+                "8675",
+                "--model",
+                "large-v3",
+                "--lan",
+                "en",
+                "--backend",
+                "auto",
+                "--backend-policy",
+                "simulstreaming",
+                "--vac-chunk-size",
+                "0.04",
+                "--min-chunk-size",
+                "0.1",
+                "--beams",
+                "1",
+                "--buffer_trimming",
+                "segment",
+                "--buffer_trimming_sec",
+                "15.0"
+              ]
+            }
+          ],
+          "variant_name": "wlk-bench-large-v3_simulstreaming_auto_vac1_vad1_minchunksize0.1-a265de58",
+          "container_name": "wlk-bench-large-v3_simulstreaming_auto_vac1_vad1_minchunksize0.1-a265de58"
+        },
+        "server": [
+          "/mnt/e/dev/asr-experiment/.venv/bin/python",
+          "/mnt/e/dev/asr-experiment/streaming-pipeline/server.py",
+          "--host",
+          "127.0.0.1",
+          "--port",
+          "8080",
+          "--wlk-url",
+          "ws://127.0.0.1:8675/asr",
+          "--log-level",
+          "warning",
+          "--ns-level",
+          "1",
+          "--vad-level",
+          "0"
+        ]
+      },
+      "logs": {
+        "wlk": "/mnt/e/dev/asr-experiment/streaming-pipeline/benchmark/results/logs/wlk-bench-large-v3_simulstreaming_auto_vac1_vad1_minchunksize0.1-a265de58.wlk.log",
+        "server": "/mnt/e/dev/asr-experiment/streaming-pipeline/benchmark/results/logs/min_chunk_010.server.log"
+      },
+      "samples": [
+        {
+          "sample": "car70.wav",
+          "chunks_sent": 1143,
+          "bytes_sent": 2193408,
+          "sample_rate": 48000,
+          "channels": 2,
+          "sample_width": 2,
+          "chunk_ms": 10,
+          "realtime": true,
+          "drain_seconds": 15.0,
+          "transcript_updates": 9,
+          "hypothesis": "One, two, three, four, five, six, seven, eight, nine, ten. One, two, three, four, five, six, seven, eight. Ten.",
+          "errors": [],
+          "elapsed_s": 48.262,
+          "reference": "one two three four five six seven eight nine ten one two three four five six seven eight nine ten",
+          "score": {
+            "sample": "car70.wav",
+            "wer": 0.05,
+            "ref_word_count": 20,
+            "insertions": 0,
+            "deletions": 1,
+            "substitutions": 0,
+            "missed_positions": [
+              19
+            ],
+            "alignment_diff": [
+              "∅ \"9\""
+            ],
+            "ref_text": "1 2 3 4 5 6 7 8 9 10 1 2 3 4 5 6 7 8 9 10",
+            "hyp_text": "1 2 3 4 5 6 7 8 9 10 1 2 3 4 5 6 7 8 10"
+          }
+        },
+        {
+          "sample": "catscan.wav",
+          "chunks_sent": 625,
+          "bytes_sent": 1101312,
+          "sample_rate": 44100,
+          "channels": 2,
+          "sample_width": 2,
+          "chunk_ms": 10,
+          "realtime": true,
+          "drain_seconds": 15.0,
+          "transcript_updates": 5,
+          "hypothesis": "1, 2, 3, 4, 5, 6, 7, 8, 9, 10. 1, 2, 3, 4, 5, 6, 7, 8, 9, 10.",
+          "errors": [],
+          "elapsed_s": 25.785,
+          "reference": "one two three four five six seven eight nine ten one two three four five six seven eight nine ten",
+          "score": {
+            "sample": "catscan.wav",
+            "wer": 0.0,
+            "ref_word_count": 20,
+            "insertions": 0,
+            "deletions": 0,
+            "substitutions": 0,
+            "missed_positions": [],
+            "alignment_diff": [],
+            "ref_text": "1 2 3 4 5 6 7 8 9 10 1 2 3 4 5 6 7 8 9 10",
+            "hyp_text": "1 2 3 4 5 6 7 8 9 10 1 2 3 4 5 6 7 8 9 10"
+          }
+        },
+        {
+          "sample": "dieselengine.wav",
+          "chunks_sent": 2001,
+          "bytes_sent": 3529728,
+          "sample_rate": 44100,
+          "channels": 2,
+          "sample_width": 2,
+          "chunk_ms": 10,
+          "realtime": true,
+          "drain_seconds": 15.0,
+          "transcript_updates": 15,
+          "hypothesis": "One, two, three. Four. Five. Six. Seven. Eight. Nine. Four",
+          "errors": [],
+          "elapsed_s": 74.627,
+          "reference": "one two three four five six seven eight nine ten one two three four five six seven eight nine ten",
+          "score": {
+            "sample": "dieselengine.wav",
+            "wer": 0.5,
+            "ref_word_count": 20,
+            "insertions": 0,
+            "deletions": 10,
+            "substitutions": 0,
+            "missed_positions": [
+              10,
+              11,
+              12,
+              13,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20
+            ],
+            "alignment_diff": [
+              "∅ \"10\"",
+              "∅ \"1\"",
+              "∅ \"2\"",
+              "∅ \"3\"",
+              "∅ \"5\"",
+              "∅ \"6\"",
+              "∅ \"7\"",
+              "∅ \"8\"",
+              "∅ \"9\"",
+              "∅ \"10\""
+            ],
+            "ref_text": "1 2 3 4 5 6 7 8 9 10 1 2 3 4 5 6 7 8 9 10",
+            "hyp_text": "1 2 3 4 5 6 7 8 9 4"
+          }
+        }
+      ],
+      "aggregate": {
+        "scored_samples": 3,
+        "avg_wer": 0.18333333333333335,
+        "median_wer": 0.05,
+        "total_insertions": 0,
+        "total_deletions": 11,
+        "total_substitutions": 0
+      },
+      "elapsed_s": 151.413
+    },
+    {
+      "id": "min_chunk_020",
+      "description": "APM enabled, ns=1, vad=0, simulstreaming, min_chunk_size=0.20",
+      "features": {
+        "id": "min_chunk_020",
+        "description": "APM enabled, ns=1, vad=0, simulstreaming, min_chunk_size=0.20",
+        "server": {
+          "host": "127.0.0.1",
+          "port": 8080,
+          "enable_apm": true,
+          "ns_level": 1,
+          "vad_level": 0,
+          "log_level": "warning"
+        },
+        "audio": {
+          "chunk_ms": 10,
+          "realtime": true,
+          "drain_seconds": 15.0
+        },
+        "wlk": {
+          "host": "127.0.0.1",
+          "port": 8675,
+          "model": "large-v3",
+          "lan": "en",
+          "backend": "auto",
+          "backend_policy": "simulstreaming",
+          "vac": true,
+          "vad": true,
+          "vac_chunk_size": 0.04,
+          "min_chunk_size": 0.2,
+          "beams": 1,
+          "buffer_trimming": "segment",
+          "buffer_trimming_sec": 15.0,
+          "extra_args": []
+        }
+      },
+      "status": "ok",
+      "commands": {
+        "wlk": {
+          "launcher": "wlk-up.sh",
+          "argv": [
+            "/usr/bin/bash",
+            "/mnt/e/dev/asr-experiment/streaming-pipeline/wlk-up.sh",
+            "run",
+            "--container-name",
+            "wlk-bench-large-v3_simulstreaming_auto_vac1_vad1_minchunksize0.2-729c98b7",
+            "--pcm-input",
+            "--host",
+            "0.0.0.0",
+            "--port",
+            "8675",
+            "--model",
+            "large-v3",
+            "--lan",
+            "en",
+            "--backend",
+            "auto",
+            "--backend-policy",
+            "simulstreaming",
+            "--vac-chunk-size",
+            "0.04",
+            "--min-chunk-size",
+            "0.2",
+            "--beams",
+            "1",
+            "--buffer_trimming",
+            "segment",
+            "--buffer_trimming_sec",
+            "15.0"
+          ],
+          "attempts": [
+            {
+              "launcher": "wlk-up.sh",
+              "argv": [
+                "/usr/bin/bash",
+                "/mnt/e/dev/asr-experiment/streaming-pipeline/wlk-up.sh",
+                "run",
+                "--container-name",
+                "wlk-bench-large-v3_simulstreaming_auto_vac1_vad1_minchunksize0.2-729c98b7",
+                "--pcm-input",
+                "--host",
+                "0.0.0.0",
+                "--port",
+                "8675",
+                "--model",
+                "large-v3",
+                "--lan",
+                "en",
+                "--backend",
+                "auto",
+                "--backend-policy",
+                "simulstreaming",
+                "--vac-chunk-size",
+                "0.04",
+                "--min-chunk-size",
+                "0.2",
+                "--beams",
+                "1",
+                "--buffer_trimming",
+                "segment",
+                "--buffer_trimming_sec",
+                "15.0"
+              ]
+            },
+            {
+              "launcher": "direct-fallback",
+              "argv": [
+                "wlk",
+                "--pcm-input",
+                "--host",
+                "127.0.0.1",
+                "--port",
+                "8675",
+                "--model",
+                "large-v3",
+                "--lan",
+                "en",
+                "--backend",
+                "auto",
+                "--backend-policy",
+                "simulstreaming",
+                "--vac-chunk-size",
+                "0.04",
+                "--min-chunk-size",
+                "0.2",
+                "--beams",
+                "1",
+                "--buffer_trimming",
+                "segment",
+                "--buffer_trimming_sec",
+                "15.0"
+              ]
+            }
+          ],
+          "variant_name": "wlk-bench-large-v3_simulstreaming_auto_vac1_vad1_minchunksize0.2-729c98b7",
+          "container_name": "wlk-bench-large-v3_simulstreaming_auto_vac1_vad1_minchunksize0.2-729c98b7"
+        },
+        "server": [
+          "/mnt/e/dev/asr-experiment/.venv/bin/python",
+          "/mnt/e/dev/asr-experiment/streaming-pipeline/server.py",
+          "--host",
+          "127.0.0.1",
+          "--port",
+          "8080",
+          "--wlk-url",
+          "ws://127.0.0.1:8675/asr",
+          "--log-level",
+          "warning",
+          "--ns-level",
+          "1",
+          "--vad-level",
+          "0"
+        ]
+      },
+      "logs": {
+        "wlk": "/mnt/e/dev/asr-experiment/streaming-pipeline/benchmark/results/logs/wlk-bench-large-v3_simulstreaming_auto_vac1_vad1_minchunksize0.2-729c98b7.wlk.log",
+        "server": "/mnt/e/dev/asr-experiment/streaming-pipeline/benchmark/results/logs/min_chunk_020.server.log"
+      },
+      "samples": [
+        {
+          "sample": "car70.wav",
+          "chunks_sent": 1143,
+          "bytes_sent": 2193408,
+          "sample_rate": 48000,
+          "channels": 2,
+          "sample_width": 2,
+          "chunk_ms": 10,
+          "realtime": true,
+          "drain_seconds": 15.0,
+          "transcript_updates": 9,
+          "hypothesis": "One, two, three, four, five, six, seven, eight, nine, ten. One, two, three, four, five, six, seven, eight. Ten.",
+          "errors": [],
+          "elapsed_s": 47.732,
+          "reference": "one two three four five six seven eight nine ten one two three four five six seven eight nine ten",
+          "score": {
+            "sample": "car70.wav",
+            "wer": 0.05,
+            "ref_word_count": 20,
+            "insertions": 0,
+            "deletions": 1,
+            "substitutions": 0,
+            "missed_positions": [
+              19
+            ],
+            "alignment_diff": [
+              "∅ \"9\""
+            ],
+            "ref_text": "1 2 3 4 5 6 7 8 9 10 1 2 3 4 5 6 7 8 9 10",
+            "hyp_text": "1 2 3 4 5 6 7 8 9 10 1 2 3 4 5 6 7 8 10"
+          }
+        },
+        {
+          "sample": "catscan.wav",
+          "chunks_sent": 625,
+          "bytes_sent": 1101312,
+          "sample_rate": 44100,
+          "channels": 2,
+          "sample_width": 2,
+          "chunk_ms": 10,
+          "realtime": true,
+          "drain_seconds": 15.0,
+          "transcript_updates": 5,
+          "hypothesis": "1, 2, 3, 4, 5, 6, 7, 8, 9, 10. 1, 2, 3, 4, 5, 6, 7, 8, 9, 10.",
+          "errors": [],
+          "elapsed_s": 25.268,
+          "reference": "one two three four five six seven eight nine ten one two three four five six seven eight nine ten",
+          "score": {
+            "sample": "catscan.wav",
+            "wer": 0.0,
+            "ref_word_count": 20,
+            "insertions": 0,
+            "deletions": 0,
+            "substitutions": 0,
+            "missed_positions": [],
+            "alignment_diff": [],
+            "ref_text": "1 2 3 4 5 6 7 8 9 10 1 2 3 4 5 6 7 8 9 10",
+            "hyp_text": "1 2 3 4 5 6 7 8 9 10 1 2 3 4 5 6 7 8 9 10"
+          }
+        },
+        {
+          "sample": "dieselengine.wav",
+          "chunks_sent": 2001,
+          "bytes_sent": 3529728,
+          "sample_rate": 44100,
+          "channels": 2,
+          "sample_width": 2,
+          "chunk_ms": 10,
+          "realtime": true,
+          "drain_seconds": 15.0,
+          "transcript_updates": 15,
+          "hypothesis": "One, two, three. Four. Five. Six. Seven. Eight. Nine. Four",
+          "errors": [],
+          "elapsed_s": 74.159,
+          "reference": "one two three four five six seven eight nine ten one two three four five six seven eight nine ten",
+          "score": {
+            "sample": "dieselengine.wav",
+            "wer": 0.5,
+            "ref_word_count": 20,
+            "insertions": 0,
+            "deletions": 10,
+            "substitutions": 0,
+            "missed_positions": [
+              10,
+              11,
+              12,
+              13,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20
+            ],
+            "alignment_diff": [
+              "∅ \"10\"",
+              "∅ \"1\"",
+              "∅ \"2\"",
+              "∅ \"3\"",
+              "∅ \"5\"",
+              "∅ \"6\"",
+              "∅ \"7\"",
+              "∅ \"8\"",
+              "∅ \"9\"",
+              "∅ \"10\""
+            ],
+            "ref_text": "1 2 3 4 5 6 7 8 9 10 1 2 3 4 5 6 7 8 9 10",
+            "hyp_text": "1 2 3 4 5 6 7 8 9 4"
+          }
+        }
+      ],
+      "aggregate": {
+        "scored_samples": 3,
+        "avg_wer": 0.18333333333333335,
+        "median_wer": 0.05,
+        "total_insertions": 0,
+        "total_deletions": 11,
+        "total_substitutions": 0
+      },
+      "elapsed_s": 149.974
+    },
+    {
+      "id": "min_chunk_030",
+      "description": "APM enabled, ns=1, vad=0, simulstreaming, min_chunk_size=0.30",
+      "features": {
+        "id": "min_chunk_030",
+        "description": "APM enabled, ns=1, vad=0, simulstreaming, min_chunk_size=0.30",
+        "server": {
+          "host": "127.0.0.1",
+          "port": 8080,
+          "enable_apm": true,
+          "ns_level": 1,
+          "vad_level": 0,
+          "log_level": "warning"
+        },
+        "audio": {
+          "chunk_ms": 10,
+          "realtime": true,
+          "drain_seconds": 15.0
+        },
+        "wlk": {
+          "host": "127.0.0.1",
+          "port": 8675,
+          "model": "large-v3",
+          "lan": "en",
+          "backend": "auto",
+          "backend_policy": "simulstreaming",
+          "vac": true,
+          "vad": true,
+          "vac_chunk_size": 0.04,
+          "min_chunk_size": 0.3,
+          "beams": 1,
+          "buffer_trimming": "segment",
+          "buffer_trimming_sec": 15.0,
+          "extra_args": []
+        }
+      },
+      "status": "ok",
+      "commands": {
+        "wlk": {
+          "launcher": "wlk-up.sh",
+          "argv": [
+            "/usr/bin/bash",
+            "/mnt/e/dev/asr-experiment/streaming-pipeline/wlk-up.sh",
+            "run",
+            "--container-name",
+            "wlk-bench-large-v3_simulstreaming_auto_vac1_vad1_minchunksize0.3-6bee6136",
+            "--pcm-input",
+            "--host",
+            "0.0.0.0",
+            "--port",
+            "8675",
+            "--model",
+            "large-v3",
+            "--lan",
+            "en",
+            "--backend",
+            "auto",
+            "--backend-policy",
+            "simulstreaming",
+            "--vac-chunk-size",
+            "0.04",
+            "--min-chunk-size",
+            "0.3",
+            "--beams",
+            "1",
+            "--buffer_trimming",
+            "segment",
+            "--buffer_trimming_sec",
+            "15.0"
+          ],
+          "attempts": [
+            {
+              "launcher": "wlk-up.sh",
+              "argv": [
+                "/usr/bin/bash",
+                "/mnt/e/dev/asr-experiment/streaming-pipeline/wlk-up.sh",
+                "run",
+                "--container-name",
+                "wlk-bench-large-v3_simulstreaming_auto_vac1_vad1_minchunksize0.3-6bee6136",
+                "--pcm-input",
+                "--host",
+                "0.0.0.0",
+                "--port",
+                "8675",
+                "--model",
+                "large-v3",
+                "--lan",
+                "en",
+                "--backend",
+                "auto",
+                "--backend-policy",
+                "simulstreaming",
+                "--vac-chunk-size",
+                "0.04",
+                "--min-chunk-size",
+                "0.3",
+                "--beams",
+                "1",
+                "--buffer_trimming",
+                "segment",
+                "--buffer_trimming_sec",
+                "15.0"
+              ]
+            },
+            {
+              "launcher": "direct-fallback",
+              "argv": [
+                "wlk",
+                "--pcm-input",
+                "--host",
+                "127.0.0.1",
+                "--port",
+                "8675",
+                "--model",
+                "large-v3",
+                "--lan",
+                "en",
+                "--backend",
+                "auto",
+                "--backend-policy",
+                "simulstreaming",
+                "--vac-chunk-size",
+                "0.04",
+                "--min-chunk-size",
+                "0.3",
+                "--beams",
+                "1",
+                "--buffer_trimming",
+                "segment",
+                "--buffer_trimming_sec",
+                "15.0"
+              ]
+            }
+          ],
+          "variant_name": "wlk-bench-large-v3_simulstreaming_auto_vac1_vad1_minchunksize0.3-6bee6136",
+          "container_name": "wlk-bench-large-v3_simulstreaming_auto_vac1_vad1_minchunksize0.3-6bee6136"
+        },
+        "server": [
+          "/mnt/e/dev/asr-experiment/.venv/bin/python",
+          "/mnt/e/dev/asr-experiment/streaming-pipeline/server.py",
+          "--host",
+          "127.0.0.1",
+          "--port",
+          "8080",
+          "--wlk-url",
+          "ws://127.0.0.1:8675/asr",
+          "--log-level",
+          "warning",
+          "--ns-level",
+          "1",
+          "--vad-level",
+          "0"
+        ]
+      },
+      "logs": {
+        "wlk": "/mnt/e/dev/asr-experiment/streaming-pipeline/benchmark/results/logs/wlk-bench-large-v3_simulstreaming_auto_vac1_vad1_minchunksize0.3-6bee6136.wlk.log",
+        "server": "/mnt/e/dev/asr-experiment/streaming-pipeline/benchmark/results/logs/min_chunk_030.server.log"
+      },
+      "samples": [
+        {
+          "sample": "car70.wav",
+          "chunks_sent": 1143,
+          "bytes_sent": 2193408,
+          "sample_rate": 48000,
+          "channels": 2,
+          "sample_width": 2,
+          "chunk_ms": 10,
+          "realtime": true,
+          "drain_seconds": 15.0,
+          "transcript_updates": 9,
+          "hypothesis": "One, two, three, four, five, six, seven, eight, nine, ten. One, two, three, four, five, six, seven, eight. Ten.",
+          "errors": [],
+          "elapsed_s": 48.853,
+          "reference": "one two three four five six seven eight nine ten one two three four five six seven eight nine ten",
+          "score": {
+            "sample": "car70.wav",
+            "wer": 0.05,
+            "ref_word_count": 20,
+            "insertions": 0,
+            "deletions": 1,
+            "substitutions": 0,
+            "missed_positions": [
+              19
+            ],
+            "alignment_diff": [
+              "∅ \"9\""
+            ],
+            "ref_text": "1 2 3 4 5 6 7 8 9 10 1 2 3 4 5 6 7 8 9 10",
+            "hyp_text": "1 2 3 4 5 6 7 8 9 10 1 2 3 4 5 6 7 8 10"
+          }
+        },
+        {
+          "sample": "catscan.wav",
+          "chunks_sent": 625,
+          "bytes_sent": 1101312,
+          "sample_rate": 44100,
+          "channels": 2,
+          "sample_width": 2,
+          "chunk_ms": 10,
+          "realtime": true,
+          "drain_seconds": 15.0,
+          "transcript_updates": 5,
+          "hypothesis": "1, 2, 3, 4, 5, 6, 7, 8, 9, 10. 1, 2, 3, 4, 5, 6, 7, 8, 9, 10.",
+          "errors": [],
+          "elapsed_s": 25.152,
+          "reference": "one two three four five six seven eight nine ten one two three four five six seven eight nine ten",
+          "score": {
+            "sample": "catscan.wav",
+            "wer": 0.0,
+            "ref_word_count": 20,
+            "insertions": 0,
+            "deletions": 0,
+            "substitutions": 0,
+            "missed_positions": [],
+            "alignment_diff": [],
+            "ref_text": "1 2 3 4 5 6 7 8 9 10 1 2 3 4 5 6 7 8 9 10",
+            "hyp_text": "1 2 3 4 5 6 7 8 9 10 1 2 3 4 5 6 7 8 9 10"
+          }
+        },
+        {
+          "sample": "dieselengine.wav",
+          "chunks_sent": 2001,
+          "bytes_sent": 3529728,
+          "sample_rate": 44100,
+          "channels": 2,
+          "sample_width": 2,
+          "chunk_ms": 10,
+          "realtime": true,
+          "drain_seconds": 15.0,
+          "transcript_updates": 15,
+          "hypothesis": "One, two, three. Four. Five. Six. Seven. Eight. Nine. Four",
+          "errors": [],
+          "elapsed_s": 74.72,
+          "reference": "one two three four five six seven eight nine ten one two three four five six seven eight nine ten",
+          "score": {
+            "sample": "dieselengine.wav",
+            "wer": 0.5,
+            "ref_word_count": 20,
+            "insertions": 0,
+            "deletions": 10,
+            "substitutions": 0,
+            "missed_positions": [
+              10,
+              11,
+              12,
+              13,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20
+            ],
+            "alignment_diff": [
+              "∅ \"10\"",
+              "∅ \"1\"",
+              "∅ \"2\"",
+              "∅ \"3\"",
+              "∅ \"5\"",
+              "∅ \"6\"",
+              "∅ \"7\"",
+              "∅ \"8\"",
+              "∅ \"9\"",
+              "∅ \"10\""
+            ],
+            "ref_text": "1 2 3 4 5 6 7 8 9 10 1 2 3 4 5 6 7 8 9 10",
+            "hyp_text": "1 2 3 4 5 6 7 8 9 4"
+          }
+        }
+      ],
+      "aggregate": {
+        "scored_samples": 3,
+        "avg_wer": 0.18333333333333335,
+        "median_wer": 0.05,
+        "total_insertions": 0,
+        "total_deletions": 11,
+        "total_substitutions": 0
+      },
+      "elapsed_s": 151.491
+    }
+  ],
+  "best": {
+    "id": "min_chunk_005",
+    "avg_wer": 0.18333333333333335
+  }
+}

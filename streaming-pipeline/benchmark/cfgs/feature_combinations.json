@@ -1,0 +1,294 @@
+{
+  "varying_arguments": {
+    "server": [
+      "enable_apm",
+      "ns_level",
+      "vad_level"
+    ],
+    "audio": [
+      "chunk_ms",
+      "realtime",
+      "drain_seconds"
+    ],
+    "wlk": [
+      "model",
+      "lan",
+      "backend",
+      "backend_policy",
+      "vac",
+      "vad",
+      "vac_chunk_size",
+      "min_chunk_size",
+      "beams",
+      "buffer_trimming",
+      "buffer_trimming_sec",
+      "extra_args"
+    ]
+  },
+  "benchmark_combinations": [
+    {
+      "id": "localagreement_ns0_vad0",
+      "description": "APM on, ns=0, vad=0, 10ms chunks, localagreement defaults",
+      "server": {
+        "host": "127.0.0.1",
+        "port": 8080,
+        "enable_apm": true,
+        "ns_level": 0,
+        "vad_level": 0,
+        "log_level": "warning"
+      },
+      "audio": {
+        "chunk_ms": 10,
+        "realtime": true,
+        "drain_seconds": 8.0
+      },
+      "wlk": {
+        "host": "127.0.0.1",
+        "port": 8675,
+        "model": "large-v3",
+        "lan": "en",
+        "backend": "auto",
+        "backend_policy": "localagreement",
+        "vac": true,
+        "vad": true,
+        "vac_chunk_size": 0.04,
+        "min_chunk_size": 0.1,
+        "beams": 1,
+        "buffer_trimming": "segment",
+        "buffer_trimming_sec": 15.0,
+        "extra_args": []
+      }
+    },
+    {
+      "id": "localagreement_ns1_vad0",
+      "description": "APM on, ns=1, vad=0, 10ms chunks, localagreement defaults",
+      "server": {
+        "host": "127.0.0.1",
+        "port": 8080,
+        "enable_apm": true,
+        "ns_level": 1,
+        "vad_level": 0,
+        "log_level": "warning"
+      },
+      "audio": {
+        "chunk_ms": 10,
+        "realtime": true,
+        "drain_seconds": 8.0
+      },
+      "wlk": {
+        "host": "127.0.0.1",
+        "port": 8675,
+        "model": "large-v3",
+        "lan": "en",
+        "backend": "auto",
+        "backend_policy": "localagreement",
+        "vac": true,
+        "vad": true,
+        "vac_chunk_size": 0.04,
+        "min_chunk_size": 0.1,
+        "beams": 1,
+        "buffer_trimming": "segment",
+        "buffer_trimming_sec": 15.0,
+        "extra_args": []
+      }
+    },
+    {
+      "id": "localagreement_ns0_vad1",
+      "description": "APM on, ns=0, vad=1, 10ms chunks, localagreement defaults",
+      "server": {
+        "host": "127.0.0.1",
+        "port": 8080,
+        "enable_apm": true,
+        "ns_level": 0,
+        "vad_level": 1,
+        "log_level": "warning"
+      },
+      "audio": {
+        "chunk_ms": 10,
+        "realtime": true,
+        "drain_seconds": 8.0
+      },
+      "wlk": {
+        "host": "127.0.0.1",
+        "port": 8675,
+        "model": "large-v3",
+        "lan": "en",
+        "backend": "auto",
+        "backend_policy": "localagreement",
+        "vac": true,
+        "vad": true,
+        "vac_chunk_size": 0.04,
+        "min_chunk_size": 0.1,
+        "beams": 1,
+        "buffer_trimming": "segment",
+        "buffer_trimming_sec": 15.0,
+        "extra_args": []
+      }
+    },
+    {
+      "id": "localagreement_ns1_vad1",
+      "description": "APM on, ns=1, vad=1, 10ms chunks, localagreement defaults",
+      "server": {
+        "host": "127.0.0.1",
+        "port": 8080,
+        "enable_apm": true,
+        "ns_level": 1,
+        "vad_level": 1,
+        "log_level": "warning"
+      },
+      "audio": {
+        "chunk_ms": 10,
+        "realtime": true,
+        "drain_seconds": 8.0
+      },
+      "wlk": {
+        "host": "127.0.0.1",
+        "port": 8675,
+        "model": "large-v3",
+        "lan": "en",
+        "backend": "auto",
+        "backend_policy": "localagreement",
+        "vac": true,
+        "vad": true,
+        "vac_chunk_size": 0.04,
+        "min_chunk_size": 0.1,
+        "beams": 1,
+        "buffer_trimming": "segment",
+        "buffer_trimming_sec": 15.0,
+        "extra_args": []
+      }
+    },
+    {
+      "id": "localagreement_ns0_vad0",
+      "description": "APM on, ns=0, vad=0, 10ms chunks, localagreement defaults",
+      "server": {
+        "host": "127.0.0.1",
+        "port": 8080,
+        "enable_apm": true,
+        "ns_level": 0,
+        "vad_level": 0,
+        "log_level": "warning"
+      },
+      "audio": {
+        "chunk_ms": 10,
+        "realtime": true,
+        "drain_seconds": 8.0
+      },
+      "wlk": {
+        "host": "127.0.0.1",
+        "port": 8675,
+        "model": "large-v3",
+        "lan": "en",
+        "backend": "auto",
+        "backend_policy": "localagreement",
+        "vac": true,
+        "vad": true,
+        "vac_chunk_size": 0.04,
+        "min_chunk_size": 0.1,
+        "beams": 1,
+        "buffer_trimming": "segment",
+        "buffer_trimming_sec": 15.0,
+        "extra_args": []
+      }
+    },
+    {
+      "id": "simulstreaming_ns1_vad0",
+      "description": "APM on, ns=1, vad=0, 10ms chunks, simulstreaming defaults",
+      "server": {
+        "host": "127.0.0.1",
+        "port": 8080,
+        "enable_apm": true,
+        "ns_level": 1,
+        "vad_level": 0,
+        "log_level": "warning"
+      },
+      "audio": {
+        "chunk_ms": 10,
+        "realtime": true,
+        "drain_seconds": 8.0
+      },
+      "wlk": {
+        "host": "127.0.0.1",
+        "port": 8675,
+        "model": "large-v3",
+        "lan": "en",
+        "backend": "auto",
+        "backend_policy": "simulstreaming",
+        "vac": true,
+        "vad": true,
+        "vac_chunk_size": 0.04,
+        "min_chunk_size": 0.1,
+        "beams": 1,
+        "buffer_trimming": "segment",
+        "buffer_trimming_sec": 15.0,
+        "extra_args": []
+      }
+    },
+    {
+      "id": "simulstreaming_ns0_vad1",
+      "description": "APM on, ns=0, vad=1, 10ms chunks, simulstreaming defaults",
+      "server": {
+        "host": "127.0.0.1",
+        "port": 8080,
+        "enable_apm": true,
+        "ns_level": 0,
+        "vad_level": 1,
+        "log_level": "warning"
+      },
+      "audio": {
+        "chunk_ms": 10,
+        "realtime": true,
+        "drain_seconds": 8.0
+      },
+      "wlk": {
+        "host": "127.0.0.1",
+        "port": 8675,
+        "model": "large-v3",
+        "lan": "en",
+        "backend": "auto",
+        "backend_policy": "simulstreaming",
+        "vac": true,
+        "vad": true,
+        "vac_chunk_size": 0.04,
+        "min_chunk_size": 0.1,
+        "beams": 1,
+        "buffer_trimming": "segment",
+        "buffer_trimming_sec": 15.0,
+        "extra_args": []
+      }
+    },
+    {
+      "id": "simulstreaming_ns1_vad1",
+      "description": "APM on, ns=1, vad=1, 10ms chunks, simulstreaming defaults",
+      "server": {
+        "host": "127.0.0.1",
+        "port": 8080,
+        "enable_apm": true,
+        "ns_level": 1,
+        "vad_level": 1,
+        "log_level": "warning"
+      },
+      "audio": {
+        "chunk_ms": 10,
+        "realtime": true,
+        "drain_seconds": 8.0
+      },
+      "wlk": {
+        "host": "127.0.0.1",
+        "port": 8675,
+        "model": "large-v3",
+        "lan": "en",
+        "backend": "auto",
+        "backend_policy": "simulstreaming",
+        "vac": true,
+        "vad": true,
+        "vac_chunk_size": 0.04,
+        "min_chunk_size": 0.1,
+        "beams": 1,
+        "buffer_trimming": "segment",
+        "buffer_trimming_sec": 15.0,
+        "extra_args": []
+      }
+    }
+  ]
+}

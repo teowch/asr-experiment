@@ -1,0 +1,4 @@
+usage: server.py [-h] [--host HOST] [--port PORT] [--wlk-url WLK_URL]
+                 [--disable-apm] [--ns-level {0,1,2,3}]
+                 [--vad-level {0,1,2,3}] [--log-level LOG_LEVEL]
+server.py: error: argument --ns-level: invalid choice: 4 (choose from 0, 1, 2, 3)

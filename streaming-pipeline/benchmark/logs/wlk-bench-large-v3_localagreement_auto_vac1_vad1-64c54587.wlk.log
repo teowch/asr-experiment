@@ -1,0 +1,1876 @@
+
+=== attempt launcher=wlk-up.sh time=2026-03-05T08:12:21.463494+00:00 ===
+Creating and starting wlk-bench-large-v3_localagreement_auto_vac1_vad1-64c54587 on port 8675...
+INFO:     Started server process [1]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8675 (Press CTRL+C to quit)
+INFO:     172.17.0.1:46798 - "WebSocket /asr" [accepted]
+INFO:whisperlivekit.basic_server:WebSocket connection opened.
+INFO:     connection open
+INFO:whisperlivekit.basic_server:WebSocket disconnected by client during message receiving loop.
+INFO:whisperlivekit.basic_server:Cleaning up WebSocket endpoint...
+INFO:     connection closed
+INFO:whisperlivekit.basic_server:WebSocket results handler task was cancelled.
+INFO:whisperlivekit.audio_processor:Starting cleanup of AudioProcessor resources.
+INFO:whisperlivekit.audio_processor:Watchdog task cancelled.
+INFO:whisperlivekit.audio_processor:All processing tasks cancelled or finished.
+INFO:whisperlivekit.audio_processor:AudioProcessor cleanup complete.
+INFO:whisperlivekit.basic_server:WebSocket endpoint cleaned up successfully.
+INFO:     172.17.0.1:46810 - "WebSocket /asr" [accepted]
+INFO:whisperlivekit.basic_server:WebSocket connection opened.
+INFO:     connection open
+INFO:whisperlivekit.audio_processor:internal_buffer=0.00s | lag=0.01s | + Silence of = 0.26s
+INFO:whisperlivekit.audio_processor:internal_buffer=0.26s | lag=0.00s |
+INFO:whisperlivekit.audio_processor:Empty audio message received, initiating stop sequence.
+INFO:whisperlivekit.audio_processor:internal_buffer=0.32s | lag=2.51s |
+INFO:whisperlivekit.audio_processor:internal_buffer=1.51s | lag=4.23s | + Silence starting
+INFO:whisperlivekit.audio_processor:internal_buffer=1.51s | lag=7.19s | + Silence of = 0.36s | last_end = 1.34 |
+INFO:whisperlivekit.audio_processor:internal_buffer=1.86s | lag=6.83s |
+INFO:whisperlivekit.audio_processor:internal_buffer=5.71s | lag=6.52s | + Silence starting | last_end = 1.34 |
+INFO:whisperlivekit.audio_processor:internal_buffer=5.71s | lag=10.26s | + Silence of = 0.77s | last_end = 5.34 |
+INFO:whisperlivekit.audio_processor:internal_buffer=6.49s | lag=9.49s |
+INFO:whisperlivekit.audio_processor:internal_buffer=6.79s | lag=12.66s | + Silence starting | last_end = 5.34 |
+INFO:whisperlivekit.audio_processor:internal_buffer=6.79s | lag=16.29s | + Silence of = 1.03s | last_end = 5.34 |
+INFO:whisperlivekit.audio_processor:internal_buffer=7.81s | lag=15.26s |
+INFO:whisperlivekit.audio_processor:internal_buffer=8.30s | lag=19.91s | + Silence starting | last_end = 5.34 |
+DEBUG:whisperlivekit.audio_processor:Transcription processor received sentinel. Finishing.
+INFO:whisperlivekit.audio_processor:Transcription processor finishing due to stopping flag.
+INFO:whisperlivekit.audio_processor:Transcription processor task finished.
+INFO:whisperlivekit.audio_processor:Results formatter: All upstream processors are done and in stopping state. Terminating.
+INFO:whisperlivekit.basic_server:Results generator finished. Sending 'ready_to_stop' to client.
+INFO:whisperlivekit.basic_server:WebSocket disconnected by client during message receiving loop.
+INFO:whisperlivekit.basic_server:Cleaning up WebSocket endpoint...
+INFO:whisperlivekit.audio_processor:Starting cleanup of AudioProcessor resources.
+INFO:     connection closed
+INFO:whisperlivekit.audio_processor:Watchdog task cancelled.
+INFO:whisperlivekit.audio_processor:All processing tasks cancelled or finished.
+INFO:whisperlivekit.audio_processor:AudioProcessor cleanup complete.
+INFO:whisperlivekit.basic_server:WebSocket endpoint cleaned up successfully.
+INFO:     172.17.0.1:44222 - "WebSocket /asr" [accepted]
+INFO:whisperlivekit.basic_server:WebSocket connection opened.
+INFO:     connection open
+INFO:whisperlivekit.audio_processor:internal_buffer=0.00s | lag=0.00s | + Silence of = 0.23s
+INFO:whisperlivekit.audio_processor:internal_buffer=0.23s | lag=0.00s |
+INFO:whisperlivekit.audio_processor:Empty audio message received, initiating stop sequence.
+INFO:whisperlivekit.audio_processor:internal_buffer=0.34s | lag=2.62s |
+INFO:whisperlivekit.audio_processor:internal_buffer=3.41s | lag=3.77s | + Silence starting
+INFO:whisperlivekit.audio_processor:internal_buffer=3.41s | lag=7.53s | + Silence of = 0.45s | last_end = 2.98 |
+INFO:whisperlivekit.audio_processor:internal_buffer=3.86s | lag=7.08s |
+INFO:whisperlivekit.audio_processor:internal_buffer=5.11s | lag=9.95s | + Silence starting | last_end = 2.98 |
+INFO:whisperlivekit.audio_processor:internal_buffer=5.11s | lag=14.21s | + Silence of = 0.13s | last_end = 4.92 |
+INFO:whisperlivekit.audio_processor:internal_buffer=5.24s | lag=14.08s |
+DEBUG:whisperlivekit.audio_processor:Transcription processor received sentinel. Finishing.
+INFO:whisperlivekit.audio_processor:Finish flushed 4 tokens
+INFO:whisperlivekit.audio_processor:Transcription processor finishing due to stopping flag.
+INFO:whisperlivekit.audio_processor:Transcription processor task finished.
+INFO:whisperlivekit.audio_processor:Results formatter: All upstream processors are done and in stopping state. Terminating.
+INFO:whisperlivekit.basic_server:Results generator finished. Sending 'ready_to_stop' to client.
+INFO:whisperlivekit.basic_server:WebSocket disconnected by client during message receiving loop.
+INFO:whisperlivekit.basic_server:Cleaning up WebSocket endpoint...
+INFO:whisperlivekit.audio_processor:Starting cleanup of AudioProcessor resources.
+INFO:     connection closed
+INFO:whisperlivekit.audio_processor:Watchdog task cancelled.
+INFO:whisperlivekit.audio_processor:All processing tasks cancelled or finished.
+INFO:whisperlivekit.audio_processor:AudioProcessor cleanup complete.
+INFO:whisperlivekit.basic_server:WebSocket endpoint cleaned up successfully.
+INFO:     172.17.0.1:40480 - "WebSocket /asr" [accepted]
+INFO:whisperlivekit.basic_server:WebSocket connection opened.
+INFO:     connection open
+INFO:whisperlivekit.audio_processor:internal_buffer=0.00s | lag=0.02s | + Silence of = 1.67s
+INFO:whisperlivekit.audio_processor:internal_buffer=1.67s | lag=0.00s |
+INFO:whisperlivekit.audio_processor:Empty audio message received, initiating stop sequence.
+INFO:whisperlivekit.audio_processor:internal_buffer=1.73s | lag=1.15s |
+INFO:whisperlivekit.audio_processor:internal_buffer=2.14s | lag=3.57s | + Silence starting
+INFO:whisperlivekit.audio_processor:internal_buffer=2.14s | lag=6.33s | + Silence of = 0.39s | last_end = 1.8 |
+INFO:whisperlivekit.audio_processor:internal_buffer=2.52s | lag=5.94s |
+INFO:whisperlivekit.audio_processor:internal_buffer=2.96s | lag=8.81s | + Silence starting | last_end = 1.8 |
+INFO:whisperlivekit.audio_processor:internal_buffer=2.96s | lag=12.24s | + Silence of = 0.42s | last_end = 2.94 |
+INFO:whisperlivekit.audio_processor:internal_buffer=3.38s | lag=11.82s |
+INFO:whisperlivekit.audio_processor:internal_buffer=3.92s | lag=14.22s | + Silence starting | last_end = 2.94 |
+INFO:whisperlivekit.audio_processor:internal_buffer=3.92s | lag=17.16s | + Silence of = 0.32s | last_end = 2.94 |
+INFO:whisperlivekit.audio_processor:internal_buffer=4.25s | lag=16.83s |
+INFO:whisperlivekit.audio_processor:internal_buffer=4.79s | lag=19.36s | + Silence starting | last_end = 2.94 |
+INFO:whisperlivekit.audio_processor:internal_buffer=4.79s | lag=22.48s | + Silence of = 0.36s | last_end = 4.2 |
+INFO:whisperlivekit.audio_processor:internal_buffer=5.14s | lag=22.12s |
+INFO:whisperlivekit.audio_processor:internal_buffer=5.82s | lag=24.68s | + Silence starting | last_end = 4.2 |
+INFO:whisperlivekit.audio_processor:internal_buffer=5.82s | lag=27.72s | + Silence of = 0.32s | last_end = 5.38 |
+INFO:whisperlivekit.audio_processor:internal_buffer=6.15s | lag=27.40s |
+INFO:whisperlivekit.audio_processor:internal_buffer=6.36s | lag=30.38s | + Silence starting | last_end = 5.38 |
+INFO:whisperlivekit.audio_processor:internal_buffer=6.36s | lag=33.53s | + Silence of = 0.93s | last_end = 6.16 |
+INFO:whisperlivekit.audio_processor:internal_buffer=7.29s | lag=32.60s |
+INFO:whisperlivekit.audio_processor:internal_buffer=7.60s | lag=35.52s | + Silence starting | last_end = 6.16 |
+INFO:whisperlivekit.audio_processor:internal_buffer=7.60s | lag=38.81s | + Silence of = 0.61s | last_end = 7.1 |
+INFO:whisperlivekit.audio_processor:internal_buffer=8.21s | lag=38.20s |
+INFO:whisperlivekit.audio_processor:internal_buffer=8.55s | lag=41.20s | + Silence starting | last_end = 7.1 |
+INFO:whisperlivekit.audio_processor:internal_buffer=8.55s | lag=44.48s | + Silence of = 0.68s | last_end = 8.24 |
+INFO:whisperlivekit.audio_processor:internal_buffer=9.23s | lag=43.81s |
+INFO:whisperlivekit.audio_processor:internal_buffer=9.71s | lag=46.65s | + Silence starting | last_end = 8.24 |
+INFO:whisperlivekit.audio_processor:internal_buffer=9.71s | lag=50.10s | + Silence of = 3.65s | last_end = 9.28 |
+INFO:whisperlivekit.audio_processor:internal_buffer=13.36s | lag=46.45s |
+INFO:whisperlivekit.audio_processor:internal_buffer=13.70s | lag=62.59s | + Silence starting | last_end = 9.28 |
+INFO:whisperlivekit.audio_processor:internal_buffer=13.70s | lag=80.39s | + Silence of = 0.42s | last_end = 9.28 |
+INFO:whisperlivekit.audio_processor:internal_buffer=14.12s | lag=79.97s |
+INFO:whisperlivekit.audio_processor:internal_buffer=14.56s | lag=151.94s | + Silence starting | last_end = 13.28 |
+INFO:whisperlivekit.audio_processor:internal_buffer=14.56s | lag=227.18s | + Silence of = 0.80s | last_end = 13.28 |
+INFO:whisperlivekit.audio_processor:internal_buffer=15.36s | lag=226.38s |
+INFO:whisperlivekit.audio_processor:internal_buffer=6.31s | lag=298.80s | + Silence starting | last_end = 13.28 |
+INFO:whisperlivekit.audio_processor:internal_buffer=6.31s | lag=305.55s | + Silence of = 1.51s | last_end = 13.28 |
+INFO:whisperlivekit.audio_processor:internal_buffer=7.82s | lag=304.05s |
+INFO:whisperlivekit.audio_processor:internal_buffer=8.03s | lag=314.13s | + Silence starting | last_end = 13.28 |
+INFO:whisperlivekit.audio_processor:internal_buffer=8.03s | lag=322.96s | + Silence of = 0.68s | last_end = 13.28 |
+INFO:whisperlivekit.audio_processor:internal_buffer=8.71s | lag=322.29s |
+INFO:whisperlivekit.audio_processor:internal_buffer=8.98s | lag=338.45s | + Silence starting | last_end = 13.28 |
+INFO:whisperlivekit.audio_processor:internal_buffer=8.98s | lag=346.40s | + Silence of = 0.71s | last_end = 13.28 |
+INFO:whisperlivekit.audio_processor:internal_buffer=9.69s | lag=345.69s |
+INFO:whisperlivekit.audio_processor:internal_buffer=10.06s | lag=349.26s | + Silence starting | last_end = 13.28 |
+DEBUG:whisperlivekit.audio_processor:Transcription processor received sentinel. Finishing.
+INFO:whisperlivekit.audio_processor:Transcription processor finishing due to stopping flag.
+INFO:whisperlivekit.audio_processor:Transcription processor task finished.
+INFO:whisperlivekit.audio_processor:Results formatter: All upstream processors are done and in stopping state. Terminating.
+INFO:whisperlivekit.basic_server:Results generator finished. Sending 'ready_to_stop' to client.
+INFO:whisperlivekit.basic_server:WebSocket disconnected by client during message receiving loop.
+INFO:whisperlivekit.basic_server:Cleaning up WebSocket endpoint...
+INFO:whisperlivekit.audio_processor:Starting cleanup of AudioProcessor resources.
+INFO:     connection closed
+INFO:whisperlivekit.audio_processor:Watchdog task cancelled.
+INFO:whisperlivekit.audio_processor:All processing tasks cancelled or finished.
+INFO:whisperlivekit.audio_processor:AudioProcessor cleanup complete.
+INFO:whisperlivekit.basic_server:WebSocket endpoint cleaned up successfully.
+INFO:     172.17.0.1:46264 - "WebSocket /asr" [accepted]
+INFO:whisperlivekit.basic_server:WebSocket connection opened.
+INFO:     connection open
+INFO:whisperlivekit.audio_processor:internal_buffer=0.00s | lag=0.01s | + Silence of = 0.80s
+INFO:whisperlivekit.audio_processor:internal_buffer=0.80s | lag=0.00s |
+INFO:whisperlivekit.audio_processor:Empty audio message received, initiating stop sequence.
+INFO:whisperlivekit.audio_processor:Flushed remaining PCM buffer: 78 samples (0.00s)
+INFO:whisperlivekit.audio_processor:internal_buffer=0.84s | lag=2.03s |
+INFO:whisperlivekit.audio_processor:internal_buffer=4.72s | lag=1.32s | + Silence starting
+INFO:whisperlivekit.audio_processor:internal_buffer=4.72s | lag=4.58s | + Silence of = 1.49s | last_end = 4.06 |
+INFO:whisperlivekit.audio_processor:internal_buffer=6.21s | lag=3.09s |
+DEBUG:whisperlivekit.audio_processor:Transcription processor received sentinel. Finishing.
+INFO:whisperlivekit.audio_processor:Transcription processor finishing due to stopping flag.
+INFO:whisperlivekit.audio_processor:Transcription processor task finished.
+INFO:whisperlivekit.audio_processor:Results formatter: All upstream processors are done and in stopping state. Terminating.
+INFO:whisperlivekit.basic_server:Results generator finished. Sending 'ready_to_stop' to client.
+INFO:whisperlivekit.basic_server:WebSocket disconnected by client during message receiving loop.
+INFO:whisperlivekit.basic_server:Cleaning up WebSocket endpoint...
+INFO:whisperlivekit.audio_processor:Starting cleanup of AudioProcessor resources.
+INFO:     connection closed
+INFO:whisperlivekit.audio_processor:Watchdog task cancelled.
+INFO:whisperlivekit.audio_processor:All processing tasks cancelled or finished.
+INFO:whisperlivekit.audio_processor:AudioProcessor cleanup complete.
+INFO:whisperlivekit.basic_server:WebSocket endpoint cleaned up successfully.
+INFO:     172.17.0.1:34850 - "WebSocket /asr" [accepted]
+INFO:whisperlivekit.basic_server:WebSocket connection opened.
+INFO:     connection open
+INFO:whisperlivekit.audio_processor:internal_buffer=0.00s | lag=0.00s | + Silence of = 0.29s
+INFO:whisperlivekit.audio_processor:internal_buffer=0.29s | lag=0.00s |
+INFO:whisperlivekit.audio_processor:Empty audio message received, initiating stop sequence.
+INFO:whisperlivekit.audio_processor:internal_buffer=0.35s | lag=2.46s |
+INFO:whisperlivekit.audio_processor:internal_buffer=1.45s | lag=4.24s | + Silence starting
+INFO:whisperlivekit.audio_processor:internal_buffer=1.45s | lag=7.24s | + Silence of = 2.88s | last_end = 1.34 |
+INFO:whisperlivekit.audio_processor:internal_buffer=4.34s | lag=4.36s |
+INFO:whisperlivekit.audio_processor:internal_buffer=4.95s | lag=7.36s | + Silence starting | last_end = 1.34 |
+INFO:whisperlivekit.audio_processor:internal_buffer=4.95s | lag=10.94s | + Silence of = 6.34s | last_end = 4.92 |
+INFO:whisperlivekit.audio_processor:internal_buffer=0.00s | lag=4.60s |
+DEBUG:whisperlivekit.audio_processor:Transcription processor received sentinel. Finishing.
+INFO:whisperlivekit.audio_processor:Finish flushed 1 tokens
+INFO:whisperlivekit.audio_processor:Transcription processor finishing due to stopping flag.
+INFO:whisperlivekit.audio_processor:Transcription processor task finished.
+INFO:whisperlivekit.audio_processor:Results formatter: All upstream processors are done and in stopping state. Terminating.
+INFO:whisperlivekit.basic_server:Results generator finished. Sending 'ready_to_stop' to client.
+INFO:whisperlivekit.basic_server:WebSocket disconnected by client during message receiving loop.
+INFO:whisperlivekit.basic_server:Cleaning up WebSocket endpoint...
+INFO:whisperlivekit.audio_processor:Starting cleanup of AudioProcessor resources.
+INFO:     connection closed
+INFO:whisperlivekit.audio_processor:Watchdog task cancelled.
+INFO:whisperlivekit.audio_processor:All processing tasks cancelled or finished.
+INFO:whisperlivekit.audio_processor:AudioProcessor cleanup complete.
+INFO:whisperlivekit.basic_server:WebSocket endpoint cleaned up successfully.
+INFO:     172.17.0.1:44818 - "WebSocket /asr" [accepted]
+INFO:whisperlivekit.basic_server:WebSocket connection opened.
+INFO:     connection open
+INFO:whisperlivekit.audio_processor:internal_buffer=0.00s | lag=0.00s | + Silence of = 0.19s
+INFO:whisperlivekit.audio_processor:internal_buffer=0.19s | lag=0.00s |
+INFO:whisperlivekit.audio_processor:Empty audio message received, initiating stop sequence.
+INFO:whisperlivekit.audio_processor:Flushed remaining PCM buffer: 559 samples (0.03s)
+INFO:whisperlivekit.audio_processor:internal_buffer=0.26s | lag=2.73s |
+INFO:whisperlivekit.audio_processor:internal_buffer=3.43s | lag=3.06s | + Silence starting
+INFO:whisperlivekit.audio_processor:internal_buffer=3.43s | lag=6.55s | + Silence of = 0.45s | last_end = 3.0 |
+INFO:whisperlivekit.audio_processor:internal_buffer=3.89s | lag=6.10s |
+DEBUG:whisperlivekit.audio_processor:Transcription processor received sentinel. Finishing.
+INFO:whisperlivekit.audio_processor:Finish flushed 10 tokens
+INFO:whisperlivekit.audio_processor:Transcription processor finishing due to stopping flag.
+INFO:whisperlivekit.audio_processor:Transcription processor task finished.
+INFO:whisperlivekit.audio_processor:Results formatter: All upstream processors are done and in stopping state. Terminating.
+INFO:whisperlivekit.basic_server:Results generator finished. Sending 'ready_to_stop' to client.
+INFO:whisperlivekit.basic_server:WebSocket disconnected by client during message receiving loop.
+INFO:whisperlivekit.basic_server:Cleaning up WebSocket endpoint...
+INFO:whisperlivekit.audio_processor:Starting cleanup of AudioProcessor resources.
+INFO:     connection closed
+INFO:whisperlivekit.audio_processor:Watchdog task cancelled.
+INFO:whisperlivekit.audio_processor:All processing tasks cancelled or finished.
+INFO:whisperlivekit.audio_processor:AudioProcessor cleanup complete.
+INFO:whisperlivekit.basic_server:WebSocket endpoint cleaned up successfully.
+INFO:     172.17.0.1:41816 - "WebSocket /asr" [accepted]
+INFO:whisperlivekit.basic_server:WebSocket connection opened.
+INFO:     connection open
+INFO:whisperlivekit.audio_processor:internal_buffer=0.00s | lag=0.01s | + Silence of = 1.63s
+INFO:whisperlivekit.audio_processor:internal_buffer=1.63s | lag=0.00s |
+INFO:whisperlivekit.audio_processor:Empty audio message received, initiating stop sequence.
+INFO:whisperlivekit.audio_processor:Flushed remaining PCM buffer: 559 samples (0.03s)
+INFO:whisperlivekit.audio_processor:internal_buffer=1.70s | lag=1.19s |
+INFO:whisperlivekit.audio_processor:internal_buffer=2.11s | lag=3.61s | + Silence starting
+INFO:whisperlivekit.audio_processor:internal_buffer=2.11s | lag=6.45s | + Silence of = 0.32s | last_end = 1.78 |
+INFO:whisperlivekit.audio_processor:internal_buffer=2.43s | lag=6.13s |
+INFO:whisperlivekit.audio_processor:internal_buffer=2.97s | lag=9.11s | + Silence starting | last_end = 1.78 |
+INFO:whisperlivekit.audio_processor:internal_buffer=2.97s | lag=12.62s | + Silence of = 0.29s | last_end = 2.94 |
+INFO:whisperlivekit.audio_processor:internal_buffer=3.26s | lag=12.33s |
+INFO:whisperlivekit.audio_processor:internal_buffer=3.87s | lag=14.68s | + Silence starting | last_end = 2.94 |
+INFO:whisperlivekit.audio_processor:internal_buffer=3.87s | lag=17.70s | + Silence of = 0.26s | last_end = 2.94 |
+INFO:whisperlivekit.audio_processor:internal_buffer=4.13s | lag=17.44s |
+INFO:whisperlivekit.audio_processor:internal_buffer=4.74s | lag=19.84s | + Silence starting | last_end = 2.94 |
+INFO:whisperlivekit.audio_processor:internal_buffer=4.74s | lag=22.85s | + Silence of = 0.26s | last_end = 4.1 |
+INFO:whisperlivekit.audio_processor:internal_buffer=5.00s | lag=22.59s |
+INFO:whisperlivekit.audio_processor:internal_buffer=5.67s | lag=25.10s | + Silence starting | last_end = 4.1 |
+INFO:whisperlivekit.audio_processor:internal_buffer=5.67s | lag=28.23s | + Silence of = 0.36s | last_end = 5.04 |
+INFO:whisperlivekit.audio_processor:internal_buffer=6.03s | lag=27.88s |
+INFO:whisperlivekit.audio_processor:internal_buffer=6.37s | lag=30.77s | + Silence starting | last_end = 5.04 |
+INFO:whisperlivekit.audio_processor:internal_buffer=6.37s | lag=33.93s | + Silence of = 0.84s | last_end = 6.04 |
+INFO:whisperlivekit.audio_processor:internal_buffer=7.20s | lag=33.09s |
+INFO:whisperlivekit.audio_processor:internal_buffer=7.47s | lag=36.12s | + Silence starting | last_end = 6.04 |
+INFO:whisperlivekit.audio_processor:internal_buffer=7.47s | lag=39.51s | + Silence of = 0.71s | last_end = 7.04 |
+INFO:whisperlivekit.audio_processor:internal_buffer=8.18s | lag=38.80s |
+INFO:whisperlivekit.audio_processor:internal_buffer=8.45s | lag=41.86s | + Silence starting | last_end = 7.04 |
+INFO:whisperlivekit.audio_processor:internal_buffer=8.45s | lag=45.25s | + Silence of = 12.10s | last_end = 8.18 |
+INFO:whisperlivekit.audio_processor:internal_buffer=0.00s | lag=33.14s |
+DEBUG:whisperlivekit.audio_processor:Transcription processor received sentinel. Finishing.
+INFO:whisperlivekit.audio_processor:Transcription processor finishing due to stopping flag.
+INFO:whisperlivekit.audio_processor:Transcription processor task finished.
+INFO:whisperlivekit.audio_processor:Results formatter: All upstream processors are done and in stopping state. Terminating.
+INFO:whisperlivekit.basic_server:Results generator finished. Sending 'ready_to_stop' to client.
+INFO:whisperlivekit.basic_server:WebSocket disconnected by client during message receiving loop.
+INFO:whisperlivekit.basic_server:Cleaning up WebSocket endpoint...
+INFO:whisperlivekit.audio_processor:Starting cleanup of AudioProcessor resources.
+INFO:     connection closed
+INFO:whisperlivekit.audio_processor:Watchdog task cancelled.
+INFO:whisperlivekit.audio_processor:All processing tasks cancelled or finished.
+INFO:whisperlivekit.audio_processor:AudioProcessor cleanup complete.
+INFO:whisperlivekit.basic_server:WebSocket endpoint cleaned up successfully.
+INFO:     172.17.0.1:50756 - "WebSocket /asr" [accepted]
+INFO:whisperlivekit.basic_server:WebSocket connection opened.
+INFO:     connection open
+INFO:whisperlivekit.audio_processor:internal_buffer=0.00s | lag=0.01s | + Silence of = 0.80s
+INFO:whisperlivekit.audio_processor:internal_buffer=0.80s | lag=0.00s |
+INFO:whisperlivekit.audio_processor:Empty audio message received, initiating stop sequence.
+INFO:whisperlivekit.audio_processor:Flushed remaining PCM buffer: 78 samples (0.00s)
+INFO:whisperlivekit.audio_processor:internal_buffer=0.84s | lag=2.15s |
+INFO:whisperlivekit.audio_processor:internal_buffer=4.72s | lag=1.47s | + Silence starting
+INFO:whisperlivekit.audio_processor:internal_buffer=4.72s | lag=4.68s | + Silence of = 1.49s | last_end = 3.96 |
+INFO:whisperlivekit.audio_processor:internal_buffer=6.21s | lag=3.19s |
+DEBUG:whisperlivekit.audio_processor:Transcription processor received sentinel. Finishing.
+INFO:whisperlivekit.audio_processor:Transcription processor finishing due to stopping flag.
+INFO:whisperlivekit.audio_processor:Transcription processor task finished.
+INFO:whisperlivekit.audio_processor:Results formatter: All upstream processors are done and in stopping state. Terminating.
+INFO:whisperlivekit.basic_server:Results generator finished. Sending 'ready_to_stop' to client.
+INFO:whisperlivekit.basic_server:WebSocket disconnected by client during message receiving loop.
+INFO:whisperlivekit.basic_server:Cleaning up WebSocket endpoint...
+INFO:whisperlivekit.audio_processor:Starting cleanup of AudioProcessor resources.
+INFO:     connection closed
+INFO:whisperlivekit.audio_processor:Watchdog task cancelled.
+INFO:whisperlivekit.audio_processor:All processing tasks cancelled or finished.
+INFO:whisperlivekit.audio_processor:AudioProcessor cleanup complete.
+INFO:whisperlivekit.basic_server:WebSocket endpoint cleaned up successfully.
+INFO:     172.17.0.1:45526 - "WebSocket /asr" [accepted]
+INFO:whisperlivekit.basic_server:WebSocket connection opened.
+INFO:     connection open
+INFO:whisperlivekit.audio_processor:internal_buffer=0.00s | lag=0.00s | + Silence of = 0.29s
+INFO:whisperlivekit.audio_processor:internal_buffer=0.29s | lag=0.00s |
+INFO:whisperlivekit.audio_processor:Empty audio message received, initiating stop sequence.
+INFO:whisperlivekit.audio_processor:internal_buffer=0.35s | lag=2.43s |
+INFO:whisperlivekit.audio_processor:internal_buffer=1.48s | lag=4.26s | + Silence starting
+INFO:whisperlivekit.audio_processor:internal_buffer=1.48s | lag=7.33s | + Silence of = 2.72s | last_end = 1.42 |
+INFO:whisperlivekit.audio_processor:internal_buffer=4.20s | lag=4.60s |
+INFO:whisperlivekit.audio_processor:internal_buffer=5.73s | lag=6.58s | + Silence starting | last_end = 1.42 |
+INFO:whisperlivekit.audio_processor:internal_buffer=5.73s | lag=10.07s | + Silence of = 0.58s | last_end = 5.38 |
+INFO:whisperlivekit.audio_processor:internal_buffer=6.31s | lag=9.49s |
+INFO:whisperlivekit.audio_processor:internal_buffer=6.77s | lag=12.65s | + Silence starting | last_end = 5.38 |
+INFO:whisperlivekit.audio_processor:internal_buffer=6.77s | lag=16.19s | + Silence of = 1.03s | last_end = 6.26 |
+INFO:whisperlivekit.audio_processor:internal_buffer=7.80s | lag=15.16s |
+INFO:whisperlivekit.audio_processor:internal_buffer=8.11s | lag=60.96s | + Silence starting | last_end = 6.26 |
+INFO:whisperlivekit.audio_processor:internal_buffer=8.11s | lag=117.59s | + Silence of = 2.24s | last_end = 8.08 |
+INFO:whisperlivekit.audio_processor:internal_buffer=10.36s | lag=115.35s |
+INFO:whisperlivekit.audio_processor:internal_buffer=11.00s | lag=118.99s | + Silence starting | last_end = 8.08 |
+INFO:whisperlivekit.audio_processor:internal_buffer=11.00s | lag=123.32s | + Silence of = 0.48s | last_end = 10.88 |
+INFO:whisperlivekit.audio_processor:internal_buffer=11.48s | lag=122.83s |
+DEBUG:whisperlivekit.audio_processor:Transcription processor received sentinel. Finishing.
+INFO:whisperlivekit.audio_processor:Finish flushed 1 tokens
+INFO:whisperlivekit.audio_processor:Transcription processor finishing due to stopping flag.
+INFO:whisperlivekit.audio_processor:Transcription processor task finished.
+INFO:whisperlivekit.audio_processor:Results formatter: All upstream processors are done and in stopping state. Terminating.
+INFO:whisperlivekit.basic_server:Results generator finished. Sending 'ready_to_stop' to client.
+INFO:whisperlivekit.basic_server:WebSocket disconnected by client during message receiving loop.
+INFO:whisperlivekit.basic_server:Cleaning up WebSocket endpoint...
+INFO:whisperlivekit.audio_processor:Starting cleanup of AudioProcessor resources.
+INFO:     connection closed
+INFO:whisperlivekit.audio_processor:Watchdog task cancelled.
+INFO:whisperlivekit.audio_processor:All processing tasks cancelled or finished.
+INFO:whisperlivekit.audio_processor:AudioProcessor cleanup complete.
+INFO:whisperlivekit.basic_server:WebSocket endpoint cleaned up successfully.
+INFO:     172.17.0.1:58512 - "WebSocket /asr" [accepted]
+INFO:whisperlivekit.basic_server:WebSocket connection opened.
+INFO:     connection open
+INFO:whisperlivekit.audio_processor:internal_buffer=0.00s | lag=0.00s | + Silence of = 0.19s
+INFO:whisperlivekit.audio_processor:internal_buffer=0.19s | lag=0.00s |
+INFO:whisperlivekit.audio_processor:Empty audio message received, initiating stop sequence.
+INFO:whisperlivekit.audio_processor:internal_buffer=0.25s | lag=2.75s |
+INFO:whisperlivekit.audio_processor:internal_buffer=3.39s | lag=3.11s | + Silence starting
+INFO:whisperlivekit.audio_processor:internal_buffer=3.39s | lag=6.74s | + Silence of = 0.55s | last_end = 3.02 |
+INFO:whisperlivekit.audio_processor:internal_buffer=3.94s | lag=6.19s |
+DEBUG:whisperlivekit.audio_processor:Transcription processor received sentinel. Finishing.
+INFO:whisperlivekit.audio_processor:Finish flushed 10 tokens
+INFO:whisperlivekit.audio_processor:Transcription processor finishing due to stopping flag.
+INFO:whisperlivekit.audio_processor:Transcription processor task finished.
+INFO:whisperlivekit.audio_processor:Results formatter: All upstream processors are done and in stopping state. Terminating.
+INFO:whisperlivekit.basic_server:Results generator finished. Sending 'ready_to_stop' to client.
+INFO:whisperlivekit.basic_server:WebSocket disconnected by client during message receiving loop.
+INFO:whisperlivekit.basic_server:Cleaning up WebSocket endpoint...
+INFO:whisperlivekit.audio_processor:Starting cleanup of AudioProcessor resources.
+INFO:     connection closed
+INFO:whisperlivekit.audio_processor:Watchdog task cancelled.
+INFO:whisperlivekit.audio_processor:All processing tasks cancelled or finished.
+INFO:whisperlivekit.audio_processor:AudioProcessor cleanup complete.
+INFO:whisperlivekit.basic_server:WebSocket endpoint cleaned up successfully.
+INFO:     172.17.0.1:43288 - "WebSocket /asr" [accepted]
+INFO:whisperlivekit.basic_server:WebSocket connection opened.
+INFO:     connection open
+INFO:whisperlivekit.audio_processor:internal_buffer=0.00s | lag=0.02s | + Silence of = 1.67s
+INFO:whisperlivekit.audio_processor:internal_buffer=1.67s | lag=0.00s |
+INFO:whisperlivekit.audio_processor:Empty audio message received, initiating stop sequence.
+INFO:whisperlivekit.audio_processor:internal_buffer=1.73s | lag=1.22s |
+INFO:whisperlivekit.audio_processor:internal_buffer=2.14s | lag=3.70s | + Silence starting
+INFO:whisperlivekit.audio_processor:internal_buffer=2.14s | lag=6.52s | + Silence of = 0.32s | last_end = 1.82 |
+INFO:whisperlivekit.audio_processor:internal_buffer=2.46s | lag=6.20s |
+INFO:whisperlivekit.audio_processor:internal_buffer=2.96s | lag=9.12s | + Silence starting | last_end = 1.82 |
+INFO:whisperlivekit.audio_processor:internal_buffer=2.96s | lag=12.65s | + Silence of = 0.36s | last_end = 2.94 |
+INFO:whisperlivekit.audio_processor:internal_buffer=3.32s | lag=12.29s |
+INFO:whisperlivekit.audio_processor:internal_buffer=3.86s | lag=14.74s | + Silence starting | last_end = 2.94 |
+INFO:whisperlivekit.audio_processor:internal_buffer=3.86s | lag=17.75s | + Silence of = 0.32s | last_end = 2.94 |
+INFO:whisperlivekit.audio_processor:internal_buffer=4.18s | lag=17.43s |
+INFO:whisperlivekit.audio_processor:internal_buffer=4.78s | lag=19.88s | + Silence starting | last_end = 2.94 |
+INFO:whisperlivekit.audio_processor:internal_buffer=4.78s | lag=22.90s | + Silence of = 0.32s | last_end = 4.14 |
+INFO:whisperlivekit.audio_processor:internal_buffer=5.10s | lag=22.58s |
+INFO:whisperlivekit.audio_processor:internal_buffer=5.78s | lag=25.09s | + Silence starting | last_end = 4.14 |
+INFO:whisperlivekit.audio_processor:internal_buffer=5.78s | lag=28.30s | + Silence of = 0.32s | last_end = 5.32 |
+INFO:whisperlivekit.audio_processor:internal_buffer=6.11s | lag=27.98s |
+INFO:whisperlivekit.audio_processor:internal_buffer=6.42s | lag=30.84s | + Silence starting | last_end = 5.32 |
+INFO:whisperlivekit.audio_processor:internal_buffer=6.42s | lag=34.10s | + Silence of = 0.87s | last_end = 6.08 |
+INFO:whisperlivekit.audio_processor:internal_buffer=7.29s | lag=33.24s |
+INFO:whisperlivekit.audio_processor:internal_buffer=7.60s | lag=36.44s | + Silence starting | last_end = 6.08 |
+INFO:whisperlivekit.audio_processor:internal_buffer=7.60s | lag=39.82s | + Silence of = 0.64s | last_end = 7.1 |
+INFO:whisperlivekit.audio_processor:internal_buffer=8.24s | lag=39.18s |
+INFO:whisperlivekit.audio_processor:internal_buffer=8.51s | lag=42.31s | + Silence starting | last_end = 7.1 |
+INFO:whisperlivekit.audio_processor:internal_buffer=8.51s | lag=45.58s | + Silence of = 0.71s | last_end = 8.24 |
+INFO:whisperlivekit.audio_processor:internal_buffer=9.22s | lag=44.87s |
+INFO:whisperlivekit.audio_processor:internal_buffer=9.70s | lag=47.74s | + Silence starting | last_end = 8.24 |
+INFO:whisperlivekit.audio_processor:internal_buffer=9.70s | lag=51.06s | + Silence of = 4.29s | last_end = 9.2 |
+INFO:whisperlivekit.audio_processor:internal_buffer=13.99s | lag=46.77s |
+INFO:whisperlivekit.audio_processor:internal_buffer=14.32s | lag=110.11s | + Silence starting | last_end = 9.2 |
+DEBUG:whisperlivekit.audio_processor:Transcription processor received sentinel. Finishing.
+INFO:whisperlivekit.audio_processor:Finish flushed 27 tokens
+INFO:whisperlivekit.audio_processor:Transcription processor finishing due to stopping flag.
+INFO:whisperlivekit.audio_processor:Transcription processor task finished.
+INFO:whisperlivekit.audio_processor:Results formatter: All upstream processors are done and in stopping state. Terminating.
+INFO:whisperlivekit.basic_server:Results generator finished. Sending 'ready_to_stop' to client.
+INFO:whisperlivekit.basic_server:WebSocket disconnected by client during message receiving loop.
+INFO:whisperlivekit.basic_server:Cleaning up WebSocket endpoint...
+INFO:whisperlivekit.audio_processor:Starting cleanup of AudioProcessor resources.
+INFO:     connection closed
+INFO:whisperlivekit.audio_processor:Watchdog task cancelled.
+INFO:whisperlivekit.audio_processor:All processing tasks cancelled or finished.
+INFO:whisperlivekit.audio_processor:AudioProcessor cleanup complete.
+INFO:whisperlivekit.basic_server:WebSocket endpoint cleaned up successfully.
+INFO:     172.17.0.1:50552 - "WebSocket /asr" [accepted]
+INFO:whisperlivekit.basic_server:WebSocket connection opened.
+INFO:     connection open
+INFO:whisperlivekit.audio_processor:internal_buffer=0.00s | lag=0.01s | + Silence of = 0.80s
+INFO:whisperlivekit.audio_processor:internal_buffer=0.80s | lag=0.00s |
+INFO:whisperlivekit.audio_processor:Empty audio message received, initiating stop sequence.
+INFO:whisperlivekit.audio_processor:Flushed remaining PCM buffer: 78 samples (0.00s)
+INFO:whisperlivekit.audio_processor:internal_buffer=0.84s | lag=1.95s |
+INFO:whisperlivekit.audio_processor:internal_buffer=4.80s | lag=1.29s | + Silence starting
+INFO:whisperlivekit.audio_processor:internal_buffer=4.80s | lag=4.48s | + Silence of = 1.43s | last_end = 4.02 |
+INFO:whisperlivekit.audio_processor:internal_buffer=6.23s | lag=3.06s |
+DEBUG:whisperlivekit.audio_processor:Transcription processor received sentinel. Finishing.
+INFO:whisperlivekit.audio_processor:Transcription processor finishing due to stopping flag.
+INFO:whisperlivekit.audio_processor:Transcription processor task finished.
+INFO:whisperlivekit.audio_processor:Results formatter: All upstream processors are done and in stopping state. Terminating.
+INFO:whisperlivekit.basic_server:Results generator finished. Sending 'ready_to_stop' to client.
+INFO:whisperlivekit.basic_server:WebSocket disconnected by client during message receiving loop.
+INFO:whisperlivekit.basic_server:Cleaning up WebSocket endpoint...
+INFO:whisperlivekit.audio_processor:Starting cleanup of AudioProcessor resources.
+INFO:     connection closed
+INFO:whisperlivekit.audio_processor:Watchdog task cancelled.
+INFO:whisperlivekit.audio_processor:All processing tasks cancelled or finished.
+INFO:whisperlivekit.audio_processor:AudioProcessor cleanup complete.
+INFO:whisperlivekit.basic_server:WebSocket endpoint cleaned up successfully.
+INFO:     172.17.0.1:59296 - "WebSocket /asr" [accepted]
+INFO:whisperlivekit.basic_server:WebSocket connection opened.
+INFO:     connection open
+INFO:whisperlivekit.audio_processor:internal_buffer=0.00s | lag=0.00s | + Silence of = 0.19s
+INFO:whisperlivekit.audio_processor:internal_buffer=0.19s | lag=0.00s |
+INFO:whisperlivekit.audio_processor:Empty audio message received, initiating stop sequence.
+INFO:whisperlivekit.audio_processor:internal_buffer=0.25s | lag=2.51s |
+INFO:whisperlivekit.audio_processor:internal_buffer=1.50s | lag=4.21s | + Silence starting
+INFO:whisperlivekit.audio_processor:internal_buffer=1.50s | lag=7.18s | + Silence of = 0.36s | last_end = 1.36 |
+INFO:whisperlivekit.audio_processor:internal_buffer=1.86s | lag=6.83s |
+INFO:whisperlivekit.audio_processor:internal_buffer=5.71s | lag=6.41s | + Silence starting | last_end = 1.36 |
+INFO:whisperlivekit.audio_processor:internal_buffer=5.71s | lag=9.79s | + Silence of = 0.84s | last_end = 5.32 |
+INFO:whisperlivekit.audio_processor:internal_buffer=6.55s | lag=8.96s |
+INFO:whisperlivekit.audio_processor:internal_buffer=6.79s | lag=12.19s | + Silence starting | last_end = 5.32 |
+INFO:whisperlivekit.audio_processor:internal_buffer=6.79s | lag=15.57s | + Silence of = 1.03s | last_end = 5.32 |
+INFO:whisperlivekit.audio_processor:internal_buffer=7.81s | lag=14.54s |
+INFO:whisperlivekit.audio_processor:internal_buffer=8.12s | lag=17.89s | + Silence starting | last_end = 5.32 |
+DEBUG:whisperlivekit.audio_processor:Transcription processor received sentinel. Finishing.
+INFO:whisperlivekit.audio_processor:Transcription processor finishing due to stopping flag.
+INFO:whisperlivekit.audio_processor:Transcription processor task finished.
+INFO:whisperlivekit.audio_processor:Results formatter: All upstream processors are done and in stopping state. Terminating.
+INFO:whisperlivekit.basic_server:Results generator finished. Sending 'ready_to_stop' to client.
+INFO:whisperlivekit.basic_server:WebSocket disconnected by client during message receiving loop.
+INFO:whisperlivekit.basic_server:Cleaning up WebSocket endpoint...
+INFO:whisperlivekit.audio_processor:Starting cleanup of AudioProcessor resources.
+INFO:     connection closed
+INFO:whisperlivekit.audio_processor:Watchdog task cancelled.
+INFO:whisperlivekit.audio_processor:All processing tasks cancelled or finished.
+INFO:whisperlivekit.audio_processor:AudioProcessor cleanup complete.
+INFO:whisperlivekit.basic_server:WebSocket endpoint cleaned up successfully.
+INFO:     172.17.0.1:49230 - "WebSocket /asr" [accepted]
+INFO:whisperlivekit.basic_server:WebSocket connection opened.
+INFO:     connection open
+INFO:whisperlivekit.audio_processor:internal_buffer=0.00s | lag=0.00s | + Silence of = 0.26s
+INFO:whisperlivekit.audio_processor:internal_buffer=0.26s | lag=0.00s |
+INFO:whisperlivekit.audio_processor:Empty audio message received, initiating stop sequence.
+INFO:whisperlivekit.audio_processor:internal_buffer=0.33s | lag=2.44s |
+INFO:whisperlivekit.audio_processor:internal_buffer=3.40s | lag=2.81s | + Silence starting
+INFO:whisperlivekit.audio_processor:internal_buffer=3.40s | lag=6.24s | + Silence of = 0.45s | last_end = 2.98 |
+INFO:whisperlivekit.audio_processor:internal_buffer=3.85s | lag=5.79s |
+INFO:whisperlivekit.audio_processor:internal_buffer=5.10s | lag=8.57s | + Silence starting | last_end = 2.98 |
+INFO:whisperlivekit.audio_processor:internal_buffer=5.10s | lag=12.64s | + Silence of = 0.13s | last_end = 5.02 |
+INFO:whisperlivekit.audio_processor:internal_buffer=5.23s | lag=12.51s |
+DEBUG:whisperlivekit.audio_processor:Transcription processor received sentinel. Finishing.
+INFO:whisperlivekit.audio_processor:Finish flushed 4 tokens
+INFO:whisperlivekit.audio_processor:Transcription processor finishing due to stopping flag.
+INFO:whisperlivekit.audio_processor:Transcription processor task finished.
+INFO:whisperlivekit.audio_processor:Results formatter: All upstream processors are done and in stopping state. Terminating.
+INFO:whisperlivekit.basic_server:Results generator finished. Sending 'ready_to_stop' to client.
+INFO:whisperlivekit.basic_server:WebSocket disconnected by client during message receiving loop.
+INFO:whisperlivekit.basic_server:Cleaning up WebSocket endpoint...
+INFO:whisperlivekit.audio_processor:Starting cleanup of AudioProcessor resources.
+INFO:     connection closed
+INFO:whisperlivekit.audio_processor:Watchdog task cancelled.
+INFO:whisperlivekit.audio_processor:All processing tasks cancelled or finished.
+INFO:whisperlivekit.audio_processor:AudioProcessor cleanup complete.
+INFO:whisperlivekit.basic_server:WebSocket endpoint cleaned up successfully.
+INFO:     172.17.0.1:47876 - "WebSocket /asr" [accepted]
+INFO:whisperlivekit.basic_server:WebSocket connection opened.
+INFO:     connection open
+INFO:whisperlivekit.audio_processor:internal_buffer=0.00s | lag=0.02s | + Silence of = 1.67s
+INFO:whisperlivekit.audio_processor:internal_buffer=1.67s | lag=0.00s |
+INFO:whisperlivekit.audio_processor:Empty audio message received, initiating stop sequence.
+INFO:whisperlivekit.audio_processor:internal_buffer=1.73s | lag=1.07s |
+INFO:whisperlivekit.audio_processor:internal_buffer=2.14s | lag=3.47s | + Silence starting
+INFO:whisperlivekit.audio_processor:internal_buffer=2.14s | lag=6.25s | + Silence of = 0.42s | last_end = 1.78 |
+INFO:whisperlivekit.audio_processor:internal_buffer=2.56s | lag=5.83s |
+INFO:whisperlivekit.audio_processor:internal_buffer=2.93s | lag=8.45s | + Silence starting | last_end = 1.78 |
+INFO:whisperlivekit.audio_processor:internal_buffer=2.93s | lag=11.42s | + Silence of = 0.45s | last_end = 2.9 |
+INFO:whisperlivekit.audio_processor:internal_buffer=3.38s | lag=10.97s |
+INFO:whisperlivekit.audio_processor:internal_buffer=3.82s | lag=13.41s | + Silence starting | last_end = 2.9 |
+INFO:whisperlivekit.audio_processor:internal_buffer=3.82s | lag=16.30s | + Silence of = 0.36s | last_end = 2.9 |
+INFO:whisperlivekit.audio_processor:internal_buffer=4.17s | lag=15.95s |
+INFO:whisperlivekit.audio_processor:internal_buffer=4.71s | lag=18.39s | + Silence starting | last_end = 2.9 |
+INFO:whisperlivekit.audio_processor:internal_buffer=4.71s | lag=21.40s | + Silence of = 0.36s | last_end = 2.9 |
+INFO:whisperlivekit.audio_processor:internal_buffer=5.07s | lag=21.04s |
+INFO:whisperlivekit.audio_processor:internal_buffer=5.71s | lag=23.46s | + Silence starting | last_end = 2.9 |
+INFO:whisperlivekit.audio_processor:internal_buffer=5.71s | lag=26.53s | + Silence of = 1.44s | last_end = 5.12 |
+INFO:whisperlivekit.audio_processor:internal_buffer=7.15s | lag=25.09s |
+INFO:whisperlivekit.audio_processor:internal_buffer=7.46s | lag=28.11s | + Silence starting | last_end = 5.12 |
+INFO:whisperlivekit.audio_processor:internal_buffer=7.46s | lag=31.40s | + Silence of = 0.61s | last_end = 7.02 |
+INFO:whisperlivekit.audio_processor:internal_buffer=8.08s | lag=30.79s |
+INFO:whisperlivekit.audio_processor:internal_buffer=8.42s | lag=33.65s | + Silence starting | last_end = 7.02 |
+INFO:whisperlivekit.audio_processor:internal_buffer=8.42s | lag=36.94s | + Silence of = 0.71s | last_end = 8.02 |
+INFO:whisperlivekit.audio_processor:internal_buffer=9.12s | lag=36.23s |
+INFO:whisperlivekit.audio_processor:internal_buffer=9.56s | lag=39.13s | + Silence starting | last_end = 8.02 |
+INFO:whisperlivekit.audio_processor:internal_buffer=9.56s | lag=42.51s | + Silence of = 3.65s | last_end = 9.2 |
+INFO:whisperlivekit.audio_processor:internal_buffer=13.22s | lag=38.86s |
+INFO:whisperlivekit.audio_processor:internal_buffer=13.62s | lag=54.02s | + Silence starting | last_end = 9.2 |
+INFO:whisperlivekit.audio_processor:internal_buffer=13.62s | lag=69.59s | + Silence of = 0.36s | last_end = 10.62 |
+INFO:whisperlivekit.audio_processor:internal_buffer=13.97s | lag=69.24s |
+INFO:whisperlivekit.audio_processor:internal_buffer=14.41s | lag=132.52s | + Silence starting | last_end = 10.62 |
+INFO:whisperlivekit.audio_processor:internal_buffer=14.41s | lag=212.17s | + Silence of = 0.80s | last_end = 10.62 |
+INFO:whisperlivekit.audio_processor:internal_buffer=15.22s | lag=211.36s |
+INFO:whisperlivekit.audio_processor:internal_buffer=4.83s | lag=275.37s | + Silence starting | last_end = 10.62 |
+INFO:whisperlivekit.audio_processor:internal_buffer=4.83s | lag=293.44s | + Silence of = 1.51s | last_end = 10.62 |
+INFO:whisperlivekit.audio_processor:internal_buffer=6.33s | lag=291.94s |
+INFO:whisperlivekit.audio_processor:internal_buffer=6.60s | lag=327.07s | + Silence starting | last_end = 10.62 |
+INFO:whisperlivekit.audio_processor:internal_buffer=6.60s | lag=347.58s | + Silence of = 0.64s | last_end = 10.62 |
+INFO:whisperlivekit.audio_processor:internal_buffer=7.25s | lag=346.94s |
+INFO:whisperlivekit.audio_processor:internal_buffer=7.52s | lag=350.26s | + Silence starting | last_end = 10.62 |
+INFO:whisperlivekit.audio_processor:internal_buffer=7.52s | lag=353.76s | + Silence of = 0.68s | last_end = 17.64 |
+INFO:whisperlivekit.audio_processor:internal_buffer=8.19s | lag=353.09s |
+INFO:whisperlivekit.audio_processor:internal_buffer=8.56s | lag=365.42s | + Silence starting | last_end = 17.64 |
+DEBUG:whisperlivekit.audio_processor:Transcription processor received sentinel. Finishing.
+INFO:whisperlivekit.audio_processor:Transcription processor finishing due to stopping flag.
+INFO:whisperlivekit.audio_processor:Transcription processor task finished.
+INFO:whisperlivekit.audio_processor:Results formatter: All upstream processors are done and in stopping state. Terminating.
+INFO:whisperlivekit.basic_server:Results generator finished. Sending 'ready_to_stop' to client.
+INFO:whisperlivekit.basic_server:WebSocket disconnected by client during message receiving loop.
+INFO:whisperlivekit.basic_server:Cleaning up WebSocket endpoint...
+INFO:whisperlivekit.audio_processor:Starting cleanup of AudioProcessor resources.
+INFO:     connection closed
+INFO:whisperlivekit.audio_processor:Watchdog task cancelled.
+INFO:whisperlivekit.audio_processor:All processing tasks cancelled or finished.
+INFO:whisperlivekit.audio_processor:AudioProcessor cleanup complete.
+INFO:whisperlivekit.basic_server:WebSocket endpoint cleaned up successfully.
+INFO:     172.17.0.1:36530 - "WebSocket /asr" [accepted]
+INFO:whisperlivekit.basic_server:WebSocket connection opened.
+INFO:     connection open
+INFO:whisperlivekit.audio_processor:internal_buffer=0.00s | lag=0.01s | + Silence of = 0.80s
+INFO:whisperlivekit.audio_processor:internal_buffer=0.80s | lag=0.00s |
+INFO:whisperlivekit.audio_processor:Empty audio message received, initiating stop sequence.
+INFO:whisperlivekit.audio_processor:Flushed remaining PCM buffer: 78 samples (0.00s)
+INFO:whisperlivekit.audio_processor:internal_buffer=0.84s | lag=2.04s |
+INFO:whisperlivekit.audio_processor:internal_buffer=4.72s | lag=1.27s | + Silence starting
+INFO:whisperlivekit.audio_processor:internal_buffer=4.72s | lag=4.39s | + Silence of = 1.49s | last_end = 4.06 |
+INFO:whisperlivekit.audio_processor:internal_buffer=6.21s | lag=2.90s |
+DEBUG:whisperlivekit.audio_processor:Transcription processor received sentinel. Finishing.
+INFO:whisperlivekit.audio_processor:Transcription processor finishing due to stopping flag.
+INFO:whisperlivekit.audio_processor:Transcription processor task finished.
+INFO:whisperlivekit.audio_processor:Results formatter: All upstream processors are done and in stopping state. Terminating.
+INFO:whisperlivekit.basic_server:Results generator finished. Sending 'ready_to_stop' to client.
+INFO:whisperlivekit.basic_server:WebSocket disconnected by client during message receiving loop.
+INFO:whisperlivekit.basic_server:Cleaning up WebSocket endpoint...
+INFO:whisperlivekit.audio_processor:Starting cleanup of AudioProcessor resources.
+INFO:     connection closed
+INFO:whisperlivekit.audio_processor:Watchdog task cancelled.
+INFO:whisperlivekit.audio_processor:All processing tasks cancelled or finished.
+INFO:whisperlivekit.audio_processor:AudioProcessor cleanup complete.
+INFO:whisperlivekit.basic_server:WebSocket endpoint cleaned up successfully.
+Stopping wlk-bench-large-v3_localagreement_auto_vac1_vad1-64c54587...
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [1]
+
+=== attempt launcher=wlk-up.sh time=2026-03-09T20:57:07.432783+00:00 ===
+Creating and starting wlk-bench-large-v3_localagreement_auto_vac1_vad1-64c54587 on port 8675...
+
+The command 'docker' could not be found in this WSL 2 distro.
+We recommend to activate the WSL integration in Docker Desktop settings.
+
+For details about using Docker Desktop with WSL 2, visit:
+
+https://docs.docker.com/go/wsl2/
+
+
+=== attempt launcher=direct-fallback time=2026-03-09T20:57:07.937392+00:00 ===
+
+=== attempt launcher=wlk-up.sh time=2026-03-09T20:57:35.372636+00:00 ===
+Starting existing wlk-bench-large-v3_localagreement_auto_vac1_vad1-64c54587...
+wlk-bench-large-v3_localagreement_auto_vac1_vad1-64c54587
+
+=== attempt launcher=direct-fallback time=2026-03-09T20:57:36.647385+00:00 ===
+
+=== attempt launcher=wlk-up.sh time=2026-03-09T20:57:50.496537+00:00 ===
+Container wlk-bench-large-v3_localagreement_auto_vac1_vad1-64c54587 already running.
+
+=== attempt launcher=direct-fallback time=2026-03-09T20:57:51.650938+00:00 ===
+
+=== attempt launcher=wlk-up.sh time=2026-03-09T21:06:36.130272+00:00 ===
+Container wlk-bench-large-v3_localagreement_auto_vac1_vad1-64c54587 already running.
+Stopping wlk-bench-large-v3_localagreement_auto_vac1_vad1-64c54587...
+
+=== attempt launcher=wlk-up.sh time=2026-03-09T21:10:33.522358+00:00 ===
+Container wlk-bench-large-v3_localagreement_auto_vac1_vad1-64c54587 already exists; starting it instead of creating a new one...
+wlk-bench-large-v3_localagreement_auto_vac1_vad1-64c54587
+
+=== attempt launcher=direct-fallback time=2026-03-09T21:10:32.581959+00:00 ===
+
+=== attempt launcher=wlk-up.sh time=2026-03-09T21:11:00.364006+00:00 ===
+Container wlk-bench-large-v3_localagreement_auto_vac1_vad1-64c54587 already exists; starting it instead of creating a new one...
+wlk-bench-large-v3_localagreement_auto_vac1_vad1-64c54587
+
+=== attempt launcher=direct-fallback time=2026-03-09T21:11:01.500130+00:00 ===
+
+=== attempt launcher=wlk-up.sh time=2026-03-09T21:11:13.626595+00:00 ===
+Container wlk-bench-large-v3_localagreement_auto_vac1_vad1-64c54587 already running.
+Stopping wlk-bench-large-v3_localagreement_auto_vac1_vad1-64c54587...
+
+=== attempt launcher=wlk-up.sh time=2026-03-09T21:46:17.339417+00:00 ===
+Container wlk-bench-large-v3_localagreement_auto_vac1_vad1-64c54587 already exists; starting it instead of creating a new one...
+/mnt/wsl/docker-desktop/cli-tools/usr/bin/docker start wlk-bench-large-v3_localagreement_auto_vac1_vad1-64c54587
+wlk-bench-large-v3_localagreement_auto_vac1_vad1-64c54587
+
+=== attempt launcher=direct-fallback time=2026-03-09T21:46:18.515094+00:00 ===
+
+=== attempt launcher=wlk-up.sh time=2026-03-09T21:46:55.430021+00:00 ===
+Container wlk-bench-large-v3_localagreement_auto_vac1_vad1-64c54587 already running.
+Stopping wlk-bench-large-v3_localagreement_auto_vac1_vad1-64c54587...
+/mnt/wsl/docker-desktop/cli-tools/usr/bin/docker stop wlk-bench-large-v3_localagreement_auto_vac1_vad1-64c54587
+
+=== attempt launcher=wlk-up.sh time=2026-03-09T21:50:55.027208+00:00 ===
+Container wlk-bench-large-v3_localagreement_auto_vac1_vad1-64c54587 already exists; starting it instead of creating a new one...
+/mnt/wsl/docker-desktop/cli-tools/usr/bin/docker start wlk-bench-large-v3_localagreement_auto_vac1_vad1-64c54587
+wlk-bench-large-v3_localagreement_auto_vac1_vad1-64c54587
+
+=== attempt launcher=direct-fallback time=2026-03-09T21:50:56.179497+00:00 ===
+
+=== attempt launcher=wlk-up.sh time=2026-03-09T21:51:15.141501+00:00 ===
+Container wlk-bench-large-v3_localagreement_auto_vac1_vad1-64c54587 already running.
+Stopping wlk-bench-large-v3_localagreement_auto_vac1_vad1-64c54587...
+/mnt/wsl/docker-desktop/cli-tools/usr/bin/docker stop wlk-bench-large-v3_localagreement_auto_vac1_vad1-64c54587
+
+=== attempt launcher=wlk-up.sh time=2026-03-09T22:06:25.972545+00:00 ===
+Container wlk-bench-large-v3_localagreement_auto_vac1_vad1-64c54587 already exists; starting it instead of creating a new one...
+/mnt/wsl/docker-desktop/cli-tools/usr/bin/docker start -a wlk-bench-large-v3_localagreement_auto_vac1_vad1-64c54587
+INFO:     Started server process [1]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8675 (Press CTRL+C to quit)
+INFO:     172.17.0.1:34690 - "WebSocket /asr" [accepted]
+INFO:whisperlivekit.basic_server:WebSocket connection opened.
+INFO:     connection open
+INFO:whisperlivekit.basic_server:WebSocket disconnected by client during message receiving loop.
+INFO:whisperlivekit.basic_server:Cleaning up WebSocket endpoint...
+INFO:     connection closed
+INFO:whisperlivekit.basic_server:WebSocket results handler task was cancelled.
+INFO:whisperlivekit.audio_processor:Starting cleanup of AudioProcessor resources.
+INFO:whisperlivekit.audio_processor:Watchdog task cancelled.
+INFO:whisperlivekit.audio_processor:All processing tasks cancelled or finished.
+INFO:whisperlivekit.audio_processor:AudioProcessor cleanup complete.
+INFO:whisperlivekit.basic_server:WebSocket endpoint cleaned up successfully.
+INFO:     172.17.0.1:34706 - "WebSocket /asr" [accepted]
+INFO:whisperlivekit.basic_server:WebSocket connection opened.
+INFO:     connection open
+INFO:whisperlivekit.audio_processor:internal_buffer=0.00s | lag=0.02s | + Silence of = 0.26s
+INFO:whisperlivekit.audio_processor:internal_buffer=0.26s | lag=0.00s |
+INFO:whisperlivekit.audio_processor:Empty audio message received, initiating stop sequence.
+INFO:whisperlivekit.audio_processor:internal_buffer=0.99s | lag=2.18s |
+INFO:whisperlivekit.audio_processor:internal_buffer=1.51s | lag=4.75s | + Silence starting | last_end = 1.0 |
+INFO:whisperlivekit.audio_processor:internal_buffer=1.51s | lag=5.48s | + Silence of = 0.36s | last_end = 1.34 |
+INFO:whisperlivekit.audio_processor:internal_buffer=1.86s | lag=5.13s |
+INFO:whisperlivekit.audio_processor:internal_buffer=5.71s | lag=4.96s | + Silence starting | last_end = 1.34 |
+INFO:whisperlivekit.audio_processor:internal_buffer=5.71s | lag=8.65s | + Silence of = 0.77s | last_end = 5.34 |
+INFO:whisperlivekit.audio_processor:internal_buffer=6.49s | lag=7.88s |
+INFO:whisperlivekit.audio_processor:internal_buffer=6.79s | lag=11.36s | + Silence starting | last_end = 5.34 |
+INFO:whisperlivekit.audio_processor:internal_buffer=6.79s | lag=15.23s | + Silence of = 1.03s | last_end = 5.34 |
+INFO:whisperlivekit.audio_processor:internal_buffer=7.81s | lag=14.20s |
+INFO:whisperlivekit.audio_processor:internal_buffer=8.30s | lag=19.34s | + Silence starting | last_end = 5.34 |
+DEBUG:whisperlivekit.audio_processor:Transcription processor received sentinel. Finishing.
+INFO:whisperlivekit.audio_processor:Transcription processor finishing due to stopping flag.
+INFO:whisperlivekit.audio_processor:Transcription processor task finished.
+INFO:whisperlivekit.audio_processor:Results formatter: All upstream processors are done and in stopping state. Terminating.
+INFO:whisperlivekit.basic_server:Results generator finished. Sending 'ready_to_stop' to client.
+INFO:whisperlivekit.basic_server:WebSocket disconnected by client during message receiving loop.
+INFO:whisperlivekit.basic_server:Cleaning up WebSocket endpoint...
+INFO:whisperlivekit.audio_processor:Starting cleanup of AudioProcessor resources.
+INFO:     connection closed
+INFO:whisperlivekit.audio_processor:Watchdog task cancelled.
+INFO:whisperlivekit.audio_processor:All processing tasks cancelled or finished.
+INFO:whisperlivekit.audio_processor:AudioProcessor cleanup complete.
+INFO:whisperlivekit.basic_server:WebSocket endpoint cleaned up successfully.
+Stopping wlk-bench-large-v3_localagreement_auto_vac1_vad1-64c54587...
+/mnt/wsl/docker-desktop/cli-tools/usr/bin/docker stop wlk-bench-large-v3_localagreement_auto_vac1_vad1-64c54587
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [1]
+
+=== attempt launcher=wlk-up.sh time=2026-03-09T22:08:30.931683+00:00 ===
+Container wlk-bench-large-v3_localagreement_auto_vac1_vad1-64c54587 already exists; starting it instead of creating a new one...
+/mnt/wsl/docker-desktop/cli-tools/usr/bin/docker start -a wlk-bench-large-v3_localagreement_auto_vac1_vad1-64c54587
+INFO:     Started server process [1]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8675 (Press CTRL+C to quit)
+INFO:     172.17.0.1:56878 - "WebSocket /asr" [accepted]
+INFO:whisperlivekit.basic_server:WebSocket connection opened.
+INFO:     connection open
+INFO:whisperlivekit.basic_server:WebSocket disconnected by client during message receiving loop.
+INFO:whisperlivekit.basic_server:Cleaning up WebSocket endpoint...
+INFO:     connection closed
+INFO:whisperlivekit.basic_server:WebSocket results handler task was cancelled.
+INFO:whisperlivekit.audio_processor:Starting cleanup of AudioProcessor resources.
+INFO:whisperlivekit.audio_processor:Watchdog task cancelled.
+INFO:whisperlivekit.audio_processor:All processing tasks cancelled or finished.
+INFO:whisperlivekit.audio_processor:AudioProcessor cleanup complete.
+INFO:whisperlivekit.basic_server:WebSocket endpoint cleaned up successfully.
+INFO:     172.17.0.1:56880 - "WebSocket /asr" [accepted]
+INFO:whisperlivekit.basic_server:WebSocket connection opened.
+INFO:     connection open
+INFO:whisperlivekit.audio_processor:internal_buffer=0.00s | lag=0.00s | + Silence of = 0.26s
+INFO:whisperlivekit.audio_processor:internal_buffer=0.26s | lag=0.00s |
+INFO:whisperlivekit.audio_processor:Empty audio message received, initiating stop sequence.
+INFO:whisperlivekit.audio_processor:internal_buffer=0.32s | lag=3.42s |
+INFO:whisperlivekit.audio_processor:internal_buffer=1.51s | lag=5.72s | + Silence starting
+INFO:whisperlivekit.audio_processor:internal_buffer=1.51s | lag=9.09s | + Silence of = 0.36s | last_end = 1.34 |
+INFO:whisperlivekit.audio_processor:internal_buffer=1.86s | lag=8.73s |
+INFO:whisperlivekit.audio_processor:internal_buffer=5.71s | lag=8.85s | + Silence starting | last_end = 1.34 |
+INFO:whisperlivekit.audio_processor:internal_buffer=5.71s | lag=12.72s | + Silence of = 0.77s | last_end = 5.34 |
+INFO:whisperlivekit.audio_processor:internal_buffer=6.49s | lag=11.95s |
+INFO:whisperlivekit.audio_processor:internal_buffer=6.79s | lag=15.38s | + Silence starting | last_end = 5.34 |
+INFO:whisperlivekit.audio_processor:internal_buffer=6.79s | lag=19.10s | + Silence of = 1.03s | last_end = 5.34 |
+INFO:whisperlivekit.audio_processor:internal_buffer=7.81s | lag=18.07s |
+INFO:whisperlivekit.audio_processor:internal_buffer=8.30s | lag=20.50s | + Silence starting | last_end = 5.34 |
+DEBUG:whisperlivekit.audio_processor:Transcription processor received sentinel. Finishing.
+INFO:whisperlivekit.audio_processor:Transcription processor finishing due to stopping flag.
+INFO:whisperlivekit.audio_processor:Transcription processor task finished.
+INFO:whisperlivekit.audio_processor:Results formatter: All upstream processors are done and in stopping state. Terminating.
+INFO:whisperlivekit.basic_server:Results generator finished. Sending 'ready_to_stop' to client.
+INFO:whisperlivekit.basic_server:WebSocket disconnected by client during message receiving loop.
+INFO:whisperlivekit.basic_server:Cleaning up WebSocket endpoint...
+INFO:whisperlivekit.audio_processor:Starting cleanup of AudioProcessor resources.
+INFO:     connection closed
+INFO:whisperlivekit.audio_processor:Watchdog task cancelled.
+INFO:whisperlivekit.audio_processor:All processing tasks cancelled or finished.
+INFO:whisperlivekit.audio_processor:AudioProcessor cleanup complete.
+INFO:whisperlivekit.basic_server:WebSocket endpoint cleaned up successfully.
+Stopping wlk-bench-large-v3_localagreement_auto_vac1_vad1-64c54587...
+/mnt/wsl/docker-desktop/cli-tools/usr/bin/docker stop wlk-bench-large-v3_localagreement_auto_vac1_vad1-64c54587
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [1]
+
+=== attempt launcher=wlk-up.sh time=2026-03-09T22:09:43.738085+00:00 ===
+Container wlk-bench-large-v3_localagreement_auto_vac1_vad1-64c54587 already exists; starting it instead of creating a new one...
+/mnt/wsl/docker-desktop/cli-tools/usr/bin/docker start -a wlk-bench-large-v3_localagreement_auto_vac1_vad1-64c54587
+INFO:     Started server process [1]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8675 (Press CTRL+C to quit)
+INFO:     172.17.0.1:37776 - "WebSocket /asr" [accepted]
+INFO:whisperlivekit.basic_server:WebSocket connection opened.
+INFO:     connection open
+INFO:whisperlivekit.basic_server:WebSocket disconnected by client during message receiving loop.
+INFO:whisperlivekit.basic_server:Cleaning up WebSocket endpoint...
+INFO:     connection closed
+INFO:whisperlivekit.basic_server:WebSocket results handler task was cancelled.
+INFO:whisperlivekit.audio_processor:Starting cleanup of AudioProcessor resources.
+INFO:whisperlivekit.audio_processor:Watchdog task cancelled.
+INFO:whisperlivekit.audio_processor:All processing tasks cancelled or finished.
+INFO:whisperlivekit.audio_processor:AudioProcessor cleanup complete.
+INFO:whisperlivekit.basic_server:WebSocket endpoint cleaned up successfully.
+INFO:     172.17.0.1:37788 - "WebSocket /asr" [accepted]
+INFO:whisperlivekit.basic_server:WebSocket connection opened.
+INFO:     connection open
+INFO:whisperlivekit.audio_processor:internal_buffer=0.00s | lag=0.00s | + Silence of = 0.26s
+INFO:whisperlivekit.audio_processor:internal_buffer=0.26s | lag=0.00s |
+INFO:whisperlivekit.audio_processor:Empty audio message received, initiating stop sequence.
+INFO:whisperlivekit.audio_processor:internal_buffer=0.32s | lag=2.75s |
+INFO:whisperlivekit.audio_processor:internal_buffer=1.51s | lag=5.46s | + Silence starting
+INFO:whisperlivekit.audio_processor:internal_buffer=1.51s | lag=6.51s | + Silence of = 0.36s | last_end = 1.34 |
+INFO:whisperlivekit.audio_processor:internal_buffer=1.86s | lag=6.16s |
+INFO:whisperlivekit.audio_processor:internal_buffer=5.71s | lag=6.14s | + Silence starting | last_end = 1.34 |
+INFO:whisperlivekit.audio_processor:internal_buffer=5.71s | lag=10.03s | + Silence of = 0.77s | last_end = 5.34 |
+INFO:whisperlivekit.audio_processor:internal_buffer=6.49s | lag=9.26s |
+INFO:whisperlivekit.audio_processor:internal_buffer=6.79s | lag=13.10s | + Silence starting | last_end = 5.34 |
+INFO:whisperlivekit.audio_processor:internal_buffer=6.79s | lag=17.25s | + Silence of = 1.03s | last_end = 5.34 |
+INFO:whisperlivekit.audio_processor:internal_buffer=7.81s | lag=16.22s |
+INFO:whisperlivekit.audio_processor:internal_buffer=8.30s | lag=22.26s | + Silence starting | last_end = 5.34 |
+DEBUG:whisperlivekit.audio_processor:Transcription processor received sentinel. Finishing.
+INFO:whisperlivekit.audio_processor:Transcription processor finishing due to stopping flag.
+INFO:whisperlivekit.audio_processor:Transcription processor task finished.
+INFO:whisperlivekit.audio_processor:Results formatter: All upstream processors are done and in stopping state. Terminating.
+INFO:whisperlivekit.basic_server:Results generator finished. Sending 'ready_to_stop' to client.
+INFO:whisperlivekit.basic_server:WebSocket disconnected by client during message receiving loop.
+INFO:whisperlivekit.basic_server:Cleaning up WebSocket endpoint...
+INFO:whisperlivekit.audio_processor:Starting cleanup of AudioProcessor resources.
+INFO:     connection closed
+INFO:whisperlivekit.audio_processor:Watchdog task cancelled.
+INFO:whisperlivekit.audio_processor:All processing tasks cancelled or finished.
+INFO:whisperlivekit.audio_processor:AudioProcessor cleanup complete.
+INFO:whisperlivekit.basic_server:WebSocket endpoint cleaned up successfully.
+INFO:     172.17.0.1:53650 - "WebSocket /asr" [accepted]
+INFO:whisperlivekit.basic_server:WebSocket connection opened.
+INFO:     connection open
+INFO:whisperlivekit.audio_processor:internal_buffer=0.00s | lag=0.00s | + Silence of = 0.29s
+INFO:whisperlivekit.audio_processor:internal_buffer=0.29s | lag=0.00s |
+INFO:whisperlivekit.audio_processor:Empty audio message received, initiating stop sequence.
+INFO:whisperlivekit.audio_processor:internal_buffer=0.35s | lag=3.10s |
+INFO:whisperlivekit.audio_processor:internal_buffer=1.45s | lag=5.51s | + Silence starting
+INFO:whisperlivekit.audio_processor:internal_buffer=1.45s | lag=9.25s | + Silence of = 2.88s | last_end = 1.34 |
+INFO:whisperlivekit.audio_processor:internal_buffer=4.34s | lag=6.37s |
+INFO:whisperlivekit.audio_processor:internal_buffer=4.95s | lag=9.72s | + Silence starting | last_end = 1.34 |
+INFO:whisperlivekit.audio_processor:internal_buffer=4.95s | lag=13.59s | + Silence of = 6.34s | last_end = 4.92 |
+INFO:whisperlivekit.audio_processor:internal_buffer=0.00s | lag=7.25s |
+DEBUG:whisperlivekit.audio_processor:Transcription processor received sentinel. Finishing.
+INFO:whisperlivekit.audio_processor:Finish flushed 1 tokens
+INFO:whisperlivekit.audio_processor:Transcription processor finishing due to stopping flag.
+INFO:whisperlivekit.audio_processor:Transcription processor task finished.
+INFO:whisperlivekit.audio_processor:Results formatter: All upstream processors are done and in stopping state. Terminating.
+INFO:whisperlivekit.basic_server:Results generator finished. Sending 'ready_to_stop' to client.
+INFO:whisperlivekit.basic_server:WebSocket disconnected by client during message receiving loop.
+INFO:whisperlivekit.basic_server:Cleaning up WebSocket endpoint...
+INFO:whisperlivekit.audio_processor:Starting cleanup of AudioProcessor resources.
+INFO:     connection closed
+INFO:whisperlivekit.audio_processor:Watchdog task cancelled.
+INFO:whisperlivekit.audio_processor:All processing tasks cancelled or finished.
+INFO:whisperlivekit.audio_processor:AudioProcessor cleanup complete.
+INFO:whisperlivekit.basic_server:WebSocket endpoint cleaned up successfully.
+INFO:     172.17.0.1:44652 - "WebSocket /asr" [accepted]
+INFO:whisperlivekit.basic_server:WebSocket connection opened.
+INFO:     connection open
+INFO:whisperlivekit.audio_processor:internal_buffer=0.00s | lag=0.00s | + Silence of = 0.29s
+INFO:whisperlivekit.audio_processor:internal_buffer=0.29s | lag=0.00s |
+INFO:whisperlivekit.audio_processor:Empty audio message received, initiating stop sequence.
+INFO:whisperlivekit.audio_processor:internal_buffer=0.35s | lag=0.36s |
+INFO:whisperlivekit.audio_processor:internal_buffer=1.48s | lag=2.55s | + Silence starting
+INFO:whisperlivekit.audio_processor:internal_buffer=1.48s | lag=5.90s | + Silence of = 2.72s | last_end = 1.42 |
+INFO:whisperlivekit.audio_processor:internal_buffer=4.20s | lag=3.17s |
+INFO:whisperlivekit.audio_processor:internal_buffer=5.73s | lag=5.60s | + Silence starting | last_end = 1.42 |
+INFO:whisperlivekit.audio_processor:internal_buffer=5.73s | lag=9.47s | + Silence of = 0.58s | last_end = 5.38 |
+INFO:whisperlivekit.audio_processor:internal_buffer=6.31s | lag=8.89s |
+INFO:whisperlivekit.audio_processor:internal_buffer=6.77s | lag=12.42s | + Silence starting | last_end = 5.38 |
+INFO:whisperlivekit.audio_processor:internal_buffer=6.77s | lag=16.72s | + Silence of = 1.03s | last_end = 6.26 |
+INFO:whisperlivekit.audio_processor:internal_buffer=7.80s | lag=15.69s |
+INFO:whisperlivekit.audio_processor:internal_buffer=8.11s | lag=79.39s | + Silence starting | last_end = 6.26 |
+INFO:whisperlivekit.audio_processor:internal_buffer=8.11s | lag=138.62s | + Silence of = 2.24s | last_end = 6.26 |
+INFO:whisperlivekit.audio_processor:internal_buffer=10.36s | lag=136.37s |
+INFO:whisperlivekit.audio_processor:internal_buffer=11.00s | lag=140.66s | + Silence starting | last_end = 6.26 |
+INFO:whisperlivekit.audio_processor:internal_buffer=11.00s | lag=145.68s | + Silence of = 0.48s | last_end = 10.88 |
+INFO:whisperlivekit.audio_processor:internal_buffer=11.48s | lag=145.19s |
+DEBUG:whisperlivekit.audio_processor:Transcription processor received sentinel. Finishing.
+INFO:whisperlivekit.audio_processor:Finish flushed 1 tokens
+INFO:whisperlivekit.audio_processor:Transcription processor finishing due to stopping flag.
+INFO:whisperlivekit.audio_processor:Transcription processor task finished.
+INFO:whisperlivekit.audio_processor:Results formatter: All upstream processors are done and in stopping state. Terminating.
+INFO:whisperlivekit.basic_server:Results generator finished. Sending 'ready_to_stop' to client.
+INFO:whisperlivekit.basic_server:WebSocket disconnected by client during message receiving loop.
+INFO:whisperlivekit.basic_server:Cleaning up WebSocket endpoint...
+INFO:whisperlivekit.audio_processor:Starting cleanup of AudioProcessor resources.
+INFO:     connection closed
+INFO:whisperlivekit.audio_processor:Watchdog task cancelled.
+INFO:whisperlivekit.audio_processor:All processing tasks cancelled or finished.
+INFO:whisperlivekit.audio_processor:AudioProcessor cleanup complete.
+INFO:whisperlivekit.basic_server:WebSocket endpoint cleaned up successfully.
+INFO:     172.17.0.1:34946 - "WebSocket /asr" [accepted]
+INFO:whisperlivekit.basic_server:WebSocket connection opened.
+INFO:     connection open
+INFO:whisperlivekit.audio_processor:internal_buffer=0.00s | lag=0.00s | + Silence of = 0.19s
+INFO:whisperlivekit.audio_processor:internal_buffer=0.19s | lag=0.00s |
+INFO:whisperlivekit.audio_processor:Empty audio message received, initiating stop sequence.
+INFO:whisperlivekit.audio_processor:internal_buffer=0.25s | lag=0.37s |
+INFO:whisperlivekit.audio_processor:internal_buffer=1.50s | lag=2.19s | + Silence starting
+INFO:whisperlivekit.audio_processor:internal_buffer=1.50s | lag=5.32s | + Silence of = 0.36s | last_end = 1.36 |
+INFO:whisperlivekit.audio_processor:internal_buffer=1.86s | lag=4.96s |
+INFO:whisperlivekit.audio_processor:internal_buffer=5.71s | lag=4.88s | + Silence starting | last_end = 1.36 |
+INFO:whisperlivekit.audio_processor:internal_buffer=5.71s | lag=8.65s | + Silence of = 0.84s | last_end = 5.32 |
+INFO:whisperlivekit.audio_processor:internal_buffer=6.55s | lag=7.82s |
+INFO:whisperlivekit.audio_processor:internal_buffer=6.79s | lag=11.37s | + Silence starting | last_end = 5.32 |
+INFO:whisperlivekit.audio_processor:internal_buffer=6.79s | lag=15.13s | + Silence of = 1.03s | last_end = 5.32 |
+INFO:whisperlivekit.audio_processor:internal_buffer=7.81s | lag=14.10s |
+INFO:whisperlivekit.audio_processor:internal_buffer=8.12s | lag=17.83s | + Silence starting | last_end = 5.32 |
+DEBUG:whisperlivekit.audio_processor:Transcription processor received sentinel. Finishing.
+INFO:whisperlivekit.audio_processor:Transcription processor finishing due to stopping flag.
+INFO:whisperlivekit.audio_processor:Transcription processor task finished.
+INFO:whisperlivekit.audio_processor:Results formatter: All upstream processors are done and in stopping state. Terminating.
+INFO:whisperlivekit.basic_server:Results generator finished. Sending 'ready_to_stop' to client.
+INFO:whisperlivekit.basic_server:WebSocket disconnected by client during message receiving loop.
+INFO:whisperlivekit.basic_server:Cleaning up WebSocket endpoint...
+INFO:whisperlivekit.audio_processor:Starting cleanup of AudioProcessor resources.
+INFO:     connection closed
+INFO:whisperlivekit.audio_processor:Watchdog task cancelled.
+INFO:whisperlivekit.audio_processor:All processing tasks cancelled or finished.
+INFO:whisperlivekit.audio_processor:AudioProcessor cleanup complete.
+INFO:whisperlivekit.basic_server:WebSocket endpoint cleaned up successfully.
+Stopping wlk-bench-large-v3_localagreement_auto_vac1_vad1-64c54587...
+/mnt/wsl/docker-desktop/cli-tools/usr/bin/docker stop wlk-bench-large-v3_localagreement_auto_vac1_vad1-64c54587
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [1]
+
+=== attempt launcher=wlk-up.sh time=2026-03-10T02:30:38.197591+00:00 ===
+Creating and starting wlk-bench-large-v3_localagreement_auto_vac1_vad1-64c54587 on port 8675...
+/mnt/wsl/docker-desktop/cli-tools/usr/bin/docker run --name wlk-bench-large-v3_localagreement_auto_vac1_vad1-64c54587 -p 8675:8675 wlk --pcm-input --host 0.0.0.0 --port 8675 --model large-v3 --lan en --backend auto --backend-policy localagreement --vac-chunk-size 0.04 --min-chunk-size 0.1 --beams 1 --buffer_trimming segment --buffer_trimming_sec 15.0
+INFO:     Started server process [1]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8675 (Press CTRL+C to quit)
+INFO:     172.17.0.1:57038 - "WebSocket /asr" [accepted]
+INFO:whisperlivekit.basic_server:WebSocket connection opened.
+INFO:     connection open
+INFO:whisperlivekit.basic_server:WebSocket disconnected by client during message receiving loop.
+INFO:whisperlivekit.basic_server:Cleaning up WebSocket endpoint...
+INFO:     connection closed
+INFO:whisperlivekit.basic_server:WebSocket results handler task was cancelled.
+INFO:whisperlivekit.audio_processor:Starting cleanup of AudioProcessor resources.
+INFO:whisperlivekit.audio_processor:Watchdog task cancelled.
+INFO:whisperlivekit.audio_processor:All processing tasks cancelled or finished.
+INFO:whisperlivekit.audio_processor:AudioProcessor cleanup complete.
+INFO:whisperlivekit.basic_server:WebSocket endpoint cleaned up successfully.
+INFO:     172.17.0.1:58696 - "WebSocket /asr" [accepted]
+INFO:whisperlivekit.basic_server:WebSocket connection opened.
+INFO:     connection open
+INFO:whisperlivekit.audio_processor:internal_buffer=0.00s | lag=0.35s | + Silence of = 0.29s
+INFO:whisperlivekit.audio_processor:internal_buffer=0.29s | lag=0.06s |
+INFO:whisperlivekit.audio_processor:internal_buffer=0.35s | lag=2.99s |
+INFO:whisperlivekit.audio_processor:internal_buffer=1.48s | lag=5.02s | + Silence starting
+INFO:whisperlivekit.audio_processor:internal_buffer=1.48s | lag=8.27s | + Silence of = 2.72s | last_end = 1.42 |
+INFO:whisperlivekit.audio_processor:internal_buffer=4.20s | lag=5.54s |
+INFO:whisperlivekit.audio_processor:Empty audio message received, initiating stop sequence.
+INFO:whisperlivekit.audio_processor:internal_buffer=5.73s | lag=7.73s | + Silence starting | last_end = 1.42 |
+INFO:whisperlivekit.audio_processor:internal_buffer=5.73s | lag=11.42s | + Silence of = 0.58s | last_end = 5.38 |
+INFO:whisperlivekit.audio_processor:internal_buffer=6.31s | lag=10.84s |
+INFO:whisperlivekit.audio_processor:internal_buffer=6.77s | lag=14.09s | + Silence starting | last_end = 5.38 |
+INFO:whisperlivekit.audio_processor:internal_buffer=6.77s | lag=17.91s | + Silence of = 1.03s | last_end = 6.26 |
+INFO:whisperlivekit.audio_processor:internal_buffer=7.80s | lag=16.89s |
+INFO:whisperlivekit.audio_processor:internal_buffer=8.11s | lag=89.81s | + Silence starting | last_end = 6.26 |
+INFO:whisperlivekit.audio_processor:internal_buffer=8.11s | lag=157.65s | + Silence of = 2.24s | last_end = 8.08 |
+INFO:whisperlivekit.audio_processor:internal_buffer=10.36s | lag=155.40s |
+INFO:whisperlivekit.audio_processor:internal_buffer=11.00s | lag=159.35s | + Silence starting | last_end = 8.08 |
+INFO:whisperlivekit.audio_processor:internal_buffer=11.00s | lag=164.06s | + Silence of = 0.48s | last_end = 10.88 |
+INFO:whisperlivekit.audio_processor:internal_buffer=11.48s | lag=163.58s |
+DEBUG:whisperlivekit.audio_processor:Transcription processor received sentinel. Finishing.
+INFO:whisperlivekit.audio_processor:Finish flushed 1 tokens
+INFO:whisperlivekit.audio_processor:Transcription processor finishing due to stopping flag.
+INFO:whisperlivekit.audio_processor:Transcription processor task finished.
+INFO:whisperlivekit.audio_processor:Results formatter: All upstream processors are done and in stopping state. Terminating.
+INFO:whisperlivekit.basic_server:Results generator finished. Sending 'ready_to_stop' to client.
+INFO:whisperlivekit.basic_server:WebSocket disconnected by client during message receiving loop.
+INFO:whisperlivekit.basic_server:Cleaning up WebSocket endpoint...
+INFO:whisperlivekit.audio_processor:Starting cleanup of AudioProcessor resources.
+INFO:     connection closed
+INFO:whisperlivekit.audio_processor:Watchdog task cancelled.
+INFO:whisperlivekit.audio_processor:All processing tasks cancelled or finished.
+INFO:whisperlivekit.audio_processor:AudioProcessor cleanup complete.
+INFO:whisperlivekit.basic_server:WebSocket endpoint cleaned up successfully.
+INFO:     172.17.0.1:38444 - "WebSocket /asr" [accepted]
+INFO:whisperlivekit.basic_server:WebSocket connection opened.
+INFO:     connection open
+INFO:whisperlivekit.audio_processor:internal_buffer=0.00s | lag=0.24s | + Silence of = 0.19s
+INFO:whisperlivekit.audio_processor:internal_buffer=0.19s | lag=0.05s |
+INFO:whisperlivekit.audio_processor:internal_buffer=0.25s | lag=2.97s |
+INFO:whisperlivekit.audio_processor:Empty audio message received, initiating stop sequence.
+INFO:whisperlivekit.audio_processor:internal_buffer=3.06s | lag=3.89s |
+INFO:whisperlivekit.audio_processor:internal_buffer=3.39s | lag=7.47s | + Silence starting | last_end = 3.02 |
+INFO:whisperlivekit.audio_processor:internal_buffer=3.39s | lag=11.48s | + Silence of = 0.55s | last_end = 3.02 |
+INFO:whisperlivekit.audio_processor:internal_buffer=3.94s | lag=10.93s |
+DEBUG:whisperlivekit.audio_processor:Transcription processor received sentinel. Finishing.
+INFO:whisperlivekit.audio_processor:Finish flushed 10 tokens
+INFO:whisperlivekit.audio_processor:Transcription processor finishing due to stopping flag.
+INFO:whisperlivekit.audio_processor:Transcription processor task finished.
+INFO:whisperlivekit.audio_processor:Results formatter: All upstream processors are done and in stopping state. Terminating.
+INFO:whisperlivekit.basic_server:Results generator finished. Sending 'ready_to_stop' to client.
+INFO:whisperlivekit.basic_server:WebSocket disconnected by client during message receiving loop.
+INFO:whisperlivekit.basic_server:Cleaning up WebSocket endpoint...
+INFO:whisperlivekit.audio_processor:Starting cleanup of AudioProcessor resources.
+INFO:     connection closed
+INFO:whisperlivekit.audio_processor:Watchdog task cancelled.
+INFO:whisperlivekit.audio_processor:All processing tasks cancelled or finished.
+INFO:whisperlivekit.audio_processor:AudioProcessor cleanup complete.
+INFO:whisperlivekit.basic_server:WebSocket endpoint cleaned up successfully.
+INFO:     172.17.0.1:36866 - "WebSocket /asr" [accepted]
+INFO:whisperlivekit.basic_server:WebSocket connection opened.
+INFO:     connection open
+INFO:whisperlivekit.audio_processor:internal_buffer=0.00s | lag=1.84s | + Silence of = 1.67s
+INFO:whisperlivekit.audio_processor:internal_buffer=1.67s | lag=0.17s |
+INFO:whisperlivekit.audio_processor:internal_buffer=1.73s | lag=3.01s |
+INFO:whisperlivekit.audio_processor:internal_buffer=2.14s | lag=5.45s | + Silence starting
+INFO:whisperlivekit.audio_processor:internal_buffer=2.14s | lag=8.48s | + Silence of = 0.32s | last_end = 1.82 |
+INFO:whisperlivekit.audio_processor:internal_buffer=2.46s | lag=8.15s |
+INFO:whisperlivekit.audio_processor:internal_buffer=2.96s | lag=11.17s | + Silence starting | last_end = 1.82 |
+INFO:whisperlivekit.audio_processor:internal_buffer=2.96s | lag=14.66s | + Silence of = 0.36s | last_end = 2.94 |
+INFO:whisperlivekit.audio_processor:internal_buffer=3.32s | lag=14.31s |
+INFO:whisperlivekit.audio_processor:Empty audio message received, initiating stop sequence.
+INFO:whisperlivekit.audio_processor:internal_buffer=3.86s | lag=17.10s | + Silence starting | last_end = 2.94 |
+INFO:whisperlivekit.audio_processor:internal_buffer=3.86s | lag=20.28s | + Silence of = 0.32s | last_end = 2.94 |
+INFO:whisperlivekit.audio_processor:internal_buffer=4.18s | lag=19.95s |
+INFO:whisperlivekit.audio_processor:internal_buffer=4.78s | lag=22.60s | + Silence starting | last_end = 2.94 |
+INFO:whisperlivekit.audio_processor:internal_buffer=4.78s | lag=25.90s | + Silence of = 0.32s | last_end = 4.14 |
+INFO:whisperlivekit.audio_processor:internal_buffer=5.10s | lag=25.57s |
+INFO:whisperlivekit.audio_processor:internal_buffer=5.78s | lag=28.26s | + Silence starting | last_end = 4.14 |
+INFO:whisperlivekit.audio_processor:internal_buffer=5.78s | lag=31.50s | + Silence of = 0.32s | last_end = 5.32 |
+INFO:whisperlivekit.audio_processor:internal_buffer=6.11s | lag=31.17s |
+INFO:whisperlivekit.audio_processor:internal_buffer=6.42s | lag=34.17s | + Silence starting | last_end = 5.32 |
+INFO:whisperlivekit.audio_processor:internal_buffer=6.42s | lag=37.41s | + Silence of = 0.87s | last_end = 6.08 |
+INFO:whisperlivekit.audio_processor:internal_buffer=7.29s | lag=36.54s |
+INFO:whisperlivekit.audio_processor:internal_buffer=7.60s | lag=39.77s | + Silence starting | last_end = 6.08 |
+INFO:whisperlivekit.audio_processor:internal_buffer=7.60s | lag=43.30s | + Silence of = 0.64s | last_end = 7.1 |
+INFO:whisperlivekit.audio_processor:internal_buffer=8.24s | lag=42.65s |
+INFO:whisperlivekit.audio_processor:internal_buffer=8.51s | lag=45.99s | + Silence starting | last_end = 7.1 |
+INFO:whisperlivekit.audio_processor:internal_buffer=8.51s | lag=49.54s | + Silence of = 0.71s | last_end = 8.24 |
+INFO:whisperlivekit.audio_processor:internal_buffer=9.22s | lag=48.83s |
+INFO:whisperlivekit.audio_processor:internal_buffer=9.70s | lag=51.99s | + Silence starting | last_end = 8.24 |
+INFO:whisperlivekit.audio_processor:internal_buffer=9.70s | lag=55.65s | + Silence of = 4.29s | last_end = 9.2 |
+INFO:whisperlivekit.audio_processor:internal_buffer=13.99s | lag=51.35s |
+INFO:whisperlivekit.audio_processor:internal_buffer=14.32s | lag=107.02s | + Silence starting | last_end = 9.2 |
+DEBUG:whisperlivekit.audio_processor:Transcription processor received sentinel. Finishing.
+INFO:whisperlivekit.audio_processor:Finish flushed 41 tokens
+INFO:whisperlivekit.audio_processor:Transcription processor finishing due to stopping flag.
+INFO:whisperlivekit.audio_processor:Transcription processor task finished.
+INFO:whisperlivekit.audio_processor:Results formatter: All upstream processors are done and in stopping state. Terminating.
+INFO:whisperlivekit.basic_server:Results generator finished. Sending 'ready_to_stop' to client.
+INFO:whisperlivekit.basic_server:WebSocket disconnected by client during message receiving loop.
+INFO:whisperlivekit.basic_server:Cleaning up WebSocket endpoint...
+INFO:whisperlivekit.audio_processor:Starting cleanup of AudioProcessor resources.
+INFO:     connection closed
+INFO:whisperlivekit.audio_processor:Watchdog task cancelled.
+INFO:whisperlivekit.audio_processor:All processing tasks cancelled or finished.
+INFO:whisperlivekit.audio_processor:AudioProcessor cleanup complete.
+INFO:whisperlivekit.basic_server:WebSocket endpoint cleaned up successfully.
+INFO:     172.17.0.1:44780 - "WebSocket /asr" [accepted]
+INFO:whisperlivekit.basic_server:WebSocket connection opened.
+INFO:     connection open
+INFO:whisperlivekit.audio_processor:internal_buffer=0.00s | lag=0.90s | + Silence of = 0.80s
+INFO:whisperlivekit.audio_processor:internal_buffer=0.80s | lag=0.10s |
+INFO:whisperlivekit.audio_processor:internal_buffer=0.84s | lag=2.95s |
+INFO:whisperlivekit.audio_processor:Empty audio message received, initiating stop sequence.
+INFO:whisperlivekit.audio_processor:Flushed remaining PCM buffer: 78 samples (0.00s)
+INFO:whisperlivekit.audio_processor:internal_buffer=3.56s | lag=3.46s |
+INFO:whisperlivekit.audio_processor:internal_buffer=4.80s | lag=5.58s | + Silence starting | last_end = 3.66 |
+INFO:whisperlivekit.audio_processor:internal_buffer=4.80s | lag=8.89s | + Silence of = 1.43s | last_end = 4.02 |
+INFO:whisperlivekit.audio_processor:internal_buffer=6.23s | lag=7.46s |
+DEBUG:whisperlivekit.audio_processor:Transcription processor received sentinel. Finishing.
+INFO:whisperlivekit.audio_processor:Transcription processor finishing due to stopping flag.
+INFO:whisperlivekit.audio_processor:Transcription processor task finished.
+INFO:whisperlivekit.audio_processor:Results formatter: All upstream processors are done and in stopping state. Terminating.
+INFO:whisperlivekit.basic_server:Results generator finished. Sending 'ready_to_stop' to client.
+INFO:whisperlivekit.basic_server:WebSocket disconnected by client during message receiving loop.
+INFO:whisperlivekit.basic_server:Cleaning up WebSocket endpoint...
+INFO:whisperlivekit.audio_processor:Starting cleanup of AudioProcessor resources.
+INFO:     connection closed
+INFO:whisperlivekit.audio_processor:Watchdog task cancelled.
+INFO:whisperlivekit.audio_processor:All processing tasks cancelled or finished.
+INFO:whisperlivekit.audio_processor:AudioProcessor cleanup complete.
+INFO:whisperlivekit.basic_server:WebSocket endpoint cleaned up successfully.
+INFO:     172.17.0.1:34138 - "WebSocket /asr" [accepted]
+INFO:whisperlivekit.basic_server:WebSocket connection opened.
+INFO:     connection open
+INFO:whisperlivekit.audio_processor:internal_buffer=0.00s | lag=0.35s | + Silence of = 0.26s
+INFO:whisperlivekit.audio_processor:internal_buffer=0.26s | lag=0.09s |
+INFO:whisperlivekit.audio_processor:internal_buffer=0.32s | lag=2.86s |
+INFO:whisperlivekit.audio_processor:internal_buffer=1.55s | lag=4.59s | + Silence starting
+INFO:whisperlivekit.audio_processor:internal_buffer=1.55s | lag=7.59s | + Silence of = 0.39s | last_end = 1.32 |
+INFO:whisperlivekit.audio_processor:internal_buffer=1.94s | lag=7.21s |
+INFO:whisperlivekit.audio_processor:Empty audio message received, initiating stop sequence.
+INFO:whisperlivekit.audio_processor:internal_buffer=5.73s | lag=7.02s | + Silence starting | last_end = 1.32 |
+INFO:whisperlivekit.audio_processor:internal_buffer=5.73s | lag=10.52s | + Silence of = 0.55s | last_end = 5.38 |
+INFO:whisperlivekit.audio_processor:internal_buffer=6.27s | lag=9.97s |
+INFO:whisperlivekit.audio_processor:internal_buffer=6.85s | lag=12.96s | + Silence starting | last_end = 5.38 |
+INFO:whisperlivekit.audio_processor:internal_buffer=6.85s | lag=16.62s | + Silence of = 1.00s | last_end = 6.28 |
+INFO:whisperlivekit.audio_processor:internal_buffer=7.85s | lag=15.62s |
+INFO:whisperlivekit.audio_processor:internal_buffer=8.86s | lag=18.57s | + Silence starting | last_end = 6.28 |
+INFO:whisperlivekit.audio_processor:internal_buffer=8.86s | lag=22.26s | + Silence of = 1.44s | last_end = 8.34 |
+INFO:whisperlivekit.audio_processor:internal_buffer=10.30s | lag=20.82s |
+INFO:whisperlivekit.audio_processor:internal_buffer=10.94s | lag=24.37s | + Silence starting | last_end = 8.34 |
+INFO:whisperlivekit.audio_processor:internal_buffer=10.94s | lag=28.86s | + Silence of = 0.52s | last_end = 10.92 |
+INFO:whisperlivekit.audio_processor:internal_buffer=11.46s | lag=28.35s |
+DEBUG:whisperlivekit.audio_processor:Transcription processor received sentinel. Finishing.
+INFO:whisperlivekit.audio_processor:Transcription processor finishing due to stopping flag.
+INFO:whisperlivekit.audio_processor:Transcription processor task finished.
+INFO:whisperlivekit.audio_processor:Results formatter: All upstream processors are done and in stopping state. Terminating.
+INFO:whisperlivekit.basic_server:Results generator finished. Sending 'ready_to_stop' to client.
+INFO:whisperlivekit.basic_server:WebSocket disconnected by client during message receiving loop.
+INFO:whisperlivekit.basic_server:Cleaning up WebSocket endpoint...
+INFO:whisperlivekit.audio_processor:Starting cleanup of AudioProcessor resources.
+INFO:     connection closed
+INFO:whisperlivekit.audio_processor:Watchdog task cancelled.
+INFO:whisperlivekit.audio_processor:All processing tasks cancelled or finished.
+INFO:whisperlivekit.audio_processor:AudioProcessor cleanup complete.
+INFO:whisperlivekit.basic_server:WebSocket endpoint cleaned up successfully.
+INFO:     172.17.0.1:33690 - "WebSocket /asr" [accepted]
+INFO:whisperlivekit.basic_server:WebSocket connection opened.
+INFO:     connection open
+INFO:whisperlivekit.basic_server:WebSocket disconnected by client during message receiving loop.
+INFO:whisperlivekit.basic_server:Cleaning up WebSocket endpoint...
+INFO:     connection closed
+INFO:whisperlivekit.basic_server:WebSocket results handler task was cancelled.
+INFO:whisperlivekit.audio_processor:Starting cleanup of AudioProcessor resources.
+INFO:whisperlivekit.audio_processor:Watchdog task cancelled.
+INFO:whisperlivekit.audio_processor:All processing tasks cancelled or finished.
+INFO:whisperlivekit.audio_processor:AudioProcessor cleanup complete.
+INFO:whisperlivekit.basic_server:WebSocket endpoint cleaned up successfully.
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [1]
+Stopping wlk-bench-large-v3_localagreement_auto_vac1_vad1-64c54587...
+/mnt/wsl/docker-desktop/cli-tools/usr/bin/docker stop wlk-bench-large-v3_localagreement_auto_vac1_vad1-64c54587
+
+=== attempt launcher=wlk-up.sh time=2026-03-10T02:44:39.181073+00:00 ===
+Container wlk-bench-large-v3_localagreement_auto_vac1_vad1-64c54587 already exists; starting it instead of creating a new one...
+/mnt/wsl/docker-desktop/cli-tools/usr/bin/docker start -a wlk-bench-large-v3_localagreement_auto_vac1_vad1-64c54587
+INFO:     Started server process [1]
+INFO:     Waiting for application startup.
+
+=== attempt launcher=wlk-up.sh time=2026-03-10T02:44:49.284747+00:00 ===
+Container wlk-bench-large-v3_localagreement_auto_vac1_vad1-64c54587 already running.
+
+=== attempt launcher=direct-fallback time=2026-03-10T02:44:50.456267+00:00 ===
+
+=== attempt launcher=wlk-up.sh time=2026-03-10T02:44:50.949862+00:00 ===
+Container wlk-bench-large-v3_localagreement_auto_vac1_vad1-64c54587 already running.
+
+=== attempt launcher=direct-fallback time=2026-03-10T02:44:51.955747+00:00 ===
+
+=== attempt launcher=wlk-up.sh time=2026-03-10T02:44:52.640872+00:00 ===
+Container wlk-bench-large-v3_localagreement_auto_vac1_vad1-64c54587 already exists; starting it instead of creating a new one...
+/mnt/wsl/docker-desktop/cli-tools/usr/bin/docker start -a wlk-bench-large-v3_localagreement_auto_vac1_vad1-64c54587
+INFO:     Started server process [1]
+INFO:     Waiting for application startup.
+
+=== attempt launcher=wlk-up.sh time=2026-03-10T02:45:14.084511+00:00 ===
+Creating and starting wlk-bench-large-v3_localagreement_auto_vac1_vad1-64c54587 on port 8675...
+/mnt/wsl/docker-desktop/cli-tools/usr/bin/docker run --name wlk-bench-large-v3_localagreement_auto_vac1_vad1-64c54587 -p 8675:8675 wlk --pcm-input --host 0.0.0.0 --port 8675 --model large-v3 --lan en --backend auto --backend-policy localagreement --vac-chunk-size 0.04 --min-chunk-size 0.1 --beams 1 --buffer_trimming segment --buffer_trimming_sec 15.0
+INFO:     Started server process [1]
+INFO:     Waiting for application startup.
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+WARNING:huggingface_hub.utils._http:Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8675 (Press CTRL+C to quit)
+INFO:     172.17.0.1:44002 - "WebSocket /asr" [accepted]
+INFO:whisperlivekit.basic_server:WebSocket connection opened.
+INFO:     connection open
+INFO:whisperlivekit.basic_server:WebSocket disconnected by client during message receiving loop.
+INFO:whisperlivekit.basic_server:Cleaning up WebSocket endpoint...
+INFO:     connection closed
+INFO:whisperlivekit.basic_server:WebSocket results handler task was cancelled.
+INFO:whisperlivekit.audio_processor:Starting cleanup of AudioProcessor resources.
+INFO:whisperlivekit.audio_processor:Watchdog task cancelled.
+INFO:whisperlivekit.audio_processor:All processing tasks cancelled or finished.
+INFO:whisperlivekit.audio_processor:AudioProcessor cleanup complete.
+INFO:whisperlivekit.basic_server:WebSocket endpoint cleaned up successfully.
+INFO:     172.17.0.1:44010 - "WebSocket /asr" [accepted]
+INFO:whisperlivekit.basic_server:WebSocket connection opened.
+INFO:     connection open
+INFO:whisperlivekit.basic_server:WebSocket disconnected by client during message receiving loop.
+INFO:whisperlivekit.basic_server:Cleaning up WebSocket endpoint...
+INFO:     connection closed
+INFO:whisperlivekit.basic_server:WebSocket results handler task was cancelled.
+INFO:whisperlivekit.audio_processor:Starting cleanup of AudioProcessor resources.
+INFO:whisperlivekit.audio_processor:Watchdog task cancelled.
+INFO:whisperlivekit.audio_processor:All processing tasks cancelled or finished.
+INFO:whisperlivekit.audio_processor:AudioProcessor cleanup complete.
+INFO:whisperlivekit.basic_server:WebSocket endpoint cleaned up successfully.
+INFO:     172.17.0.1:44012 - "WebSocket /asr" [accepted]
+INFO:whisperlivekit.basic_server:WebSocket connection opened.
+INFO:     connection open
+INFO:whisperlivekit.audio_processor:internal_buffer=0.00s | lag=0.35s | + Silence of = 0.29s
+INFO:whisperlivekit.audio_processor:internal_buffer=0.29s | lag=0.06s |
+INFO:whisperlivekit.audio_processor:internal_buffer=0.35s | lag=2.88s |
+INFO:whisperlivekit.audio_processor:internal_buffer=1.48s | lag=4.67s | + Silence starting
+INFO:whisperlivekit.audio_processor:internal_buffer=1.48s | lag=7.72s | + Silence of = 2.72s | last_end = 1.42 |
+INFO:whisperlivekit.audio_processor:internal_buffer=4.20s | lag=5.00s |
+INFO:whisperlivekit.audio_processor:Empty audio message received, initiating stop sequence.
+INFO:whisperlivekit.audio_processor:internal_buffer=5.73s | lag=7.03s | + Silence starting | last_end = 1.42 |
+INFO:whisperlivekit.audio_processor:internal_buffer=5.73s | lag=10.55s | + Silence of = 0.58s | last_end = 5.38 |
+INFO:whisperlivekit.audio_processor:internal_buffer=6.31s | lag=9.97s |
+INFO:whisperlivekit.audio_processor:internal_buffer=6.77s | lag=13.05s | + Silence starting | last_end = 5.38 |
+INFO:whisperlivekit.audio_processor:internal_buffer=6.77s | lag=16.50s | + Silence of = 1.03s | last_end = 6.26 |
+INFO:whisperlivekit.audio_processor:internal_buffer=7.80s | lag=15.47s |
+INFO:whisperlivekit.audio_processor:internal_buffer=8.11s | lag=46.28s | + Silence starting | last_end = 6.26 |
+INFO:whisperlivekit.audio_processor:internal_buffer=8.11s | lag=107.33s | + Silence of = 2.24s | last_end = 6.92 |
+INFO:whisperlivekit.audio_processor:internal_buffer=10.36s | lag=105.09s |
+INFO:whisperlivekit.audio_processor:internal_buffer=11.00s | lag=108.73s | + Silence starting | last_end = 6.92 |
+INFO:whisperlivekit.audio_processor:internal_buffer=11.00s | lag=113.55s | + Silence of = 0.48s | last_end = 10.88 |
+INFO:whisperlivekit.audio_processor:internal_buffer=11.48s | lag=113.06s |
+DEBUG:whisperlivekit.audio_processor:Transcription processor received sentinel. Finishing.
+INFO:whisperlivekit.audio_processor:Finish flushed 1 tokens
+INFO:whisperlivekit.audio_processor:Transcription processor finishing due to stopping flag.
+INFO:whisperlivekit.audio_processor:Transcription processor task finished.
+INFO:whisperlivekit.audio_processor:Results formatter: All upstream processors are done and in stopping state. Terminating.
+INFO:whisperlivekit.basic_server:Results generator finished. Sending 'ready_to_stop' to client.
+INFO:whisperlivekit.basic_server:WebSocket disconnected by client during message receiving loop.
+INFO:whisperlivekit.basic_server:Cleaning up WebSocket endpoint...
+INFO:whisperlivekit.audio_processor:Starting cleanup of AudioProcessor resources.
+INFO:     connection closed
+INFO:whisperlivekit.audio_processor:Watchdog task cancelled.
+INFO:whisperlivekit.audio_processor:All processing tasks cancelled or finished.
+INFO:whisperlivekit.audio_processor:AudioProcessor cleanup complete.
+INFO:whisperlivekit.basic_server:WebSocket endpoint cleaned up successfully.
+INFO:     172.17.0.1:37990 - "WebSocket /asr" [accepted]
+INFO:whisperlivekit.basic_server:WebSocket connection opened.
+INFO:     connection open
+INFO:whisperlivekit.basic_server:WebSocket disconnected by client during message receiving loop.
+INFO:whisperlivekit.basic_server:Cleaning up WebSocket endpoint...
+INFO:     connection closed
+INFO:whisperlivekit.basic_server:WebSocket results handler task was cancelled.
+INFO:whisperlivekit.audio_processor:Starting cleanup of AudioProcessor resources.
+INFO:whisperlivekit.audio_processor:Watchdog task cancelled.
+INFO:whisperlivekit.audio_processor:All processing tasks cancelled or finished.
+INFO:whisperlivekit.audio_processor:AudioProcessor cleanup complete.
+INFO:whisperlivekit.basic_server:WebSocket endpoint cleaned up successfully.
+INFO:     172.17.0.1:38000 - "WebSocket /asr" [accepted]
+INFO:whisperlivekit.basic_server:WebSocket connection opened.
+INFO:     connection open
+INFO:whisperlivekit.audio_processor:internal_buffer=0.00s | lag=0.24s | + Silence of = 0.19s
+INFO:whisperlivekit.audio_processor:internal_buffer=0.19s | lag=0.05s |
+INFO:whisperlivekit.audio_processor:internal_buffer=0.25s | lag=3.03s |
+INFO:whisperlivekit.audio_processor:Empty audio message received, initiating stop sequence.
+INFO:whisperlivekit.audio_processor:internal_buffer=3.06s | lag=3.85s |
+INFO:whisperlivekit.audio_processor:internal_buffer=3.39s | lag=7.16s | + Silence starting | last_end = 3.02 |
+INFO:whisperlivekit.audio_processor:internal_buffer=3.39s | lag=10.65s | + Silence of = 0.55s | last_end = 3.02 |
+INFO:whisperlivekit.audio_processor:internal_buffer=3.94s | lag=10.11s |
+DEBUG:whisperlivekit.audio_processor:Transcription processor received sentinel. Finishing.
+INFO:whisperlivekit.audio_processor:Finish flushed 10 tokens
+INFO:whisperlivekit.audio_processor:Transcription processor finishing due to stopping flag.
+INFO:whisperlivekit.audio_processor:Transcription processor task finished.
+INFO:whisperlivekit.audio_processor:Results formatter: All upstream processors are done and in stopping state. Terminating.
+INFO:whisperlivekit.basic_server:Results generator finished. Sending 'ready_to_stop' to client.
+INFO:whisperlivekit.basic_server:WebSocket disconnected by client during message receiving loop.
+INFO:whisperlivekit.basic_server:Cleaning up WebSocket endpoint...
+INFO:whisperlivekit.audio_processor:Starting cleanup of AudioProcessor resources.
+INFO:     connection closed
+INFO:whisperlivekit.audio_processor:Watchdog task cancelled.
+INFO:whisperlivekit.audio_processor:All processing tasks cancelled or finished.
+INFO:whisperlivekit.audio_processor:AudioProcessor cleanup complete.
+INFO:whisperlivekit.basic_server:WebSocket endpoint cleaned up successfully.
+INFO:     172.17.0.1:49754 - "WebSocket /asr" [accepted]
+INFO:whisperlivekit.basic_server:WebSocket connection opened.
+INFO:     connection open
+INFO:whisperlivekit.basic_server:WebSocket disconnected by client during message receiving loop.
+INFO:whisperlivekit.basic_server:Cleaning up WebSocket endpoint...
+INFO:     connection closed
+INFO:whisperlivekit.basic_server:WebSocket results handler task was cancelled.
+INFO:whisperlivekit.audio_processor:Starting cleanup of AudioProcessor resources.
+INFO:whisperlivekit.audio_processor:Watchdog task cancelled.
+INFO:whisperlivekit.audio_processor:All processing tasks cancelled or finished.
+INFO:whisperlivekit.audio_processor:AudioProcessor cleanup complete.
+INFO:whisperlivekit.basic_server:WebSocket endpoint cleaned up successfully.
+INFO:     172.17.0.1:49758 - "WebSocket /asr" [accepted]
+INFO:whisperlivekit.basic_server:WebSocket connection opened.
+INFO:     connection open
+INFO:whisperlivekit.audio_processor:internal_buffer=0.00s | lag=1.82s | + Silence of = 1.67s
+INFO:whisperlivekit.audio_processor:internal_buffer=1.67s | lag=0.15s |
+INFO:whisperlivekit.audio_processor:internal_buffer=1.73s | lag=3.09s |
+INFO:whisperlivekit.audio_processor:internal_buffer=2.14s | lag=5.65s | + Silence starting
+INFO:whisperlivekit.audio_processor:internal_buffer=2.14s | lag=8.47s | + Silence of = 0.32s | last_end = 1.82 |
+INFO:whisperlivekit.audio_processor:internal_buffer=2.46s | lag=8.14s |
+INFO:whisperlivekit.audio_processor:internal_buffer=2.96s | lag=11.14s | + Silence starting | last_end = 1.82 |
+INFO:whisperlivekit.audio_processor:internal_buffer=2.96s | lag=14.48s | + Silence of = 0.36s | last_end = 2.94 |
+INFO:whisperlivekit.audio_processor:internal_buffer=3.32s | lag=14.12s |
+INFO:whisperlivekit.audio_processor:Empty audio message received, initiating stop sequence.
+INFO:whisperlivekit.audio_processor:internal_buffer=3.86s | lag=16.72s | + Silence starting | last_end = 2.94 |
+INFO:whisperlivekit.audio_processor:internal_buffer=3.86s | lag=19.69s | + Silence of = 0.32s | last_end = 2.94 |
+INFO:whisperlivekit.audio_processor:internal_buffer=4.18s | lag=19.37s |
+INFO:whisperlivekit.audio_processor:internal_buffer=4.78s | lag=21.70s | + Silence starting | last_end = 2.94 |
+INFO:whisperlivekit.audio_processor:internal_buffer=4.78s | lag=24.68s | + Silence of = 0.32s | last_end = 4.14 |
+INFO:whisperlivekit.audio_processor:internal_buffer=5.10s | lag=24.36s |
+INFO:whisperlivekit.audio_processor:internal_buffer=5.78s | lag=26.83s | + Silence starting | last_end = 4.14 |
+INFO:whisperlivekit.audio_processor:internal_buffer=5.78s | lag=29.94s | + Silence of = 0.32s | last_end = 5.32 |
+INFO:whisperlivekit.audio_processor:internal_buffer=6.11s | lag=29.62s |
+INFO:whisperlivekit.audio_processor:internal_buffer=6.42s | lag=32.54s | + Silence starting | last_end = 5.32 |
+INFO:whisperlivekit.audio_processor:internal_buffer=6.42s | lag=35.83s | + Silence of = 0.87s | last_end = 6.08 |
+INFO:whisperlivekit.audio_processor:internal_buffer=7.29s | lag=34.97s |
+INFO:whisperlivekit.audio_processor:internal_buffer=7.60s | lag=38.13s | + Silence starting | last_end = 6.08 |
+INFO:whisperlivekit.audio_processor:internal_buffer=7.60s | lag=41.55s | + Silence of = 0.64s | last_end = 7.1 |
+INFO:whisperlivekit.audio_processor:internal_buffer=8.24s | lag=40.90s |
+INFO:whisperlivekit.audio_processor:internal_buffer=8.51s | lag=44.02s | + Silence starting | last_end = 7.1 |
+INFO:whisperlivekit.audio_processor:internal_buffer=8.51s | lag=47.21s | + Silence of = 0.71s | last_end = 8.24 |
+INFO:whisperlivekit.audio_processor:internal_buffer=9.22s | lag=46.50s |
+INFO:whisperlivekit.audio_processor:internal_buffer=9.70s | lag=49.41s | + Silence starting | last_end = 8.24 |
+INFO:whisperlivekit.audio_processor:internal_buffer=9.70s | lag=52.79s | + Silence of = 4.29s | last_end = 9.2 |
+INFO:whisperlivekit.audio_processor:internal_buffer=13.99s | lag=48.50s |
+INFO:whisperlivekit.audio_processor:internal_buffer=14.32s | lag=100.15s | + Silence starting | last_end = 9.2 |
+DEBUG:whisperlivekit.audio_processor:Transcription processor received sentinel. Finishing.
+INFO:whisperlivekit.audio_processor:Finish flushed 3 tokens
+INFO:whisperlivekit.audio_processor:Transcription processor finishing due to stopping flag.
+INFO:whisperlivekit.audio_processor:Transcription processor task finished.
+INFO:whisperlivekit.audio_processor:Results formatter: All upstream processors are done and in stopping state. Terminating.
+INFO:whisperlivekit.basic_server:Results generator finished. Sending 'ready_to_stop' to client.
+INFO:whisperlivekit.basic_server:WebSocket disconnected by client during message receiving loop.
+INFO:whisperlivekit.basic_server:Cleaning up WebSocket endpoint...
+INFO:whisperlivekit.audio_processor:Starting cleanup of AudioProcessor resources.
+INFO:     connection closed
+INFO:whisperlivekit.audio_processor:Watchdog task cancelled.
+INFO:whisperlivekit.audio_processor:All processing tasks cancelled or finished.
+INFO:whisperlivekit.audio_processor:AudioProcessor cleanup complete.
+INFO:whisperlivekit.basic_server:WebSocket endpoint cleaned up successfully.
+INFO:     172.17.0.1:48788 - "WebSocket /asr" [accepted]
+INFO:whisperlivekit.basic_server:WebSocket connection opened.
+INFO:     connection open
+INFO:whisperlivekit.basic_server:WebSocket disconnected by client during message receiving loop.
+INFO:whisperlivekit.basic_server:Cleaning up WebSocket endpoint...
+INFO:     connection closed
+INFO:whisperlivekit.basic_server:WebSocket results handler task was cancelled.
+INFO:whisperlivekit.audio_processor:Starting cleanup of AudioProcessor resources.
+INFO:whisperlivekit.audio_processor:Watchdog task cancelled.
+INFO:whisperlivekit.audio_processor:All processing tasks cancelled or finished.
+INFO:whisperlivekit.audio_processor:AudioProcessor cleanup complete.
+INFO:whisperlivekit.basic_server:WebSocket endpoint cleaned up successfully.
+INFO:     172.17.0.1:48794 - "WebSocket /asr" [accepted]
+INFO:whisperlivekit.basic_server:WebSocket connection opened.
+INFO:     connection open
+INFO:whisperlivekit.audio_processor:internal_buffer=0.00s | lag=0.36s | + Silence of = 0.26s
+INFO:whisperlivekit.audio_processor:internal_buffer=0.26s | lag=0.10s |
+INFO:whisperlivekit.audio_processor:internal_buffer=0.32s | lag=2.89s |
+INFO:whisperlivekit.audio_processor:internal_buffer=1.55s | lag=4.63s | + Silence starting
+INFO:whisperlivekit.audio_processor:internal_buffer=1.55s | lag=7.66s | + Silence of = 0.39s | last_end = 1.32 |
+INFO:whisperlivekit.audio_processor:internal_buffer=1.94s | lag=7.27s |
+INFO:whisperlivekit.audio_processor:Empty audio message received, initiating stop sequence.
+INFO:whisperlivekit.audio_processor:internal_buffer=5.73s | lag=6.98s | + Silence starting | last_end = 1.32 |
+INFO:whisperlivekit.audio_processor:internal_buffer=5.73s | lag=10.46s | + Silence of = 0.55s | last_end = 5.38 |
+INFO:whisperlivekit.audio_processor:internal_buffer=6.27s | lag=9.91s |
+INFO:whisperlivekit.audio_processor:internal_buffer=6.85s | lag=12.96s | + Silence starting | last_end = 5.38 |
+INFO:whisperlivekit.audio_processor:internal_buffer=6.85s | lag=16.43s | + Silence of = 1.00s | last_end = 6.28 |
+INFO:whisperlivekit.audio_processor:internal_buffer=7.85s | lag=15.43s |
+INFO:whisperlivekit.audio_processor:internal_buffer=8.86s | lag=18.20s | + Silence starting | last_end = 6.28 |
+INFO:whisperlivekit.audio_processor:internal_buffer=8.86s | lag=22.08s | + Silence of = 1.44s | last_end = 8.34 |
+INFO:whisperlivekit.audio_processor:internal_buffer=10.30s | lag=20.64s |
+INFO:whisperlivekit.audio_processor:internal_buffer=10.94s | lag=24.35s | + Silence starting | last_end = 8.34 |
+INFO:whisperlivekit.audio_processor:internal_buffer=10.94s | lag=28.73s | + Silence of = 0.52s | last_end = 10.92 |
+INFO:whisperlivekit.audio_processor:internal_buffer=11.46s | lag=28.21s |
+DEBUG:whisperlivekit.audio_processor:Transcription processor received sentinel. Finishing.
+INFO:whisperlivekit.audio_processor:Transcription processor finishing due to stopping flag.
+INFO:whisperlivekit.audio_processor:Transcription processor task finished.
+INFO:whisperlivekit.audio_processor:Results formatter: All upstream processors are done and in stopping state. Terminating.
+INFO:whisperlivekit.basic_server:Results generator finished. Sending 'ready_to_stop' to client.
+INFO:whisperlivekit.basic_server:WebSocket disconnected by client during message receiving loop.
+INFO:whisperlivekit.basic_server:Cleaning up WebSocket endpoint...
+INFO:whisperlivekit.audio_processor:Starting cleanup of AudioProcessor resources.
+INFO:     connection closed
+INFO:whisperlivekit.audio_processor:Watchdog task cancelled.
+INFO:whisperlivekit.audio_processor:All processing tasks cancelled or finished.
+INFO:whisperlivekit.audio_processor:AudioProcessor cleanup complete.
+INFO:whisperlivekit.basic_server:WebSocket endpoint cleaned up successfully.
+INFO:     172.17.0.1:33460 - "WebSocket /asr" [accepted]
+INFO:whisperlivekit.basic_server:WebSocket connection opened.
+INFO:     connection open
+INFO:whisperlivekit.basic_server:WebSocket disconnected by client during message receiving loop.
+INFO:whisperlivekit.basic_server:Cleaning up WebSocket endpoint...
+INFO:     connection closed
+INFO:whisperlivekit.basic_server:WebSocket results handler task was cancelled.
+INFO:whisperlivekit.audio_processor:Starting cleanup of AudioProcessor resources.
+INFO:whisperlivekit.audio_processor:Watchdog task cancelled.
+INFO:whisperlivekit.audio_processor:All processing tasks cancelled or finished.
+INFO:whisperlivekit.audio_processor:AudioProcessor cleanup complete.
+INFO:whisperlivekit.basic_server:WebSocket endpoint cleaned up successfully.
+INFO:     172.17.0.1:33462 - "WebSocket /asr" [accepted]
+INFO:whisperlivekit.basic_server:WebSocket connection opened.
+INFO:     connection open
+INFO:whisperlivekit.audio_processor:internal_buffer=0.00s | lag=0.28s | + Silence of = 0.23s
+INFO:whisperlivekit.audio_processor:internal_buffer=0.23s | lag=0.06s |
+INFO:whisperlivekit.audio_processor:internal_buffer=0.27s | lag=2.81s |
+INFO:whisperlivekit.audio_processor:internal_buffer=2.87s | lag=3.62s |
+INFO:whisperlivekit.audio_processor:Empty audio message received, initiating stop sequence.
+INFO:whisperlivekit.audio_processor:internal_buffer=3.41s | lag=6.31s | + Silence starting | last_end = 2.42 |
+INFO:whisperlivekit.audio_processor:internal_buffer=3.41s | lag=9.76s | + Silence of = 0.52s | last_end = 3.0 |
+INFO:whisperlivekit.audio_processor:internal_buffer=3.92s | lag=9.24s |
+DEBUG:whisperlivekit.audio_processor:Transcription processor received sentinel. Finishing.
+INFO:whisperlivekit.audio_processor:Finish flushed 10 tokens
+INFO:whisperlivekit.audio_processor:Transcription processor finishing due to stopping flag.
+INFO:whisperlivekit.audio_processor:Transcription processor task finished.
+INFO:whisperlivekit.audio_processor:Results formatter: All upstream processors are done and in stopping state. Terminating.
+INFO:whisperlivekit.basic_server:Results generator finished. Sending 'ready_to_stop' to client.
+INFO:whisperlivekit.basic_server:WebSocket disconnected by client during message receiving loop.
+INFO:whisperlivekit.basic_server:Cleaning up WebSocket endpoint...
+INFO:whisperlivekit.audio_processor:Starting cleanup of AudioProcessor resources.
+INFO:     connection closed
+INFO:whisperlivekit.audio_processor:Watchdog task cancelled.
+INFO:whisperlivekit.audio_processor:All processing tasks cancelled or finished.
+INFO:whisperlivekit.audio_processor:AudioProcessor cleanup complete.
+INFO:whisperlivekit.basic_server:WebSocket endpoint cleaned up successfully.
+INFO:     172.17.0.1:59976 - "WebSocket /asr" [accepted]
+INFO:whisperlivekit.basic_server:WebSocket connection opened.
+INFO:     connection open
+INFO:whisperlivekit.basic_server:WebSocket disconnected by client during message receiving loop.
+INFO:whisperlivekit.basic_server:Cleaning up WebSocket endpoint...
+INFO:     connection closed
+INFO:whisperlivekit.basic_server:WebSocket results handler task was cancelled.
+INFO:whisperlivekit.audio_processor:Starting cleanup of AudioProcessor resources.
+INFO:whisperlivekit.audio_processor:Watchdog task cancelled.
+INFO:whisperlivekit.audio_processor:All processing tasks cancelled or finished.
+INFO:whisperlivekit.audio_processor:AudioProcessor cleanup complete.
+INFO:whisperlivekit.basic_server:WebSocket endpoint cleaned up successfully.
+INFO:     172.17.0.1:59988 - "WebSocket /asr" [accepted]
+INFO:whisperlivekit.basic_server:WebSocket connection opened.
+INFO:     connection open
+INFO:whisperlivekit.audio_processor:internal_buffer=0.00s | lag=1.83s | + Silence of = 1.67s
+INFO:whisperlivekit.audio_processor:internal_buffer=1.67s | lag=0.17s |
+INFO:whisperlivekit.audio_processor:internal_buffer=1.73s | lag=3.00s |
+INFO:whisperlivekit.audio_processor:internal_buffer=2.14s | lag=5.46s | + Silence starting
+INFO:whisperlivekit.audio_processor:internal_buffer=2.14s | lag=8.27s | + Silence of = 0.39s | last_end = 1.8 |
+INFO:whisperlivekit.audio_processor:internal_buffer=2.52s | lag=7.88s |
+INFO:whisperlivekit.audio_processor:internal_buffer=2.96s | lag=11.05s | + Silence starting | last_end = 1.8 |
+INFO:whisperlivekit.audio_processor:internal_buffer=2.96s | lag=14.70s | + Silence of = 0.39s | last_end = 2.94 |
+INFO:whisperlivekit.audio_processor:internal_buffer=3.35s | lag=14.32s |
+INFO:whisperlivekit.audio_processor:Empty audio message received, initiating stop sequence.
+INFO:whisperlivekit.audio_processor:internal_buffer=3.89s | lag=16.67s | + Silence starting | last_end = 2.94 |
+INFO:whisperlivekit.audio_processor:internal_buffer=3.89s | lag=19.61s | + Silence of = 0.32s | last_end = 2.94 |
+INFO:whisperlivekit.audio_processor:internal_buffer=4.22s | lag=19.28s |
+INFO:whisperlivekit.audio_processor:internal_buffer=4.82s | lag=21.79s | + Silence starting | last_end = 2.94 |
+INFO:whisperlivekit.audio_processor:internal_buffer=4.82s | lag=24.87s | + Silence of = 0.32s | last_end = 4.18 |
+INFO:whisperlivekit.audio_processor:internal_buffer=5.14s | lag=24.54s |
+INFO:whisperlivekit.audio_processor:internal_buffer=5.82s | lag=26.96s | + Silence starting | last_end = 4.18 |
+INFO:whisperlivekit.audio_processor:internal_buffer=5.82s | lag=30.21s | + Silence of = 0.32s | last_end = 5.36 |
+INFO:whisperlivekit.audio_processor:internal_buffer=6.14s | lag=29.89s |
+INFO:whisperlivekit.audio_processor:internal_buffer=6.35s | lag=32.97s | + Silence starting | last_end = 5.36 |
+INFO:whisperlivekit.audio_processor:internal_buffer=6.35s | lag=36.25s | + Silence of = 0.93s | last_end = 6.14 |
+INFO:whisperlivekit.audio_processor:internal_buffer=7.29s | lag=35.31s |
+INFO:whisperlivekit.audio_processor:internal_buffer=7.60s | lag=73.95s | + Silence starting | last_end = 6.14 |
+INFO:whisperlivekit.audio_processor:internal_buffer=7.60s | lag=128.14s | + Silence of = 0.64s | last_end = 7.12 |
+INFO:whisperlivekit.audio_processor:internal_buffer=8.24s | lag=127.50s |
+INFO:whisperlivekit.audio_processor:internal_buffer=8.58s | lag=130.51s | + Silence starting | last_end = 7.12 |
+INFO:whisperlivekit.audio_processor:internal_buffer=8.58s | lag=133.89s | + Silence of = 0.68s | last_end = 8.22 |
+INFO:whisperlivekit.audio_processor:internal_buffer=9.26s | lag=133.22s |
+INFO:whisperlivekit.audio_processor:internal_buffer=9.74s | lag=136.21s | + Silence starting | last_end = 8.22 |
+INFO:whisperlivekit.audio_processor:internal_buffer=9.74s | lag=139.62s | + Silence of = 4.29s | last_end = 9.26 |
+INFO:whisperlivekit.audio_processor:internal_buffer=14.03s | lag=135.33s |
+INFO:whisperlivekit.audio_processor:internal_buffer=14.47s | lag=151.40s | + Silence starting | last_end = 9.26 |
+DEBUG:whisperlivekit.audio_processor:Transcription processor received sentinel. Finishing.
+INFO:whisperlivekit.audio_processor:Transcription processor finishing due to stopping flag.
+INFO:whisperlivekit.audio_processor:Transcription processor task finished.
+INFO:whisperlivekit.audio_processor:Results formatter: All upstream processors are done and in stopping state. Terminating.
+INFO:whisperlivekit.basic_server:Results generator finished. Sending 'ready_to_stop' to client.
+INFO:whisperlivekit.basic_server:WebSocket disconnected by client during message receiving loop.
+INFO:whisperlivekit.basic_server:Cleaning up WebSocket endpoint...
+INFO:whisperlivekit.audio_processor:Starting cleanup of AudioProcessor resources.
+INFO:     connection closed
+INFO:whisperlivekit.audio_processor:Watchdog task cancelled.
+INFO:whisperlivekit.audio_processor:All processing tasks cancelled or finished.
+INFO:whisperlivekit.audio_processor:AudioProcessor cleanup complete.
+INFO:whisperlivekit.basic_server:WebSocket endpoint cleaned up successfully.
+INFO:     172.17.0.1:44970 - "WebSocket /asr" [accepted]
+INFO:whisperlivekit.basic_server:WebSocket connection opened.
+INFO:     connection open
+INFO:whisperlivekit.basic_server:WebSocket disconnected by client during message receiving loop.
+INFO:whisperlivekit.basic_server:Cleaning up WebSocket endpoint...
+INFO:     connection closed
+INFO:whisperlivekit.basic_server:WebSocket results handler task was cancelled.
+INFO:whisperlivekit.audio_processor:Starting cleanup of AudioProcessor resources.
+INFO:whisperlivekit.audio_processor:Watchdog task cancelled.
+INFO:whisperlivekit.audio_processor:All processing tasks cancelled or finished.
+INFO:whisperlivekit.audio_processor:AudioProcessor cleanup complete.
+INFO:whisperlivekit.basic_server:WebSocket endpoint cleaned up successfully.
+INFO:     172.17.0.1:44986 - "WebSocket /asr" [accepted]
+INFO:whisperlivekit.basic_server:WebSocket connection opened.
+INFO:     connection open
+INFO:whisperlivekit.audio_processor:internal_buffer=0.00s | lag=0.36s | + Silence of = 0.29s
+INFO:whisperlivekit.audio_processor:internal_buffer=0.29s | lag=0.07s |
+INFO:whisperlivekit.audio_processor:internal_buffer=0.35s | lag=2.90s |
+INFO:whisperlivekit.audio_processor:internal_buffer=1.48s | lag=4.81s | + Silence starting
+INFO:whisperlivekit.audio_processor:internal_buffer=1.48s | lag=7.80s | + Silence of = 2.72s | last_end = 1.42 |
+INFO:whisperlivekit.audio_processor:internal_buffer=4.20s | lag=5.07s |
+INFO:whisperlivekit.audio_processor:Empty audio message received, initiating stop sequence.
+INFO:whisperlivekit.audio_processor:internal_buffer=5.73s | lag=7.22s | + Silence starting | last_end = 1.42 |
+INFO:whisperlivekit.audio_processor:internal_buffer=5.73s | lag=10.59s | + Silence of = 0.58s | last_end = 5.38 |
+INFO:whisperlivekit.audio_processor:internal_buffer=6.31s | lag=10.01s |
+INFO:whisperlivekit.audio_processor:internal_buffer=6.77s | lag=13.07s | + Silence starting | last_end = 5.38 |
+INFO:whisperlivekit.audio_processor:internal_buffer=6.77s | lag=16.68s | + Silence of = 1.03s | last_end = 6.26 |
+INFO:whisperlivekit.audio_processor:internal_buffer=7.80s | lag=15.65s |
+INFO:whisperlivekit.audio_processor:internal_buffer=8.11s | lag=57.03s | + Silence starting | last_end = 6.26 |
+INFO:whisperlivekit.audio_processor:internal_buffer=8.11s | lag=107.54s | + Silence of = 2.24s | last_end = 6.26 |
+INFO:whisperlivekit.audio_processor:internal_buffer=10.36s | lag=105.30s |
+INFO:whisperlivekit.audio_processor:internal_buffer=11.00s | lag=109.36s | + Silence starting | last_end = 6.26 |
+INFO:whisperlivekit.audio_processor:internal_buffer=11.00s | lag=114.60s | + Silence of = 0.48s | last_end = 10.88 |
+INFO:whisperlivekit.audio_processor:internal_buffer=11.48s | lag=114.11s |
+DEBUG:whisperlivekit.audio_processor:Transcription processor received sentinel. Finishing.
+INFO:whisperlivekit.audio_processor:Finish flushed 1 tokens
+INFO:whisperlivekit.audio_processor:Transcription processor finishing due to stopping flag.
+INFO:whisperlivekit.audio_processor:Transcription processor task finished.
+INFO:whisperlivekit.audio_processor:Results formatter: All upstream processors are done and in stopping state. Terminating.
+INFO:whisperlivekit.basic_server:Results generator finished. Sending 'ready_to_stop' to client.
+INFO:whisperlivekit.basic_server:WebSocket disconnected by client during message receiving loop.
+INFO:whisperlivekit.basic_server:Cleaning up WebSocket endpoint...
+INFO:whisperlivekit.audio_processor:Starting cleanup of AudioProcessor resources.
+INFO:     connection closed
+INFO:whisperlivekit.audio_processor:Watchdog task cancelled.
+INFO:whisperlivekit.audio_processor:All processing tasks cancelled or finished.
+INFO:whisperlivekit.audio_processor:AudioProcessor cleanup complete.
+INFO:whisperlivekit.basic_server:WebSocket endpoint cleaned up successfully.
+INFO:     172.17.0.1:39698 - "WebSocket /asr" [accepted]
+INFO:whisperlivekit.basic_server:WebSocket connection opened.
+INFO:     connection open
+INFO:whisperlivekit.basic_server:WebSocket disconnected by client during message receiving loop.
+INFO:whisperlivekit.basic_server:Cleaning up WebSocket endpoint...
+INFO:     connection closed
+INFO:whisperlivekit.basic_server:WebSocket results handler task was cancelled.
+INFO:whisperlivekit.audio_processor:Starting cleanup of AudioProcessor resources.
+INFO:whisperlivekit.audio_processor:Watchdog task cancelled.
+INFO:whisperlivekit.audio_processor:All processing tasks cancelled or finished.
+INFO:whisperlivekit.audio_processor:AudioProcessor cleanup complete.
+INFO:whisperlivekit.basic_server:WebSocket endpoint cleaned up successfully.
+INFO:     172.17.0.1:39708 - "WebSocket /asr" [accepted]
+INFO:whisperlivekit.basic_server:WebSocket connection opened.
+INFO:     connection open
+INFO:whisperlivekit.audio_processor:internal_buffer=0.00s | lag=0.24s | + Silence of = 0.19s
+INFO:whisperlivekit.audio_processor:internal_buffer=0.19s | lag=0.05s |
+INFO:whisperlivekit.audio_processor:internal_buffer=0.25s | lag=2.83s |
+INFO:whisperlivekit.audio_processor:Empty audio message received, initiating stop sequence.
+INFO:whisperlivekit.audio_processor:internal_buffer=2.99s | lag=3.55s |
+INFO:whisperlivekit.audio_processor:internal_buffer=3.39s | lag=6.67s | + Silence starting | last_end = 3.02 |
+INFO:whisperlivekit.audio_processor:internal_buffer=3.39s | lag=10.21s | + Silence of = 0.55s | last_end = 3.02 |
+INFO:whisperlivekit.audio_processor:internal_buffer=3.94s | lag=9.66s |
+DEBUG:whisperlivekit.audio_processor:Transcription processor received sentinel. Finishing.
+INFO:whisperlivekit.audio_processor:Finish flushed 10 tokens
+INFO:whisperlivekit.audio_processor:Transcription processor finishing due to stopping flag.
+INFO:whisperlivekit.audio_processor:Transcription processor task finished.
+INFO:whisperlivekit.audio_processor:Results formatter: All upstream processors are done and in stopping state. Terminating.
+INFO:whisperlivekit.basic_server:Results generator finished. Sending 'ready_to_stop' to client.
+INFO:whisperlivekit.basic_server:WebSocket disconnected by client during message receiving loop.
+INFO:whisperlivekit.basic_server:Cleaning up WebSocket endpoint...
+INFO:whisperlivekit.audio_processor:Starting cleanup of AudioProcessor resources.
+INFO:     connection closed
+INFO:whisperlivekit.audio_processor:Watchdog task cancelled.
+INFO:whisperlivekit.audio_processor:All processing tasks cancelled or finished.
+INFO:whisperlivekit.audio_processor:AudioProcessor cleanup complete.
+INFO:whisperlivekit.basic_server:WebSocket endpoint cleaned up successfully.
+INFO:     172.17.0.1:56192 - "WebSocket /asr" [accepted]
+INFO:whisperlivekit.basic_server:WebSocket connection opened.
+INFO:     connection open
+INFO:whisperlivekit.basic_server:WebSocket disconnected by client during message receiving loop.
+INFO:whisperlivekit.basic_server:Cleaning up WebSocket endpoint...
+INFO:     connection closed
+INFO:whisperlivekit.basic_server:WebSocket results handler task was cancelled.
+INFO:whisperlivekit.audio_processor:Starting cleanup of AudioProcessor resources.
+INFO:whisperlivekit.audio_processor:Watchdog task cancelled.
+INFO:whisperlivekit.audio_processor:All processing tasks cancelled or finished.
+INFO:whisperlivekit.audio_processor:AudioProcessor cleanup complete.
+INFO:whisperlivekit.basic_server:WebSocket endpoint cleaned up successfully.
+INFO:     172.17.0.1:56200 - "WebSocket /asr" [accepted]
+INFO:whisperlivekit.basic_server:WebSocket connection opened.
+INFO:     connection open
+INFO:whisperlivekit.audio_processor:internal_buffer=0.00s | lag=1.84s | + Silence of = 1.67s
+INFO:whisperlivekit.audio_processor:internal_buffer=1.67s | lag=0.17s |
+INFO:whisperlivekit.audio_processor:internal_buffer=1.73s | lag=3.04s |
+INFO:whisperlivekit.audio_processor:internal_buffer=2.14s | lag=5.53s | + Silence starting
+INFO:whisperlivekit.audio_processor:internal_buffer=2.14s | lag=8.42s | + Silence of = 0.32s | last_end = 1.82 |
+INFO:whisperlivekit.audio_processor:internal_buffer=2.46s | lag=8.09s |
+INFO:whisperlivekit.audio_processor:internal_buffer=2.96s | lag=10.91s | + Silence starting | last_end = 1.82 |
+INFO:whisperlivekit.audio_processor:internal_buffer=2.96s | lag=14.15s | + Silence of = 0.36s | last_end = 2.94 |
+INFO:whisperlivekit.audio_processor:internal_buffer=3.32s | lag=13.80s |
+INFO:whisperlivekit.audio_processor:Empty audio message received, initiating stop sequence.
+INFO:whisperlivekit.audio_processor:internal_buffer=3.86s | lag=16.19s | + Silence starting | last_end = 2.94 |
+INFO:whisperlivekit.audio_processor:internal_buffer=3.86s | lag=19.23s | + Silence of = 0.32s | last_end = 2.94 |
+INFO:whisperlivekit.audio_processor:internal_buffer=4.18s | lag=18.90s |
+INFO:whisperlivekit.audio_processor:internal_buffer=4.78s | lag=21.34s | + Silence starting | last_end = 2.94 |
+INFO:whisperlivekit.audio_processor:internal_buffer=4.78s | lag=24.41s | + Silence of = 0.32s | last_end = 4.14 |
+INFO:whisperlivekit.audio_processor:internal_buffer=5.10s | lag=24.09s |
+INFO:whisperlivekit.audio_processor:internal_buffer=5.78s | lag=26.54s | + Silence starting | last_end = 4.14 |
+INFO:whisperlivekit.audio_processor:internal_buffer=5.78s | lag=29.72s | + Silence of = 0.32s | last_end = 5.32 |
+INFO:whisperlivekit.audio_processor:internal_buffer=6.11s | lag=29.40s |
+INFO:whisperlivekit.audio_processor:internal_buffer=6.42s | lag=32.33s | + Silence starting | last_end = 5.32 |
+INFO:whisperlivekit.audio_processor:internal_buffer=6.42s | lag=35.62s | + Silence of = 0.87s | last_end = 6.08 |
+INFO:whisperlivekit.audio_processor:internal_buffer=7.29s | lag=34.75s |
+INFO:whisperlivekit.audio_processor:internal_buffer=7.60s | lag=37.76s | + Silence starting | last_end = 6.08 |
+INFO:whisperlivekit.audio_processor:internal_buffer=7.60s | lag=41.05s | + Silence of = 0.64s | last_end = 7.1 |
+INFO:whisperlivekit.audio_processor:internal_buffer=8.24s | lag=40.41s |
+INFO:whisperlivekit.audio_processor:internal_buffer=8.51s | lag=43.40s | + Silence starting | last_end = 7.1 |
+INFO:whisperlivekit.audio_processor:internal_buffer=8.51s | lag=46.67s | + Silence of = 0.71s | last_end = 8.24 |
+INFO:whisperlivekit.audio_processor:internal_buffer=9.22s | lag=45.96s |
+INFO:whisperlivekit.audio_processor:internal_buffer=9.70s | lag=48.86s | + Silence starting | last_end = 8.24 |
+INFO:whisperlivekit.audio_processor:internal_buffer=9.70s | lag=52.31s | + Silence of = 4.29s | last_end = 9.2 |
+INFO:whisperlivekit.audio_processor:internal_buffer=13.99s | lag=48.02s |
+INFO:whisperlivekit.audio_processor:internal_buffer=14.32s | lag=101.36s | + Silence starting | last_end = 9.2 |
+DEBUG:whisperlivekit.audio_processor:Transcription processor received sentinel. Finishing.
+INFO:whisperlivekit.audio_processor:Finish flushed 14 tokens
+INFO:whisperlivekit.audio_processor:Transcription processor finishing due to stopping flag.
+INFO:whisperlivekit.audio_processor:Transcription processor task finished.
+INFO:whisperlivekit.audio_processor:Results formatter: All upstream processors are done and in stopping state. Terminating.
+INFO:whisperlivekit.basic_server:Results generator finished. Sending 'ready_to_stop' to client.
+INFO:whisperlivekit.basic_server:WebSocket disconnected by client during message receiving loop.
+INFO:whisperlivekit.basic_server:Cleaning up WebSocket endpoint...
+INFO:whisperlivekit.audio_processor:Starting cleanup of AudioProcessor resources.
+INFO:     connection closed
+INFO:whisperlivekit.audio_processor:Watchdog task cancelled.
+INFO:whisperlivekit.audio_processor:All processing tasks cancelled or finished.
+INFO:whisperlivekit.audio_processor:AudioProcessor cleanup complete.
+INFO:whisperlivekit.basic_server:WebSocket endpoint cleaned up successfully.
+INFO:     172.17.0.1:53588 - "WebSocket /asr" [accepted]
+INFO:whisperlivekit.basic_server:WebSocket connection opened.
+INFO:     connection open
+INFO:whisperlivekit.basic_server:WebSocket disconnected by client during message receiving loop.
+INFO:whisperlivekit.basic_server:Cleaning up WebSocket endpoint...
+INFO:     connection closed
+INFO:whisperlivekit.basic_server:WebSocket results handler task was cancelled.
+INFO:whisperlivekit.audio_processor:Starting cleanup of AudioProcessor resources.
+INFO:whisperlivekit.audio_processor:Watchdog task cancelled.
+INFO:whisperlivekit.audio_processor:All processing tasks cancelled or finished.
+INFO:whisperlivekit.audio_processor:AudioProcessor cleanup complete.
+INFO:whisperlivekit.basic_server:WebSocket endpoint cleaned up successfully.
+INFO:     172.17.0.1:53598 - "WebSocket /asr" [accepted]
+INFO:whisperlivekit.basic_server:WebSocket connection opened.
+INFO:     connection open
+INFO:whisperlivekit.audio_processor:internal_buffer=0.00s | lag=0.36s | + Silence of = 0.26s
+INFO:whisperlivekit.audio_processor:internal_buffer=0.26s | lag=0.10s |
+INFO:whisperlivekit.audio_processor:internal_buffer=0.32s | lag=2.79s |
+INFO:whisperlivekit.audio_processor:internal_buffer=1.55s | lag=4.62s | + Silence starting
+INFO:whisperlivekit.audio_processor:internal_buffer=1.55s | lag=7.64s | + Silence of = 0.39s | last_end = 1.32 |
+INFO:whisperlivekit.audio_processor:internal_buffer=1.94s | lag=7.25s |
+INFO:whisperlivekit.audio_processor:Empty audio message received, initiating stop sequence.
+INFO:whisperlivekit.audio_processor:internal_buffer=5.73s | lag=6.91s | + Silence starting | last_end = 1.32 |
+INFO:whisperlivekit.audio_processor:internal_buffer=5.73s | lag=10.36s | + Silence of = 0.55s | last_end = 5.38 |
+INFO:whisperlivekit.audio_processor:internal_buffer=6.27s | lag=9.81s |
+INFO:whisperlivekit.audio_processor:internal_buffer=6.85s | lag=12.89s | + Silence starting | last_end = 5.38 |
+INFO:whisperlivekit.audio_processor:internal_buffer=6.85s | lag=16.57s | + Silence of = 1.00s | last_end = 6.28 |
+INFO:whisperlivekit.audio_processor:internal_buffer=7.85s | lag=15.58s |
+INFO:whisperlivekit.audio_processor:internal_buffer=8.86s | lag=18.44s | + Silence starting | last_end = 6.28 |
+INFO:whisperlivekit.audio_processor:internal_buffer=8.86s | lag=22.26s | + Silence of = 1.44s | last_end = 8.34 |
+INFO:whisperlivekit.audio_processor:internal_buffer=10.30s | lag=20.82s |
+INFO:whisperlivekit.audio_processor:internal_buffer=10.94s | lag=24.33s | + Silence starting | last_end = 8.34 |
+INFO:whisperlivekit.audio_processor:internal_buffer=10.94s | lag=28.59s | + Silence of = 0.52s | last_end = 10.92 |
+INFO:whisperlivekit.audio_processor:internal_buffer=11.46s | lag=28.07s |
+DEBUG:whisperlivekit.audio_processor:Transcription processor received sentinel. Finishing.
+INFO:whisperlivekit.audio_processor:Transcription processor finishing due to stopping flag.
+INFO:whisperlivekit.audio_processor:Transcription processor task finished.
+INFO:whisperlivekit.audio_processor:Results formatter: All upstream processors are done and in stopping state. Terminating.
+INFO:whisperlivekit.basic_server:Results generator finished. Sending 'ready_to_stop' to client.
+INFO:whisperlivekit.basic_server:WebSocket disconnected by client during message receiving loop.
+INFO:whisperlivekit.basic_server:Cleaning up WebSocket endpoint...
+INFO:whisperlivekit.audio_processor:Starting cleanup of AudioProcessor resources.
+INFO:     connection closed
+INFO:whisperlivekit.audio_processor:Watchdog task cancelled.
+INFO:whisperlivekit.audio_processor:All processing tasks cancelled or finished.
+INFO:whisperlivekit.audio_processor:AudioProcessor cleanup complete.
+INFO:whisperlivekit.basic_server:WebSocket endpoint cleaned up successfully.
+INFO:     172.17.0.1:46412 - "WebSocket /asr" [accepted]
+INFO:whisperlivekit.basic_server:WebSocket connection opened.
+INFO:     connection open
+INFO:whisperlivekit.basic_server:WebSocket disconnected by client during message receiving loop.
+INFO:whisperlivekit.basic_server:Cleaning up WebSocket endpoint...
+INFO:     connection closed
+INFO:whisperlivekit.basic_server:WebSocket results handler task was cancelled.
+INFO:whisperlivekit.audio_processor:Starting cleanup of AudioProcessor resources.
+INFO:whisperlivekit.audio_processor:Watchdog task cancelled.
+INFO:whisperlivekit.audio_processor:All processing tasks cancelled or finished.
+INFO:whisperlivekit.audio_processor:AudioProcessor cleanup complete.
+INFO:whisperlivekit.basic_server:WebSocket endpoint cleaned up successfully.
+INFO:     172.17.0.1:46420 - "WebSocket /asr" [accepted]
+INFO:whisperlivekit.basic_server:WebSocket connection opened.
+INFO:     connection open
+INFO:whisperlivekit.audio_processor:internal_buffer=0.00s | lag=0.28s | + Silence of = 0.23s
+INFO:whisperlivekit.audio_processor:internal_buffer=0.23s | lag=0.06s |
+INFO:whisperlivekit.audio_processor:internal_buffer=0.27s | lag=2.81s |
+INFO:whisperlivekit.audio_processor:internal_buffer=2.87s | lag=3.60s |
+INFO:whisperlivekit.audio_processor:Empty audio message received, initiating stop sequence.
+INFO:whisperlivekit.audio_processor:internal_buffer=3.41s | lag=6.56s | + Silence starting | last_end = 2.42 |
+INFO:whisperlivekit.audio_processor:internal_buffer=3.41s | lag=9.99s | + Silence of = 0.52s | last_end = 3.0 |
+INFO:whisperlivekit.audio_processor:internal_buffer=3.92s | lag=9.47s |
+DEBUG:whisperlivekit.audio_processor:Transcription processor received sentinel. Finishing.
+INFO:whisperlivekit.audio_processor:Finish flushed 10 tokens
+INFO:whisperlivekit.audio_processor:Transcription processor finishing due to stopping flag.
+INFO:whisperlivekit.audio_processor:Transcription processor task finished.
+INFO:whisperlivekit.audio_processor:Results formatter: All upstream processors are done and in stopping state. Terminating.
+INFO:whisperlivekit.basic_server:Results generator finished. Sending 'ready_to_stop' to client.
+INFO:whisperlivekit.basic_server:WebSocket disconnected by client during message receiving loop.
+INFO:whisperlivekit.basic_server:Cleaning up WebSocket endpoint...
+INFO:whisperlivekit.audio_processor:Starting cleanup of AudioProcessor resources.
+INFO:     connection closed
+INFO:whisperlivekit.audio_processor:Watchdog task cancelled.
+INFO:whisperlivekit.audio_processor:All processing tasks cancelled or finished.
+INFO:whisperlivekit.audio_processor:AudioProcessor cleanup complete.
+INFO:whisperlivekit.basic_server:WebSocket endpoint cleaned up successfully.
+INFO:     172.17.0.1:58628 - "WebSocket /asr" [accepted]
+INFO:whisperlivekit.basic_server:WebSocket connection opened.
+INFO:     connection open
+INFO:whisperlivekit.basic_server:WebSocket disconnected by client during message receiving loop.
+INFO:whisperlivekit.basic_server:Cleaning up WebSocket endpoint...
+INFO:     connection closed
+INFO:whisperlivekit.basic_server:WebSocket results handler task was cancelled.
+INFO:whisperlivekit.audio_processor:Starting cleanup of AudioProcessor resources.
+INFO:whisperlivekit.audio_processor:Watchdog task cancelled.
+INFO:whisperlivekit.audio_processor:All processing tasks cancelled or finished.
+INFO:whisperlivekit.audio_processor:AudioProcessor cleanup complete.
+INFO:whisperlivekit.basic_server:WebSocket endpoint cleaned up successfully.
+INFO:     172.17.0.1:58630 - "WebSocket /asr" [accepted]
+INFO:whisperlivekit.basic_server:WebSocket connection opened.
+INFO:     connection open
+INFO:whisperlivekit.audio_processor:internal_buffer=0.00s | lag=1.72s | + Silence of = 1.67s
+INFO:whisperlivekit.audio_processor:internal_buffer=1.67s | lag=0.06s |
+INFO:whisperlivekit.audio_processor:internal_buffer=1.73s | lag=2.81s |
+INFO:whisperlivekit.audio_processor:internal_buffer=2.14s | lag=5.14s | + Silence starting
+INFO:whisperlivekit.audio_processor:internal_buffer=2.14s | lag=7.86s | + Silence of = 0.39s | last_end = 1.8 |
+INFO:whisperlivekit.audio_processor:internal_buffer=2.52s | lag=7.47s |
+INFO:whisperlivekit.audio_processor:internal_buffer=2.96s | lag=10.51s | + Silence starting | last_end = 1.8 |
+INFO:whisperlivekit.audio_processor:internal_buffer=2.96s | lag=14.06s | + Silence of = 0.39s | last_end = 2.94 |
+INFO:whisperlivekit.audio_processor:internal_buffer=3.35s | lag=13.68s |
+INFO:whisperlivekit.audio_processor:Empty audio message received, initiating stop sequence.
+INFO:whisperlivekit.audio_processor:internal_buffer=3.89s | lag=16.10s | + Silence starting | last_end = 2.94 |
+INFO:whisperlivekit.audio_processor:internal_buffer=3.89s | lag=19.08s | + Silence of = 0.32s | last_end = 2.94 |
+INFO:whisperlivekit.audio_processor:internal_buffer=4.22s | lag=18.76s |
+INFO:whisperlivekit.audio_processor:internal_buffer=4.82s | lag=21.13s | + Silence starting | last_end = 2.94 |
+INFO:whisperlivekit.audio_processor:internal_buffer=4.82s | lag=24.19s | + Silence of = 0.32s | last_end = 4.18 |
+INFO:whisperlivekit.audio_processor:internal_buffer=5.14s | lag=23.87s |
+INFO:whisperlivekit.audio_processor:internal_buffer=5.82s | lag=26.18s | + Silence starting | last_end = 4.18 |
+INFO:whisperlivekit.audio_processor:internal_buffer=5.82s | lag=29.19s | + Silence of = 0.32s | last_end = 5.36 |
+INFO:whisperlivekit.audio_processor:internal_buffer=6.14s | lag=28.87s |
+INFO:whisperlivekit.audio_processor:internal_buffer=6.35s | lag=31.83s | + Silence starting | last_end = 5.36 |
+INFO:whisperlivekit.audio_processor:internal_buffer=6.35s | lag=35.00s | + Silence of = 0.93s | last_end = 6.14 |
+INFO:whisperlivekit.audio_processor:internal_buffer=7.29s | lag=34.06s |
+INFO:whisperlivekit.audio_processor:internal_buffer=7.60s | lag=72.56s | + Silence starting | last_end = 6.14 |
+INFO:whisperlivekit.audio_processor:internal_buffer=7.60s | lag=120.95s | + Silence of = 0.64s | last_end = 7.56 |
+INFO:whisperlivekit.audio_processor:internal_buffer=8.24s | lag=120.31s |
+INFO:whisperlivekit.audio_processor:internal_buffer=8.58s | lag=123.29s | + Silence starting | last_end = 7.56 |
+INFO:whisperlivekit.audio_processor:internal_buffer=8.58s | lag=126.65s | + Silence of = 0.68s | last_end = 7.56 |
+INFO:whisperlivekit.audio_processor:internal_buffer=9.26s | lag=125.98s |
+INFO:whisperlivekit.audio_processor:internal_buffer=9.74s | lag=128.97s | + Silence starting | last_end = 7.56 |
+INFO:whisperlivekit.audio_processor:internal_buffer=9.74s | lag=132.43s | + Silence of = 4.29s | last_end = 9.26 |
+INFO:whisperlivekit.audio_processor:internal_buffer=14.03s | lag=128.14s |
+INFO:whisperlivekit.audio_processor:internal_buffer=14.47s | lag=152.98s | + Silence starting | last_end = 9.26 |
+DEBUG:whisperlivekit.audio_processor:Transcription processor received sentinel. Finishing.
+INFO:whisperlivekit.audio_processor:Transcription processor finishing due to stopping flag.
+INFO:whisperlivekit.audio_processor:Transcription processor task finished.
+INFO:whisperlivekit.audio_processor:Results formatter: All upstream processors are done and in stopping state. Terminating.
+INFO:whisperlivekit.basic_server:Results generator finished. Sending 'ready_to_stop' to client.
+INFO:whisperlivekit.basic_server:WebSocket disconnected by client during message receiving loop.
+INFO:whisperlivekit.basic_server:Cleaning up WebSocket endpoint...
+INFO:whisperlivekit.audio_processor:Starting cleanup of AudioProcessor resources.
+INFO:     connection closed
+INFO:whisperlivekit.audio_processor:Watchdog task cancelled.
+INFO:whisperlivekit.audio_processor:All processing tasks cancelled or finished.
+INFO:whisperlivekit.audio_processor:AudioProcessor cleanup complete.
+INFO:whisperlivekit.basic_server:WebSocket endpoint cleaned up successfully.
+INFO:     172.17.0.1:45980 - "WebSocket /asr" [accepted]
+INFO:whisperlivekit.basic_server:WebSocket connection opened.
+INFO:     connection open
+INFO:whisperlivekit.basic_server:WebSocket disconnected by client during message receiving loop.
+INFO:whisperlivekit.basic_server:Cleaning up WebSocket endpoint...
+INFO:     connection closed
+INFO:whisperlivekit.basic_server:WebSocket results handler task was cancelled.
+INFO:whisperlivekit.audio_processor:Starting cleanup of AudioProcessor resources.
+INFO:whisperlivekit.audio_processor:Watchdog task cancelled.
+INFO:whisperlivekit.audio_processor:All processing tasks cancelled or finished.
+INFO:whisperlivekit.audio_processor:AudioProcessor cleanup complete.
+INFO:whisperlivekit.basic_server:WebSocket endpoint cleaned up successfully.
+INFO:     172.17.0.1:45994 - "WebSocket /asr" [accepted]
+INFO:whisperlivekit.basic_server:WebSocket connection opened.
+INFO:     connection open
+INFO:whisperlivekit.audio_processor:internal_buffer=0.00s | lag=0.35s | + Silence of = 0.29s
+INFO:whisperlivekit.audio_processor:internal_buffer=0.29s | lag=0.06s |
+INFO:whisperlivekit.audio_processor:internal_buffer=0.35s | lag=2.95s |
+INFO:whisperlivekit.audio_processor:internal_buffer=1.48s | lag=4.81s | + Silence starting
+INFO:whisperlivekit.audio_processor:internal_buffer=1.48s | lag=7.82s | + Silence of = 2.72s | last_end = 1.42 |
+INFO:whisperlivekit.audio_processor:internal_buffer=4.20s | lag=5.10s |
+INFO:whisperlivekit.audio_processor:Empty audio message received, initiating stop sequence.
+INFO:whisperlivekit.audio_processor:internal_buffer=5.73s | lag=7.19s | + Silence starting | last_end = 1.42 |
+INFO:whisperlivekit.audio_processor:internal_buffer=5.73s | lag=10.77s | + Silence of = 0.58s | last_end = 5.38 |
+INFO:whisperlivekit.audio_processor:internal_buffer=6.31s | lag=10.19s |
+INFO:whisperlivekit.audio_processor:internal_buffer=6.77s | lag=13.27s | + Silence starting | last_end = 5.38 |
+INFO:whisperlivekit.audio_processor:internal_buffer=6.77s | lag=16.75s | + Silence of = 1.03s | last_end = 6.26 |
+INFO:whisperlivekit.audio_processor:internal_buffer=7.80s | lag=15.72s |
+INFO:whisperlivekit.audio_processor:internal_buffer=8.11s | lag=55.97s | + Silence starting | last_end = 6.26 |
+INFO:whisperlivekit.audio_processor:internal_buffer=8.11s | lag=101.89s | + Silence of = 2.24s | last_end = 6.26 |
+INFO:whisperlivekit.audio_processor:internal_buffer=10.36s | lag=99.65s |
+INFO:whisperlivekit.audio_processor:internal_buffer=11.00s | lag=103.18s | + Silence starting | last_end = 6.26 |
+INFO:whisperlivekit.audio_processor:internal_buffer=11.00s | lag=107.46s | + Silence of = 0.48s | last_end = 10.88 |
+INFO:whisperlivekit.audio_processor:internal_buffer=11.48s | lag=106.98s |
+DEBUG:whisperlivekit.audio_processor:Transcription processor received sentinel. Finishing.
+INFO:whisperlivekit.audio_processor:Finish flushed 1 tokens
+INFO:whisperlivekit.audio_processor:Transcription processor finishing due to stopping flag.
+INFO:whisperlivekit.audio_processor:Transcription processor task finished.
+INFO:whisperlivekit.audio_processor:Results formatter: All upstream processors are done and in stopping state. Terminating.
+INFO:whisperlivekit.basic_server:Results generator finished. Sending 'ready_to_stop' to client.
+INFO:whisperlivekit.basic_server:WebSocket disconnected by client during message receiving loop.
+INFO:whisperlivekit.basic_server:Cleaning up WebSocket endpoint...
+INFO:whisperlivekit.audio_processor:Starting cleanup of AudioProcessor resources.
+INFO:     connection closed
+INFO:whisperlivekit.audio_processor:Watchdog task cancelled.
+INFO:whisperlivekit.audio_processor:All processing tasks cancelled or finished.
+INFO:whisperlivekit.audio_processor:AudioProcessor cleanup complete.
+INFO:whisperlivekit.basic_server:WebSocket endpoint cleaned up successfully.
+INFO:     172.17.0.1:43422 - "WebSocket /asr" [accepted]
+INFO:whisperlivekit.basic_server:WebSocket connection opened.
+INFO:     connection open
+INFO:whisperlivekit.basic_server:WebSocket disconnected by client during message receiving loop.
+INFO:whisperlivekit.basic_server:Cleaning up WebSocket endpoint...
+INFO:     connection closed
+INFO:whisperlivekit.basic_server:WebSocket results handler task was cancelled.
+INFO:whisperlivekit.audio_processor:Starting cleanup of AudioProcessor resources.
+INFO:whisperlivekit.audio_processor:Watchdog task cancelled.
+INFO:whisperlivekit.audio_processor:All processing tasks cancelled or finished.
+INFO:whisperlivekit.audio_processor:AudioProcessor cleanup complete.
+INFO:whisperlivekit.basic_server:WebSocket endpoint cleaned up successfully.
+INFO:     172.17.0.1:43436 - "WebSocket /asr" [accepted]
+INFO:whisperlivekit.basic_server:WebSocket connection opened.
+INFO:     connection open
+INFO:whisperlivekit.audio_processor:internal_buffer=0.00s | lag=0.24s | + Silence of = 0.19s
+INFO:whisperlivekit.audio_processor:internal_buffer=0.19s | lag=0.05s |
+INFO:whisperlivekit.audio_processor:internal_buffer=0.25s | lag=2.91s |
+INFO:whisperlivekit.audio_processor:Empty audio message received, initiating stop sequence.
+INFO:whisperlivekit.audio_processor:internal_buffer=2.99s | lag=3.74s |
+INFO:whisperlivekit.audio_processor:internal_buffer=3.39s | lag=6.90s | + Silence starting | last_end = 3.02 |
+INFO:whisperlivekit.audio_processor:internal_buffer=3.39s | lag=10.52s | + Silence of = 0.55s | last_end = 3.02 |
+INFO:whisperlivekit.audio_processor:internal_buffer=3.94s | lag=9.97s |
+DEBUG:whisperlivekit.audio_processor:Transcription processor received sentinel. Finishing.
+INFO:whisperlivekit.audio_processor:Finish flushed 10 tokens
+INFO:whisperlivekit.audio_processor:Transcription processor finishing due to stopping flag.
+INFO:whisperlivekit.audio_processor:Transcription processor task finished.
+INFO:whisperlivekit.audio_processor:Results formatter: All upstream processors are done and in stopping state. Terminating.
+INFO:whisperlivekit.basic_server:Results generator finished. Sending 'ready_to_stop' to client.
+INFO:whisperlivekit.basic_server:WebSocket disconnected by client during message receiving loop.
+INFO:whisperlivekit.basic_server:Cleaning up WebSocket endpoint...
+INFO:whisperlivekit.audio_processor:Starting cleanup of AudioProcessor resources.
+INFO:     connection closed
+INFO:whisperlivekit.audio_processor:Watchdog task cancelled.
+INFO:whisperlivekit.audio_processor:All processing tasks cancelled or finished.
+INFO:whisperlivekit.audio_processor:AudioProcessor cleanup complete.
+INFO:whisperlivekit.basic_server:WebSocket endpoint cleaned up successfully.
+INFO:     172.17.0.1:42870 - "WebSocket /asr" [accepted]
+INFO:whisperlivekit.basic_server:WebSocket connection opened.
+INFO:     connection open
+INFO:whisperlivekit.basic_server:WebSocket disconnected by client during message receiving loop.
+INFO:whisperlivekit.basic_server:Cleaning up WebSocket endpoint...
+INFO:     connection closed
+INFO:whisperlivekit.basic_server:WebSocket results handler task was cancelled.
+INFO:whisperlivekit.audio_processor:Starting cleanup of AudioProcessor resources.
+INFO:whisperlivekit.audio_processor:Watchdog task cancelled.
+INFO:whisperlivekit.audio_processor:All processing tasks cancelled or finished.
+INFO:whisperlivekit.audio_processor:AudioProcessor cleanup complete.
+INFO:whisperlivekit.basic_server:WebSocket endpoint cleaned up successfully.
+INFO:     172.17.0.1:42884 - "WebSocket /asr" [accepted]
+INFO:whisperlivekit.basic_server:WebSocket connection opened.
+INFO:     connection open
+INFO:whisperlivekit.audio_processor:internal_buffer=0.00s | lag=1.72s | + Silence of = 1.67s
+INFO:whisperlivekit.audio_processor:internal_buffer=1.67s | lag=0.05s |
+INFO:whisperlivekit.audio_processor:internal_buffer=1.73s | lag=2.79s |
+INFO:whisperlivekit.audio_processor:internal_buffer=2.14s | lag=5.15s | + Silence starting
+INFO:whisperlivekit.audio_processor:internal_buffer=2.14s | lag=7.92s | + Silence of = 0.32s | last_end = 1.82 |
+INFO:whisperlivekit.audio_processor:internal_buffer=2.46s | lag=7.60s |
+INFO:whisperlivekit.audio_processor:internal_buffer=2.96s | lag=10.44s | + Silence starting | last_end = 1.82 |
+INFO:whisperlivekit.audio_processor:internal_buffer=2.96s | lag=13.83s | + Silence of = 0.36s | last_end = 2.94 |
+INFO:whisperlivekit.audio_processor:internal_buffer=3.32s | lag=13.47s |
+INFO:whisperlivekit.audio_processor:Empty audio message received, initiating stop sequence.
+INFO:whisperlivekit.audio_processor:internal_buffer=3.86s | lag=15.94s | + Silence starting | last_end = 2.94 |
+INFO:whisperlivekit.audio_processor:internal_buffer=3.86s | lag=18.95s | + Silence of = 0.32s | last_end = 2.94 |
+INFO:whisperlivekit.audio_processor:internal_buffer=4.18s | lag=18.62s |
+INFO:whisperlivekit.audio_processor:internal_buffer=4.78s | lag=21.14s | + Silence starting | last_end = 2.94 |
+INFO:whisperlivekit.audio_processor:internal_buffer=4.78s | lag=24.23s | + Silence of = 0.32s | last_end = 4.14 |
+INFO:whisperlivekit.audio_processor:internal_buffer=5.10s | lag=23.91s |
+INFO:whisperlivekit.audio_processor:internal_buffer=5.78s | lag=26.15s | + Silence starting | last_end = 4.14 |
+INFO:whisperlivekit.audio_processor:internal_buffer=5.78s | lag=29.21s | + Silence of = 0.32s | last_end = 5.32 |
+INFO:whisperlivekit.audio_processor:internal_buffer=6.11s | lag=28.89s |
+INFO:whisperlivekit.audio_processor:internal_buffer=6.42s | lag=31.75s | + Silence starting | last_end = 5.32 |
+INFO:whisperlivekit.audio_processor:internal_buffer=6.42s | lag=35.02s | + Silence of = 0.87s | last_end = 6.08 |
+INFO:whisperlivekit.audio_processor:internal_buffer=7.29s | lag=34.15s |
+INFO:whisperlivekit.audio_processor:internal_buffer=7.60s | lag=37.19s | + Silence starting | last_end = 6.08 |
+INFO:whisperlivekit.audio_processor:internal_buffer=7.60s | lag=40.54s | + Silence of = 0.64s | last_end = 7.1 |
+INFO:whisperlivekit.audio_processor:internal_buffer=8.24s | lag=39.90s |
+INFO:whisperlivekit.audio_processor:internal_buffer=8.51s | lag=42.95s | + Silence starting | last_end = 7.1 |
+INFO:whisperlivekit.audio_processor:internal_buffer=8.51s | lag=46.25s | + Silence of = 0.71s | last_end = 8.24 |
+INFO:whisperlivekit.audio_processor:internal_buffer=9.22s | lag=45.55s |
+INFO:whisperlivekit.audio_processor:internal_buffer=9.70s | lag=48.60s | + Silence starting | last_end = 8.24 |
+INFO:whisperlivekit.audio_processor:internal_buffer=9.70s | lag=51.87s | + Silence of = 4.29s | last_end = 9.2 |
+INFO:whisperlivekit.audio_processor:internal_buffer=13.99s | lag=47.57s |
+INFO:whisperlivekit.audio_processor:internal_buffer=14.32s | lag=102.54s | + Silence starting | last_end = 9.2 |
+DEBUG:whisperlivekit.audio_processor:Transcription processor received sentinel. Finishing.
+INFO:whisperlivekit.audio_processor:Finish flushed 1 tokens
+INFO:whisperlivekit.audio_processor:Transcription processor finishing due to stopping flag.
+INFO:whisperlivekit.audio_processor:Transcription processor task finished.
+INFO:whisperlivekit.audio_processor:Results formatter: All upstream processors are done and in stopping state. Terminating.
+INFO:whisperlivekit.basic_server:Results generator finished. Sending 'ready_to_stop' to client.
+INFO:whisperlivekit.basic_server:WebSocket disconnected by client during message receiving loop.
+INFO:whisperlivekit.basic_server:Cleaning up WebSocket endpoint...
+INFO:whisperlivekit.audio_processor:Starting cleanup of AudioProcessor resources.
+INFO:     connection closed
+INFO:whisperlivekit.audio_processor:Watchdog task cancelled.
+INFO:whisperlivekit.audio_processor:All processing tasks cancelled or finished.
+INFO:whisperlivekit.audio_processor:AudioProcessor cleanup complete.
+INFO:whisperlivekit.basic_server:WebSocket endpoint cleaned up successfully.
+Stopping wlk-bench-large-v3_localagreement_auto_vac1_vad1-64c54587...
+/mnt/wsl/docker-desktop/cli-tools/usr/bin/docker stop wlk-bench-large-v3_localagreement_auto_vac1_vad1-64c54587
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [1]
